@@ -150,6 +150,12 @@ h1 {
 .btn.ghost { background: #fff; color: var(--navy); border-color: #b9c6d6; }
 .btn.ghost:hover { background: var(--navy-soft); }
 
+.readstep { padding: 7px 9px; font-size: 13px; }
+.readstep:disabled { opacity: .4; cursor: default; filter: none; }
+
+/* 自动朗读时标题文字用粉底（和句子的播放底一致） */
+.titletext.playing { background: #ffd6e6; border-radius: 6px; }
+
 .btn small { opacity: .8; font-weight: 400; margin-left: 4px; }
 
 .rate { display: flex; align-items: center; gap: 4px; margin-left: 4px; }

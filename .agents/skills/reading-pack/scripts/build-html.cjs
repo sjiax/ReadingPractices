@@ -47,6 +47,7 @@ const AUD = path.join(webDir, baseOf(cur));
 const wordAudio = (i) => `${baseOf(cur)}w/${pad2(i + 1)}-${slug(d.vocab[i].w)}.mp3`;
 const phraseAudio = (i) => `${baseOf(cur)}p/${pad2(i + 1)}-${slug(d.phrases[i].p)}.mp3`;
 const sentAudio = (i) => `${baseOf(cur)}s/${pad2(i + 1)}.mp3`;
+const titleAudio = `${baseOf(cur)}title.mp3`;
 
 function dur(file) {
   if (!fs.existsSync(file)) return 0;
@@ -269,6 +270,8 @@ H.push('</nav>');
 H.push('<div class="bar">');
 H.push('<div class="bar-row">');
 H.push(`<button class="btn" id="autoRead" type="button" data-dur="full" title="自动逐句朗读；按空格暂停 / 继续"><span class="alabel">▶ 自动朗读</span><small>${fullDur}s</small></button>`);
+H.push('<button class="btn ghost readstep" id="readPrev" type="button" title="上一句（←）">◀ 上一句</button>');
+H.push('<button class="btn ghost readstep" id="readNext" type="button" title="下一句（→）">下一句 ▶</button>');
 H.push(`<button class="btn ghost" data-play="${baseOf(cur)}words.mp3" data-dur="words">▶ 生词连读<small>${wordsDur}s</small></button>`);
 H.push('<div class="rate"><span>语速</span>');
 H.push('<button type="button" data-rate="0.8">0.8×</button>');
@@ -301,7 +304,8 @@ H.push('<div class="txbar"><span class="txhint"><b>金色下划线</b> = 生词 
   + '<button class="printbtn" type="button" id="printText" title="只打印这一节的原文">打印原文</button>'
   + '<label class="switch"><input type="checkbox" id="txZh" checked> 显示生词注</label></div>');
 H.push('<div class="txtitle tx-flowp">');
-H.push(`<h3>${annotateText(d.titleEn, null)}</h3>`);
+const titleReady = fs.existsSync(path.join(webDir, titleAudio));
+H.push(`<h3><span class="titletext"${titleReady ? ` data-say="${titleAudio}"` : ''}>${annotateText(d.titleEn, null)}</span></h3>`);
 H.push(`<p>${esc(d.titleZh)}</p>`);
 H.push('</div>');
 H.push('<div class="tx tx-flowp" id="tx">');

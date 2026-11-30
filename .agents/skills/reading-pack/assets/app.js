@@ -213,10 +213,16 @@
 
   function autoText(t) { if (autoLabel) autoLabel.textContent = t; }
 
-  function autoSents() { return document.querySelectorAll('#text .sent'); }
+  function autoItems() {
+    var arr = [];
+    var t = document.querySelector('#text .titletext[data-say]');
+    if (t) arr.push(t);
+    Array.prototype.forEach.call(document.querySelectorAll('#text .sent'), function (s) { arr.push(s); });
+    return arr;
+  }
 
   function autoHighlight(el) {
-    Array.prototype.forEach.call(document.querySelectorAll('#text .sent.playing'), function (s) {
+    Array.prototype.forEach.call(document.querySelectorAll('#text .playing'), function (s) {
       s.classList.remove('playing');
     });
     if (el) el.classList.add('playing');
@@ -234,10 +240,11 @@
     autoText('▶ 自动朗读');
     if (autoBtn) autoBtn.classList.remove('on');
     try { audio.pause(); } catch (err) { /* ignore */ }
+    autoNav();
   }
 
   function autoPlay(i) {
-    var nodes = autoSents();
+    var nodes = autoItems();
     if (!readState.on) return;
     if (i >= nodes.length) { autoStop(); return; }
     if (readState.timer) { clearTimeout(readState.timer); readState.timer = null; }
@@ -251,11 +258,12 @@
     }
     autoText('⏸ 暂停');
     if (autoBtn) autoBtn.classList.add('on');
+    autoNav();
     play(el.getAttribute('data-say'), el);
   }
 
   function autoStart() {
-    if (!autoSents().length) return;
+    if (!autoItems().length) return;
     readState.on = true;
     readState.paused = false;
     readState.idx = 0;
@@ -296,6 +304,42 @@
     var p = audio.play();
     if (p && p.catch) p.catch(function () {});
   }
+
+  var prevBtn = document.getElementById('readPrev');
+  var nextBtn = document.getElementById('readNext');
+
+  function autoNav() {
+    if (!prevBtn || !nextBtn) return;
+    var items = autoItems();
+    prevBtn.disabled = readState.on && readState.idx <= 0;
+    nextBtn.disabled = readState.on && readState.idx >= items.length - 1;
+  }
+
+  function autoStep(delta) {
+    if (!readState.on) { autoStart(); return; }
+    var items = autoItems();
+    var target = readState.idx + delta;
+    if (target < 0) target = 0;
+    if (target >= items.length) {
+      if (delta > 0) autoStop();
+      return;
+    }
+    readState.paused = false;
+    autoPlay(target);
+  }
+
+  if (prevBtn) prevBtn.addEventListener('click', function () { autoStep(-1); });
+  if (nextBtn) nextBtn.addEventListener('click', function () { autoStep(1); });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    var t = e.target;
+    var tag = t && t.tagName ? t.tagName : '';
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag) || (t && t.isContentEditable)) return;
+    if (!document.getElementById('text')) return;
+    e.preventDefault();
+    autoStep(e.key === 'ArrowLeft' ? -1 : 1);
+  });
 
   if (autoBtn) {
     autoBtn.addEventListener('click', function () {

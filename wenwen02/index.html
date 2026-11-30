@@ -35,6 +35,8 @@
 <div class="bar">
 <div class="bar-row">
 <button class="btn" id="autoRead" type="button" data-dur="full" title="自动逐句朗读；按空格暂停 / 继续"><span class="alabel">▶ 自动朗读</span><small>101s</small></button>
+<button class="btn ghost readstep" id="readPrev" type="button" title="上一句（←）">◀ 上一句</button>
+<button class="btn ghost readstep" id="readNext" type="button" title="下一句（→）">下一句 ▶</button>
 <button class="btn ghost" data-play="assets/audio/ava/words.mp3" data-dur="words">▶ 生词连读<small>109s</small></button>
 <div class="rate"><span>语速</span>
 <button type="button" data-rate="0.8">0.8×</button>
@@ -53,7 +55,7 @@
 <h2><span class="no">一</span>原文<small>双击句子听整句，双击生词或短语听发音；空格暂停 / 继续自动朗读</small></h2>
 <div class="txbar"><span class="txhint"><b>金色下划线</b> = 生词 · <b class="p">绿色下划线</b> = 重点短语 · 上方小字是中文+音标 / 短语原型 · 点开看卡片</span><button class="printbtn" type="button" id="printText" title="只打印这一节的原文">打印原文</button><label class="switch"><input type="checkbox" id="txZh" checked> 显示生词注</label></div>
 <div class="txtitle tx-flowp">
-<h3>The Secret of a Shorter <span class="w" data-w="0" data-audio="assets/audio/ava/w/01-subway.mp3" tabindex="0"><span class="gl"><span class="gz">地铁</span><span class="gi">/ˈsʌbweɪ/</span></span>Subway</span> <span class="w" data-w="22" data-audio="assets/audio/ava/w/23-transfer.mp3" tabindex="0"><span class="gl"><span class="gz">换乘</span><span class="gi">/ˈtrænsfər/</span></span>Transfer</span></h3>
+<h3><span class="titletext" data-say="assets/audio/ava/title.mp3">The Secret of a Shorter <span class="w" data-w="0" data-audio="assets/audio/ava/w/01-subway.mp3" tabindex="0"><span class="gl"><span class="gz">地铁</span><span class="gi">/ˈsʌbweɪ/</span></span>Subway</span> <span class="w" data-w="22" data-audio="assets/audio/ava/w/23-transfer.mp3" tabindex="0"><span class="gl"><span class="gz">换乘</span><span class="gi">/ˈtrænsfər/</span></span>Transfer</span></span></h3>
 <p>地铁换乘怎么少走路</p>
 </div>
 <div class="tx tx-flowp" id="tx">
@@ -864,7 +866,7 @@
 <span>词汇标准：初中一年级</span>
 <span id="voiceLine">朗读：全文/逐句 Ava Multilingual · 单词 Ryan · 短语 Ava Multilingual</span>
 <span>本页可直接打印 / 存为 PDF</span>
-<span class="build" title="生成这一版网页的时间">更新于 2026-11-30 22:01</span>
+<span class="build" title="生成这一版网页的时间">更新于 2026-11-30 22:13</span>
 </footer>
 </div>
 <div id="card" role="tooltip"></div>
