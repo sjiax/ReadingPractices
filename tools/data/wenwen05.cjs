@@ -137,7 +137,7 @@ module.exports = {
       note: 'thick 厚的 → thickness 厚度；不可数',
       ex: 'The thickness of the paper matters.', exZh: '纸的厚度很重要。' },
 
-    { w: 'matter', ipa: '/ˈmætər/', pos: 'v.', zh: '要紧，有关系', core: true,
+    { w: 'matter', ipa: '/ˈmætər/', pos: 'v.', zh: '要紧，有关系', gloss: '重要', core: true,
       form: [['matter', '拉丁语 materia「物质、材料」，整体记忆']],
       infl: '过去式 mattered；过去分词 mattered；现在分词 mattering；三单 matters',
       note: 'It doesn\'t matter. 没关系；也可作名词“事情、问题”',
@@ -161,7 +161,7 @@ module.exports = {
       note: 'flat sheets 平整的纸页；英式 flat 还指“公寓”',
       ex: 'Fold the flat sheets into boxes.', exZh: '把平整的纸页折成盒子。' },
 
-    { w: 'sheet', ipa: '/ʃiːt/', pos: 'n.', zh: '一张（纸）；床单', core: false,
+    { w: 'sheet', ipa: '/ʃiːt/', pos: 'n.', zh: '一张（纸）；床单', gloss: '纸页', core: false,
       form: [['sheet', '古英语 scēte「布片」，整体记忆']],
       note: 'a sheet of paper 一张纸；复数 sheets',
       ex: 'Take a sheet of paper, please.', exZh: '请拿一张纸。' },
@@ -364,67 +364,67 @@ module.exports = {
   },
 
   phrases: [
-    { p: 'turn sth into sth', at: 1, zh: '把某物变成某物',
+    { p: 'turn sth into sth', at: 1, m: 'turn', zh: '把某物变成某物',
       note: 'into 后面接变化的结果；也可说 change sth into sth',
       ex: 'She turned a box into a small garden.', exZh: '她把一个盒子变成了一个小花园。' },
 
-    { p: 'help our planet', at: 2, zh: '对地球有好处，保护地球',
+    { p: 'help our planet', at: 2, m: 'help our planet', zh: '对地球有好处，保护地球',
       note: '这里的 help 不是“帮助某人”，而是“对…有益”',
       ex: 'Sorting waste can help our planet.', exZh: '垃圾分类对地球有帮助。' },
 
-    { p: 'ask sb to do sth', at: 3, zh: '让 / 请某人做某事',
+    { p: 'ask sb to do sth', at: 3, m: 'asked', zh: '让 / 请某人做某事',
       note: '不能说 ask sb do sth；to 不能省',
       ex: 'The teacher asked us to be quiet.', exZh: '老师让我们安静。' },
 
-    { p: "hold one's shape", at: 5, zh: '保持（原来的）形状',
+    { p: "hold one's shape", at: 5, m: 'hold their shape', zh: '保持（原来的）形状',
       note: 'hold 的过去式是 held；这句还用了比较级 better than',
       ex: 'Good shoes hold their shape for years.', exZh: '好鞋能保持形状好多年。' },
 
-    { p: 'fold sth into sth', at: 7, zh: '把某物折成某物',
+    { p: 'fold sth into sth', at: 7, m: 'fold', zh: '把某物折成某物',
       note: 'fold A into B；只折一下是 fold sth in half 对折',
       ex: 'He folded the paper into a plane.', exZh: '他把纸折成了一架飞机。' },
 
-    { p: 'without any glue', at: 9, zh: '不用任何胶水',
+    { p: 'without any glue', at: 9, m: 'without any glue', zh: '不用任何胶水',
       note: 'without 是介词，后面接名词或 -ing',
       ex: 'The box closes without any glue.', exZh: '这个盒子不用任何胶水就能合上。' },
 
-    { p: 'instead of', at: 10, zh: '代替…，而不是…',
+    { p: 'instead of', at: 10, m: 'Instead of', zh: '代替…，而不是…',
       note: 'instead of 后面接名词或 -ing，不能接句子；单独用 instead 放句末',
       ex: 'They used paper instead of plastic.', exZh: '他们用纸代替塑料。' },
 
-    { p: 'each other', at: 11, zh: '彼此，互相',
+    { p: 'each other', at: 11, m: 'each other', zh: '彼此，互相',
       note: '用于两者或更多人；所有格写 each other\'s',
       ex: 'The two edges hold each other.', exZh: '两条边互相卡住。' },
 
-    { p: 'a piece of', at: 12, zh: '一张 / 一块 / 一段',
+    { p: 'a piece of', at: 12, m: 'piece of', zh: '一张 / 一块 / 一段',
       note: '修饰不可数名词，如 a piece of paper；复数 pieces of',
       ex: 'Give me a piece of paper, please.', exZh: '请给我一张纸。' },
 
-    { p: 'tie around', at: 12, zh: '系在…上',
+    { p: 'tie around', at: 12, m: 'tied', zh: '系在…上',
       note: 'tie A around B 把 A 系在 B 上；tie 的过去式 tied',
       ex: 'She tied a ribbon around the box.', exZh: '她把丝带系在盒子上。' },
 
-    { p: 'add a festive touch', at: 12, zh: '增添节日的气氛',
+    { p: 'add a festive touch', at: 12, m: 'added a festive touch', zh: '增添节日的气氛',
       note: 'touch 在这里是“格调、韵味”，不是“摸”',
       ex: 'Some lights add a festive touch to the room.', exZh: '几盏灯给房间增添了节日气氛。' },
 
-    { p: 'more … than …', at: 13, zh: '比…更…',
+    { p: 'more … than …', at: 13, m: 'more traditional than', zh: '比…更…',
       note: '比较级的标志；than 后面接被比较的对象',
       ex: 'This box feels more traditional than that one.', exZh: '这个盒子比那个更有传统感。' },
 
-    { p: 'after the holidays', at: 15, zh: '假期之后',
+    { p: 'after the holidays', at: 15, m: 'after the holidays', zh: '假期之后',
       note: 'holiday 用复数 the holidays 指“假期这一段”',
       ex: 'We will meet again after the holidays.', exZh: '假期过后我们会再见。' },
 
-    { p: 'remind sb to do sth', at: 15, zh: '提醒某人做某事',
+    { p: 'remind sb to do sth', at: 15, m: 'reminded', zh: '提醒某人做某事',
       note: '还可说 remind sb of sth 使某人想起某事',
       ex: 'Please remind me to bring the box.', exZh: '请提醒我带上盒子。' },
 
-    { p: 'cut down', at: 16, zh: '减少，削减',
+    { p: 'cut down', at: 16, m: 'cut down', zh: '减少，削减',
       note: 'cut down the need for sth 减少对…的需要；cut down 还有“砍倒”的意思',
       ex: 'We should cut down on plastic bags.', exZh: '我们应该少用塑料袋。' },
 
-    { p: 'connect A to B', at: 17, zh: '把 A 与 B 连接起来',
+    { p: 'connect A to B', at: 17, m: 'connects', zh: '把 A 与 B 连接起来',
       note: '也可以用 connect A with B；名词是 connection（联系）',
       ex: 'This bridge connects the two cities.', exZh: '这座桥把两座城市连起来。' }
   ],
