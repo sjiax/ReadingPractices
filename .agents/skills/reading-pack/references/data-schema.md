@@ -87,6 +87,7 @@ module.exports = {
 | `lines` | 逐句对照、逐句音频、生词高亮 | 是 |
 | `vocab` / `forms` | 生词表、逐词音频、原文行内高亮 | 是 |
 | `vocab[].gloss` | 可选：原文行内注的短义（不写就取 `zh` 第一个义项） | 否 |
+| `vocab[].phraseNote` | 可选：该词在某个短语里时，把短义/音标并进短语第二行（如 least → `last but not least · least 最少 /liːst/`），避免两层注重叠 | 否 |
 | `vocab[].form` / `vocab[].note` | 生词表里的构词拆解、弹窗里的"构词 + 记" | 是 |
 | `vocab[].infl` | 弹窗与生词表里的「变形」一行（形容词比较级/最高级、动词时态） | 否（形容词、动词必写） |
 | `phrases` / `at` | 原文行间短语注、短语卡、短语音频 | 是 |

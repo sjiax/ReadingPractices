@@ -201,7 +201,15 @@ function annotateText(raw, li) {
     if (node.wi != null) return wordSpan({ start: node.start, end: node.end, i: node.wi }, inner(node), node.pi, noGloss);
     const ph = d.phrases[node.pi];
     const shift = ph.shift ? ` style="--shift:${ph.shift}px"` : '';
-    const pn = `<span class="pnh${ph.lift ? ' lift' : ''}"${shift}><span class="pz">${esc(ph.gloss || ph.zh)}</span><span class="pe">${esc(ph.p)}</span></span>`;
+    // 短语里如果是重点生词（core），把它的短义/音标并进短语注第二行，避免两层注互相压
+    const innerWords = (node.children || [])
+      .filter((ch) => ch.kind === 'w' && d.vocab[ch.i] && d.vocab[ch.i].phraseNote)
+      .map((ch) => {
+        const v = d.vocab[ch.i];
+        return `${v.w} ${glossOf(v)} ${v.ipa}`;
+      });
+    const pe = innerWords.length ? `${ph.p} · ${innerWords.join(' · ')}` : ph.p;
+    const pn = `<span class="pnh${ph.lift ? ' lift' : ''}"${shift}><span class="pz">${esc(ph.gloss || ph.zh)}</span><span class="pe">${esc(pe)}</span></span>`;
     // 短语注已经解释了这一段，短语内部的生词不再单独顶着一条小注
     return `<span class="ph" data-p="${node.pi}" tabindex="0">${pn}${inner(node, true)}</span>`;
   }

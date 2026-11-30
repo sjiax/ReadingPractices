@@ -279,7 +279,12 @@ module.exports = {
     { w: 'lot', ipa: '/lɑːt/', pos: 'n.', zh: '大量，许多',
       form: [['lot', '整体记忆（古英语 hlot“份额”）']],
       note: 'a lot better 好得多；a lot of + 名词 许多',
-      ex: 'Your English will get a lot better.', exZh: '你的英语会好得多。' }
+      ex: 'Your English will get a lot better.', exZh: '你的英语会好得多。' },
+    { w: 'least', ipa: '/liːst/', pos: 'adj. / adv.', zh: '最少（的）；最小（的）', core: true, phraseNote: true,
+      form: [['least', 'little 的最高级，整体记忆']],
+      infl: 'little 的最高级；比较级是 less',
+      note: 'last but not least 最后但同样重要的是；at least 至少',
+      ex: 'Last but not least, thank you all.', exZh: '最后但同样重要的是，谢谢大家。' }
   ],
 
   questions: [
