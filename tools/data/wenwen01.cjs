@@ -9,7 +9,7 @@ module.exports = {
   studentZh: '文文',
   source: '阅读练习1(答案ABCDD)',
   audios: [
-    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'AndrewNeural', phrase: 'Ava Multilingual' },
+    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'Ava Multilingual', phrase: 'Ava Multilingual' },
   ],
 
   leadZh:
@@ -1327,13 +1327,5 @@ module.exports = {
       evidence: 'He drew a colorful picture of her sweeping the floor and wrote a short message next to it. … When the cleaner received the hand-drawn letter …',
       evidenceZh: '第 3 段写“写感谢信 + 画面旁边写文字”，最后一段的 hand-drawn letter 再次呼应。'
     }
-  ],
-
-  audio: [
-    { name: '阅读练习1_全文朗读.mp3', desc: '男声 en-US（Andrew），语气带情绪、停顿自然，语速略放慢，整篇 4 段连读，适合先听一遍整体意思。' },
-    { name: '阅读练习1_生词朗读.mp3', desc: '同一男声，25 个生词逐个读两遍，可配合生词表做跟读与听写。' },
-    { name: '网页版/index.html', desc: '交互版：点句子即可朗读，鼠标移到生词、短语上会弹出音标、释义、例句并可试听，还支持 0.8×/0.9× 变速。' }
   ]
 };
-
-

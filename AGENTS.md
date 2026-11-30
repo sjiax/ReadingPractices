@@ -17,8 +17,8 @@ Practices/                     # 仓库根 + 站点根
     style.css  app.js          # 各篇页面统一用 ../assets/… 引用
   wenwenNN/ · anqiNN/          # 每篇一个目录，名字就是 URL（学生前缀 + 两位序号）
     index.html
-    assets/  practice.json · audio/<音色>/{title,full,s,w,p}
-                             # 默认 ava/；旧 andrew/ 文件可能保留，但不再登记/显示
+    assets/  practice.json · audio/ava/{title,full,s,w,p}
+                             # 只有女声 ava/，男声目录已移除
   source/                      # 原始 PDF 素材（存档用；公开仓库，等于公开可下载）
   tools/                       # 生成脚本 + 模板 + 源数据（公开，但不会被页面引用）
     build-*.cjs  check-links.cjs  test-bubble.cjs  list-voices.cjs  sample-voices.cjs
@@ -89,11 +89,11 @@ node check-links.cjs        ".."
 
 数据里要写 `student` / `studentZh` / `gradeZh`（首页分组和页头 kicker 用）和 `no`（该学生自己的序号）；目录名前缀必须和数据里的 `student` 一致。
 
-音频约定（2026-11 定稿）：**只做女声 Ava 一套**，一套音频放 `assets/audio/ava/`；页面播放条保留「音色」菜单，但只有「女声 Ava」一个选项。**只有整组齐（full.mp3 + 全部 s/w/p）的套才会被登记/显示**，半套会被 `build-html` 跳过并打印警告。旧 `andrew/` 音频文件可以留在磁盘，但不再写进数据、不出现在菜单。
+音频约定（2026-11 定稿）：**只有女声 Ava 一套**，音频放 `assets/audio/ava/`；页面播放条保留「音色」菜单，但只有「女声 Ava」一个选项。**只有整组齐（full.mp3 + 全部 s/w/p）的套才会被登记/显示**，半套会被 `build-html` 跳过并打印警告。男声 `andrew/` 目录已删除，不再保留。
 
-- **默认女声 `ava` 一套**：句子、单词、短语全部用 `en-US-AvaMultilingualNeural`；新篇不再生成男声版本。老篇的 `andrew` 音频文件可以留在磁盘，但不再写进 `audios`，页面上不显示男声选项。
+- **女声 `ava` 一套**：句子、单词、短语全部用 `en-US-AvaMultilingualNeural`；不再生成男声版本。
 - 语速固定：句子 `-6%`，单词与短语 `-8%`；短语整条连读、不逐词断开。
-- **2026-11 的状态**：七篇都只登记 `ava` 一套；头部「音色」菜单保留，但只有「女声 Ava」一个选项。`andrew` 音频文件保留，不再被页面引用。
+- **2026-11 的状态**：七篇都只登记 `ava` 一套；头部「音色」菜单保留，但只有「女声 Ava」一个选项。所有旧男声音频已删除并用 Ava 重录。
 
 ## 5. 内容约定
 

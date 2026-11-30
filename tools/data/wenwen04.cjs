@@ -1,5 +1,5 @@
 // 文文 · 第 04 篇（原 阅读练习4 · 中职阅读 The Secret Colors of Wild Turkey Feathers）
-// 音色：全文/逐句/短语/单词 全部 en-US-AndrewNeural（男声，-6% / -8%），按用户要求本篇不做音色区分
+// 音色：全文 / 逐句 / 单词 / 短语全部 Ava Multilingual（女声）
 module.exports = {
   no: 4,
   titleEn: 'The Secret Colors of Wild Turkey Feathers',
@@ -10,7 +10,7 @@ module.exports = {
   studentZh: '文文',
   source: '阅读练习4',
   audios: [
-    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'AndrewNeural', phrase: 'Ava Multilingual' },
+    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'Ava Multilingual', phrase: 'Ava Multilingual' },
   ],
 
   leadZh:

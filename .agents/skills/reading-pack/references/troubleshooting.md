@@ -176,6 +176,6 @@ if (!TPL) console.warn('警告：找不到 assets/style.css 模板');
 
 ## 17. 音色菜单出现男声 / 不是 Ava
 
-- 数据里 `audios` 只登记 `ava` 一套（句子/单词/短语都写 `Ava Multilingual`）；旧 `andrew/` 目录可以留在磁盘，但不要写进 `audios`。
+- 数据里 `audios` 只登记 `ava` 一套（句子/单词/短语都写 `Ava Multilingual`）；`andrew/` 目录已删除。
 - `build-html` 现在只要有一套就渲染「音色」菜单，所以正常应看到「女声 Ava」一个选项；没有男声选项。
 - 如果页面还出现 andrew：检查 `audios` 是否还留着 `{ key: 'andrew', ... }`；如果浏览器存过 `localStorage['rp.voice'] = 'andrew'`，清掉或重新选 Ava。

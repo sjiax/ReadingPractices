@@ -1,5 +1,5 @@
 // 安琪 · 第 02 篇（原 阅读练习5 · 人教版八年级上册 Unit 6 Section B 3a · New Year, New Me）
-// 音色：全文/逐句/短语 en-US-AvaMultilingualNeural（Ava，女声）；单词 en-US-AndrewNeural（Andrew）
+// 音色：全文 / 逐句 / 单词 / 短语全部 Ava Multilingual（女声）
 module.exports = {
   no: 2,
   titleEn: 'New Year, New Me',
@@ -14,7 +14,7 @@ module.exports = {
   part: 3,
   sectionLabel: 'Section B 3a',
   audios: [
-    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'AndrewNeural', phrase: 'Ava Multilingual' },
+    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'Ava Multilingual', phrase: 'Ava Multilingual' },
   ],
 
   leadZh:

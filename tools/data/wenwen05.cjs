@@ -1,5 +1,5 @@
 // 文文 · 第 05 篇（原 阅读练习5 · 中职阅读 Folding Old Paper into New Joy）
-// 音色：全文/逐句/短语/单词 全部 en-US-AndrewNeural（男声，-6% / -8%），按用户要求本篇不做音色区分
+// 音色：全文 / 逐句 / 单词 / 短语全部 Ava Multilingual（女声）
 module.exports = {
   no: 5,
   titleEn: 'Folding Old Paper into New Joy',
@@ -10,7 +10,7 @@ module.exports = {
   studentZh: '文文',
   source: '阅读练习5',
   audios: [
-    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'AndrewNeural', phrase: 'Ava Multilingual' },
+    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'Ava Multilingual', phrase: 'Ava Multilingual' },
   ],
 
   leadZh:

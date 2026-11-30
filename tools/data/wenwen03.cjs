@@ -8,7 +8,7 @@ module.exports = {
   student: 'wenwen',
   studentZh: '文文',
   audios: [
-    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'AndrewNeural', phrase: 'Ava Multilingual' },
+    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'Ava Multilingual', phrase: 'Ava Multilingual' },
   ],
   source: '阅读练习3',
 

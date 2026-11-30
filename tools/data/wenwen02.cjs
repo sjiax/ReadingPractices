@@ -1,5 +1,5 @@
 // 文文 · 第 02 篇（原 阅读练习2 · data-schema 见技能 references/data-schema.md）
-// 音色：全文/逐句 en-US-AvaMultilingualNeural（Ava，女声，-6%）；单词、短语 en-GB-RyanNeural（Ryan，-8%）
+// 音色：全文 / 逐句 / 单词 / 短语全部 Ava Multilingual（女声）
 module.exports = {
   no: 2,
   titleEn: 'The Secret of a Shorter Subway Transfer',
@@ -10,7 +10,7 @@ module.exports = {
   studentZh: '文文',
   source: '阅读练习2（答案暂无）',
   audios: [
-    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'Ryan', phrase: 'Ava Multilingual' },
+    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'Ava Multilingual', phrase: 'Ava Multilingual' },
   ],
 
   leadZh:

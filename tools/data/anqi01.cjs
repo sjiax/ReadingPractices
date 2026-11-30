@@ -1,5 +1,5 @@
 // 安琪 · 第 01 篇（原 阅读练习4 · 人教版八年级上册 Unit 6 Section B 1b · Making Resolutions）
-// 音色：全文/逐句/短语 Ava Multilingual（-6% / -8%）；单词 AndrewNeural（-8%）
+// 音色：全文 / 逐句 / 单词 / 短语全部 Ava Multilingual（女声）
 module.exports = {
   no: 1,
   titleEn: 'Making Resolutions',
@@ -14,7 +14,7 @@ module.exports = {
   part: 1,
   sectionLabel: 'Section B 1b',
   audios: [
-    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'AndrewNeural', phrase: 'Ava Multilingual' },
+    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'Ava Multilingual', phrase: 'Ava Multilingual' },
   ],
 
   leadZh:
