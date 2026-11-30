@@ -121,6 +121,7 @@
     if (persist) {
       try { localStorage.setItem('rp.voice', set.key); } catch (err) { /* ignore */ }
       // 正在播的是上一套的音色，切完就停，避免声音和选择对不上
+      if (typeof autoStop === 'function' && readState && readState.on) autoStop();
       try { audio.pause(); audio.removeAttribute('src'); audio.load(); } catch (err) { /* ignore */ }
       try { fx.pause(); fx.removeAttribute('src'); } catch (err) { /* ignore */ }
     }
@@ -204,6 +205,128 @@
     var seq = ++wordSeq;
     playWhenReady(fx, src, function () { return seq === wordSeq; }, 3000);
   }
+
+  /* ---------- 自动逐句朗读（空格暂停 / 继续） ---------- */
+  var autoBtn = document.getElementById('autoRead');
+  var autoLabel = autoBtn ? autoBtn.querySelector('.alabel') : null;
+  var readState = { on: false, paused: false, idx: 0, timer: null, waitingNext: false };
+
+  function autoText(t) { if (autoLabel) autoLabel.textContent = t; }
+
+  function autoSents() { return document.querySelectorAll('#text .sent'); }
+
+  function autoHighlight(el) {
+    Array.prototype.forEach.call(document.querySelectorAll('#text .sent.playing'), function (s) {
+      s.classList.remove('playing');
+    });
+    if (el) el.classList.add('playing');
+  }
+
+  function autoStop() {
+    readState.on = false;
+    readState.paused = false;
+    readState.waitingNext = false;
+    readState.resumeRestart = false;
+    playSeq += 1; // 取消还在等 canplaythrough 的那一次
+    if (readState.timer) { clearTimeout(readState.timer); readState.timer = null; }
+    autoHighlight(null);
+    if (currentRow) { currentRow.classList.remove('playing'); currentRow = null; }
+    autoText('▶ 自动朗读');
+    if (autoBtn) autoBtn.classList.remove('on');
+    try { audio.pause(); } catch (err) { /* ignore */ }
+  }
+
+  function autoPlay(i) {
+    var nodes = autoSents();
+    if (!readState.on) return;
+    if (i >= nodes.length) { autoStop(); return; }
+    if (readState.timer) { clearTimeout(readState.timer); readState.timer = null; }
+    readState.idx = i;
+    readState.waitingNext = false;
+    var el = nodes[i];
+    autoHighlight(el);
+    var r = el.getBoundingClientRect();
+    if (r.top < 90 || r.bottom > window.innerHeight - 40) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+    autoText('⏸ 暂停');
+    if (autoBtn) autoBtn.classList.add('on');
+    play(el.getAttribute('data-say'), el);
+  }
+
+  function autoStart() {
+    if (!autoSents().length) return;
+    readState.on = true;
+    readState.paused = false;
+    readState.idx = 0;
+    autoPlay(0);
+  }
+
+  function autoPause() {
+    if (!readState.on || readState.paused) return;
+    readState.paused = true;
+    playSeq += 1; // 还没等到 canplaythrough 的那次不要偷偷播出来
+    readState.resumeRestart = audio.readyState < 3;
+    if (readState.timer) {
+      clearTimeout(readState.timer);
+      readState.timer = null;
+      readState.waitingNext = true;
+    }
+    try { audio.pause(); } catch (err) { /* ignore */ }
+    autoText('▶ 继续');
+    if (autoBtn) autoBtn.classList.remove('on');
+  }
+
+  function autoResume() {
+    if (!readState.on || !readState.paused) return;
+    readState.paused = false;
+    autoText('⏸ 暂停');
+    if (autoBtn) autoBtn.classList.add('on');
+    if (readState.waitingNext) {
+      readState.waitingNext = false;
+      autoPlay(readState.idx + 1);
+      return;
+    }
+    if (readState.resumeRestart || !audio.getAttribute('src')) {
+      readState.resumeRestart = false;
+      autoPlay(readState.idx);
+      return;
+    }
+    readState.resumeRestart = false;
+    var p = audio.play();
+    if (p && p.catch) p.catch(function () {});
+  }
+
+  if (autoBtn) {
+    autoBtn.addEventListener('click', function () {
+      if (!readState.on) autoStart();
+      else if (readState.paused) autoResume();
+      else autoPause();
+    });
+  }
+
+  document.addEventListener('keydown', function (e) {
+    if (e.code !== 'Space' && e.key !== ' ') return;
+    if (e.repeat) return;
+    var t = e.target;
+    var tag = t && t.tagName ? t.tagName : '';
+    if (/^(INPUT|TEXTAREA|SELECT|BUTTON)$/.test(tag) || (t && t.isContentEditable)) return;
+    if (t && t.closest && t.closest('.w, .ph')) return;
+    if (!document.getElementById('text')) return;
+    e.preventDefault();
+    if (!readState.on) autoStart();
+    else if (readState.paused) autoResume();
+    else autoPause();
+  });
+
+  audio.addEventListener('ended', function () {
+    if (!readState.on || readState.paused) return;
+    readState.timer = setTimeout(function () {
+      readState.timer = null;
+      if (!readState.on || readState.paused) return;
+      autoPlay(readState.idx + 1);
+    }, Math.max(0, (DOC.readGap || 0.05) * 1000));
+  });
 
   audio.addEventListener('ended', function () {
     if (currentRow) currentRow.classList.remove('playing');
@@ -291,6 +414,7 @@
     if (word) {
       // 双击（第二次 click 的 detail > 1）交给 dblclick 播放；划词时也不弹卡
       if (e.detail > 1 || hasTextSelection()) return;
+      if (readState.on) autoStop();
       toggleCard(word);
       return;
     }
@@ -298,6 +422,7 @@
     var phrase = e.target.closest ? e.target.closest('.ph') : null;
     if (phrase) {
       if (e.detail > 1 || hasTextSelection()) return;
+      if (readState.on) autoStop();
       toggleCard(phrase);
       return;
     }
@@ -306,6 +431,7 @@
     // 只有带 data-play 的按钮（句子的 ▶、短语的 ▶、生词表的 ▶、播放条按钮）才播放
     var btn = e.target.closest ? e.target.closest('[data-play]') : null;
     if (btn) {
+      if (readState.on) autoStop();
       // 只有句子的播放键才给整句高亮，短语/单词按钮不点亮句子
       play(btn.getAttribute('data-play'), btn.classList.contains('play') ? btn.closest('.s') : null);
     }
@@ -313,6 +439,7 @@
 
   /* ---------- 双击：原文句子播整句，生词播单词，短语播短语（不阻止浏览器选中） ---------- */
   document.addEventListener('dblclick', function (e) {
+    if (readState.on) autoStop();
     var word = e.target.closest ? e.target.closest('.w') : null;
     if (word) {
       var tw = itemOf(word);

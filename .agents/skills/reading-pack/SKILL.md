@@ -115,7 +115,7 @@ node check-links.cjs        "<站点根>"      # 链接完整性
 
 | 用途 | 音色 | 语速 | 说明 |
 |---|---|---|---|
-| 全文、逐句 | `en-US-AvaMultilingualNeural`（女声） | `-6%` | 默认音色；`build-html` 会把 `ava` 排在音色列表第一位 |
+| 自动逐句 / 逐句 | `en-US-AvaMultilingualNeural`（女声） | `-6%` | 默认音色；`build-html` 会把 `ava` 排在音色列表第一位 |
 | 单个单词、生词连读 | `en-US-AndrewNeural` | `-8%` | 女声 Multilingual 读孤立单词会走音，单词固定用 Andrew |
 | 短语 | `en-US-AvaMultilingualNeural` | `-8%` | **整条连读**，不逐词断开（旧方案「逗号分隔」已废弃） |
 
@@ -147,6 +147,7 @@ node check-links.cjs        "<站点根>"      # 链接完整性
 5.1 **原文自检（连续段落版）**：`#text .tx-para` 是段落、`.sent` 数等于句数，`#text .zh` 为 0（没有整句译文）；`.gl/.pnh` 的注不互相压、不压到上一行文字（用脚本量 `getBoundingClientRect` 交叉）；双击 `.sent` 后 class 含 `playing`、底色为粉，触发 `ended` 后移除；划词选英文时注不会被选进去。
 5.2 **打印自检**：点「打印原文」或给 `body` 加 `print-text` 后 `Page.printToPDF`，检查页数、标题、注齐全，正文/注没有底色只有下划线，页首没有注被裁掉；打印 A4 宽度比屏幕窄，换行更多的篇目要重新量注是否重叠。
 5.3 **音色**：新篇 `audios` 只有 `ava` 一套；老篇首屏下拉默认应显示「女声 Ava」（`app.js` 无历史偏好时优先 `ava`）。
+5.4 **自动朗读**：点「▶ 自动朗读」从 `s/01.mp3` 开始；空格暂停/继续；一句播完约 0.05s 后自动接下一句；点生词/其他播放键退出；最后一句播完按钮回到「▶ 自动朗读」。
 6. 无头 Chrome 截图看首屏、生词表与题目（注意事项见 `references/troubleshooting.md`）：
    ```powershell
    & "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --disable-gpu --hide-scrollbars `
@@ -160,6 +161,7 @@ node check-links.cjs        "<站点根>"      # 链接完整性
   - 原文是真正的段落：`<p class="tx-para">` 连续排版，段首 `text-indent:2em`，段间留白；**不是一句一行，也没有整句中文译文**。
   - 文章英文标题**居中**，标题里的生词/短语同样标注（标题的注在标题上方，`txtitle` 需要额外 padding）；说明文字 + 打印按钮 + 显示生词注放在标题**上方**。
   - 每个句子是段落里的 inline `<span class="sent" data-say="...">`；双击 span 播整句，不会改变换行。播放时整句加**粉色底**（`#ffd6e6`，上下 `padding:2px 0`，跨行 `box-decoration-break:clone`），播放结束自动移除。
+  - **自动朗读**：播放条「▶ 自动朗读」按 `.sent` 顺序播 `s/NN.mp3`，每句 `ended` 后延迟约 **0.05s** 接下一句（句子音频自带约 0.5s 头尾静音，实际句间约 0.55s，接近全文朗读的 ~0.44s）；空格暂停/继续，按钮文案在 `▶ 自动朗读 / ⏸ 暂停 / ▶ 继续` 间切换；点其他播放键、生词或短语会退出自动模式。
   - 生词/短语在**行间**用小注：生词两行（中文**微软雅黑** 13px 在上、单词+音标**微软雅黑** 11px 在下），短语两行（中文**楷体** 14px 在上、短语原型 11px 在下）。
   - **只靠下划线颜色区分，不加底色**：生词金色点线 `#9c6a10`，短语绿色点线 `#1c6047`；悬停/打开卡片时单词的点线变实线。注的 hover 只加彩色边框（生词金、短语绿）并 `z-index` 置顶，不加投影。
   - 行高要放得下两行注：屏幕 `line-height:3.2`、打印 `3.5`；调小会让注压到上一行。注是绝对定位、`width:auto`，**必须给注设 `text-indent:0`**：否则会继承段落的 `text-indent:2em`，盒子凭空多 44px、互相遮挡。下划线用 `text-decoration`，不要用盒子 `border-bottom`（宽盒会把线拉长）。同一行相邻注横向重叠时用 `phrases[].gloss`（行内短义）或 `shift`（横向微移）处理；改完用脚本量一遍 `.gl/.pnh` 的交叉。

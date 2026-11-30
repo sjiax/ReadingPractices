@@ -268,7 +268,7 @@ H.push('</nav>');
 // 播放条
 H.push('<div class="bar">');
 H.push('<div class="bar-row">');
-H.push(`<button class="btn" data-play="${baseOf(cur)}full.mp3" data-dur="full">▶ 全文朗读<small>${fullDur}s</small></button>`);
+H.push(`<button class="btn" id="autoRead" type="button" data-dur="full" title="自动逐句朗读；按空格暂停 / 继续"><span class="alabel">▶ 自动朗读</span><small>${fullDur}s</small></button>`);
 H.push(`<button class="btn ghost" data-play="${baseOf(cur)}words.mp3" data-dur="words">▶ 生词连读<small>${wordsDur}s</small></button>`);
 H.push('<div class="rate"><span>语速</span>');
 H.push('<button type="button" data-rate="0.8">0.8×</button>');
@@ -295,7 +295,7 @@ d.phrases.forEach((p, i) => {
 
 // 一、原文（句下译文 + 生词上方短义/音标；双击句子或生词播放）
 H.push('<section id="text">');
-H.push('<h2><span class="no">一</span>原文<small>双击句子听整句，双击生词或短语听发音</small></h2>');
+H.push('<h2><span class="no">一</span>原文<small>双击句子听整句，双击生词或短语听发音；空格暂停 / 继续自动朗读</small></h2>');
 // 文章标题：屏幕上给这一节一个“文档头”，打印原文时它就是卷首标题
 H.push('<div class="txbar"><span class="txhint"><b>金色下划线</b> = 生词 · <b class="p">绿色下划线</b> = 重点短语 · 上方小字是中文+音标 / 短语原型 · 点开看卡片</span>'
   + '<button class="printbtn" type="button" id="printText" title="只打印这一节的原文">打印原文</button>'
@@ -443,7 +443,8 @@ const DOC = {
     p: p.p, zh: p.zh, note: p.note || '', ex: p.ex, exZh: p.exZh, audio: phraseAudio(i)
   })),
   sets: setMeta,
-  voiceDefault: setMeta[0].key
+  voiceDefault: setMeta[0].key,
+  readGap: typeof d.readGap === 'number' ? d.readGap : 0.05
 };
 H.push('<script>window.DOC = ' + JSON.stringify(DOC).replace(/</g, '\\u003c') + ';</script>');
 H.push('<script src="../assets/app.js"></script>');
