@@ -4,8 +4,8 @@ module.exports = {
   no: 4,
   titleEn: 'The Secret Colors of Wild Turkey Feathers',
   titleZh: '野火鸡羽毛的颜色秘密',
-  level: '初一 · 词汇难度按初中一年级筛选',
-  gradeZh: '初一',
+  level: '中职三年级 · 词汇难度按初中一年级筛选',
+  gradeZh: '中职三年级',
   student: 'wenwen',
   studentZh: '文文',
   source: '阅读练习4',
@@ -62,55 +62,173 @@ module.exports = {
     { p: 4, en: 'Its feathers are not just for flying; they are a wonderful tool for survival.', zh: '它的羽毛不只是用来飞的；它们是了不起的生存工具。' }
   ],
 
-  forms: {
-    recent: ['recent'],
-    attention: ['attention'],
-    scientist: ['scientists'],
-    wild: ['wild'],
-    popular: ['popular'],
-    forest: ['forest', 'forests'],
-    edge: ['edge'],
-    autumn: ['autumn'],
-    fallen: ['fallen'],
-    feather: ['feather', 'feathers'],
-    closely: ['closely'],
-    protect: ['protect'],
-    copper: ['copper'],
-    pattern: ['pattern', 'patterns'],
-    actually: ['actually'],
-    special: ['special'],
-    natural: ['natural'],
-    pigment: ['pigment', 'pigments'],
-    however: ['However'],
-    shiny: ['shiny'],
-    paint: ['paint'],
-    tiny: ['tiny'],
-    structure: ['structure', 'structures'],
-    bounce: ['bounce'],
-    light: ['light'],
-    shine: ['shine'],
-    shape: ['shape'],
-    male: ['Male', 'males'],
-    female: ['female', 'Females'],
-    adult: ['Adult', 'adults'],
-    bright: ['brighter'],
-    dull: ['duller'],
-    hide: ['hide'],
-    observe: ['observe'],
-    drop: ['drop'],
-    mixed: ['mixed'],
-    spot: ['spot', 'spots', 'spotted'],
-    match: ['match', 'matching'],
-    perfectly: ['perfectly'],
-    protective: ['protective'],
-    coloration: ['coloration'],
-    fox: ['foxes'],
-    eagle: ['eagles'],
-    clever: ['clever'],
-    survival: ['survival']
+  forms:   {
+    "recent": [
+      "recent"
+    ],
+    "attention": [
+      "attention"
+    ],
+    "scientist": [
+      "scientists"
+    ],
+    "wild": [
+      "wild"
+    ],
+    "popular": [
+      "popular"
+    ],
+    "forest": [
+      "forest",
+      "forests"
+    ],
+    "edge": [
+      "edge"
+    ],
+    "autumn": [
+      "autumn"
+    ],
+    "fallen": [
+      "fallen"
+    ],
+    "feather": [
+      "feather",
+      "feathers"
+    ],
+    "closely": [
+      "closely"
+    ],
+    "protect": [
+      "protect"
+    ],
+    "copper": [
+      "copper"
+    ],
+    "pattern": [
+      "pattern",
+      "patterns"
+    ],
+    "actually": [
+      "actually"
+    ],
+    "special": [
+      "special"
+    ],
+    "natural": [
+      "natural"
+    ],
+    "pigment": [
+      "pigment",
+      "pigments"
+    ],
+    "however": [
+      "However"
+    ],
+    "shiny": [
+      "shiny"
+    ],
+    "paint": [
+      "paint"
+    ],
+    "tiny": [
+      "tiny"
+    ],
+    "structure": [
+      "structure",
+      "structures"
+    ],
+    "bounce": [
+      "bounce"
+    ],
+    "light": [
+      "light"
+    ],
+    "shine": [
+      "shine"
+    ],
+    "shape": [
+      "shape"
+    ],
+    "male": [
+      "Male",
+      "males"
+    ],
+    "female": [
+      "female",
+      "Females"
+    ],
+    "adult": [
+      "Adult",
+      "adults"
+    ],
+    "bright": [
+      "brighter"
+    ],
+    "dull": [
+      "duller"
+    ],
+    "hide": [
+      "hide"
+    ],
+    "observe": [
+      "observe"
+    ],
+    "drop": [
+      "drop"
+    ],
+    "mixed": [
+      "mixed"
+    ],
+    "spot": [
+      "spot",
+      "spots",
+      "spotted"
+    ],
+    "match": [
+      "match",
+      "matching"
+    ],
+    "perfectly": [
+      "perfectly"
+    ],
+    "protective": [
+      "protective"
+    ],
+    "coloration": [
+      "coloration"
+    ],
+    "fox": [
+      "fox",
+      "foxes"
+    ],
+    "eagle": [
+      "eagle",
+      "eagles"
+    ],
+    "clever": [
+      "clever"
+    ],
+    "survival": [
+      "survival"
+    ],
+    "bird": [
+      "bird",
+      "birds"
+    ],
+    "ground": [
+      "ground"
+    ],
+    "leaf": [
+      "leaf",
+      "leaves"
+    ],
+    "egg": [
+      "egg",
+      "eggs"
+    ]
   },
 
-  vocab: [
+  vocab:   [
     {
       "w": "recent",
       "ipa": "/ˈriːsnt/",
@@ -127,6 +245,54 @@ module.exports = {
       "note": "副词 recently（最近）；in recent months 在最近几个月里",
       "ex": "In recent months, the weather has changed a lot.",
       "exZh": "最近几个月天气变化很大。"
+    },
+    {
+      "w": "attention",
+      "ipa": "/əˈtenʃn/",
+      "pos": "n.",
+      "zh": "注意，关注",
+      "core": true,
+      "form": [
+        [
+          "at-",
+          "加强语气（ad- 的变体）"
+        ],
+        [
+          "tent",
+          "伸展（同 tend）"
+        ],
+        [
+          "-ion",
+          "名词后缀"
+        ]
+      ],
+      "note": "pay attention to sth 注意某事；不可数，不说 an attention",
+      "ex": "Students should pay attention to the teacher.",
+      "exZh": "学生应该注意听老师讲。"
+    },
+    {
+      "w": "scientist",
+      "ipa": "/ˈsaɪəntɪst/",
+      "pos": "n.",
+      "zh": "科学家",
+      "core": false,
+      "form": [
+        [
+          "sci",
+          "知道（拉丁 scire，同 know）"
+        ],
+        [
+          "-ent",
+          "…的"
+        ],
+        [
+          "-ist",
+          "人"
+        ]
+      ],
+      "note": "science 科学 → scientist 科学家；复数 scientists",
+      "ex": "Scientists study birds in North America.",
+      "exZh": "科学家研究北美的鸟类。"
     },
     {
       "w": "wild",
@@ -215,6 +381,26 @@ module.exports = {
       "exZh": "秋天树叶变黄。"
     },
     {
+      "w": "fallen",
+      "ipa": "/ˈfɔːlən/",
+      "pos": "adj.",
+      "zh": "落下的，倒下的",
+      "core": false,
+      "form": [
+        [
+          "fall",
+          "落下"
+        ],
+        [
+          "-en",
+          "过去分词后缀"
+        ]
+      ],
+      "note": "fall 的过去分词 fallen 可作形容词；fallen leaves 落叶",
+      "ex": "Birds walk among the fallen leaves.",
+      "exZh": "鸟儿在落叶间走动。"
+    },
+    {
       "w": "feather",
       "ipa": "/ˈfeðər/",
       "pos": "n.",
@@ -229,6 +415,26 @@ module.exports = {
       "note": "复数 feathers；birds of a feather 同类的人",
       "ex": "Each feather protects the bird from rain.",
       "exZh": "每根羽毛都保护这只鸟不受雨淋。"
+    },
+    {
+      "w": "closely",
+      "ipa": "/ˈkloʊsli/",
+      "pos": "adv.",
+      "zh": "仔细地，密切地",
+      "core": false,
+      "form": [
+        [
+          "close",
+          "近的"
+        ],
+        [
+          "-ly",
+          "副词后缀"
+        ]
+      ],
+      "note": "look closely at 凑近仔细看；close 作形容词读 /kloʊs/，作动词读 /kloʊz/",
+      "ex": "Let us look closely at the feathers.",
+      "exZh": "让我们仔细看看这些羽毛。"
     },
     {
       "w": "protect",
@@ -252,6 +458,22 @@ module.exports = {
       "exZh": "羽毛保护这只鸟不受寒冷。"
     },
     {
+      "w": "copper",
+      "ipa": "/ˈkɑːpər/",
+      "pos": "n.",
+      "zh": "铜；铜色",
+      "core": false,
+      "form": [
+        [
+          "copper",
+          "拉丁语 cuprum（源自塞浦路斯岛），整体记忆"
+        ]
+      ],
+      "note": "原文 copper patterns 指“铜色的花纹”；铜的化学符号是 Cu",
+      "ex": "The feather shows a copper pattern.",
+      "exZh": "这根羽毛上有铜色的花纹。"
+    },
+    {
       "w": "pattern",
       "ipa": "/ˈpætərn/",
       "pos": "n.",
@@ -266,6 +488,26 @@ module.exports = {
       "note": "复数 patterns；a matching pattern 相配的花纹；behavior pattern 行为模式",
       "ex": "The feathers have brown and black patterns.",
       "exZh": "这些羽毛有棕色和黑色的花纹。"
+    },
+    {
+      "w": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv.",
+      "zh": "实际上，其实",
+      "core": true,
+      "form": [
+        [
+          "actual",
+          "实际的"
+        ],
+        [
+          "-ly",
+          "副词后缀"
+        ]
+      ],
+      "note": "用来纠正或补充事实，常译“其实”；形容词 actual 实际的",
+      "ex": "How many colors can we actually find?",
+      "exZh": "我们到底能找到多少种颜色？"
     },
     {
       "w": "special",
@@ -308,6 +550,22 @@ module.exports = {
       "note": "nature 自然 → natural 天然的 → naturally 自然地",
       "ex": "These colors come from natural pigments.",
       "exZh": "这些颜色来自天然色素。"
+    },
+    {
+      "w": "pigment",
+      "ipa": "/ˈpɪɡmənt/",
+      "pos": "n.",
+      "zh": "色素，颜料",
+      "core": true,
+      "form": [
+        [
+          "pigment",
+          "拉丁语 pigmentum「颜料」，整体记忆"
+        ]
+      ],
+      "note": "生物课说的“色素”，可数，复数 pigments；与 paint（油漆）不同",
+      "ex": "Pigments inside the feather make the brown color.",
+      "exZh": "羽毛里的色素形成了棕色。"
     },
     {
       "w": "however",
@@ -385,6 +643,43 @@ module.exports = {
       "exZh": "微小的结构把光反射回来。"
     },
     {
+      "w": "structure",
+      "ipa": "/ˈstrʌktʃər/",
+      "pos": "n.",
+      "zh": "结构，构造",
+      "core": true,
+      "form": [
+        [
+          "struct",
+          "建造（拉丁 struere）"
+        ],
+        [
+          "-ure",
+          "名词后缀"
+        ]
+      ],
+      "note": "动词 construct 建造 → 名词 structure 结构；复数 structures",
+      "ex": "The feather has tiny structures inside.",
+      "exZh": "羽毛内部有微小的结构。"
+    },
+    {
+      "w": "bounce",
+      "ipa": "/baʊns/",
+      "pos": "v.",
+      "zh": "（使）反弹，弹回",
+      "core": true,
+      "form": [
+        [
+          "bounce",
+          "拟声词，整体记忆"
+        ]
+      ],
+      "infl": "过去式 bounced；过去分词 bounced；现在分词 bouncing；三单 bounces",
+      "note": "bounce light back 把光反射回来；bounce back 反弹、恢复",
+      "ex": "The structures bounce light back to our eyes.",
+      "exZh": "这些结构把光反射到我们眼里。"
+    },
+    {
       "w": "light",
       "ipa": "/laɪt/",
       "pos": "n.",
@@ -399,6 +694,23 @@ module.exports = {
       "note": "此处不可数；light 还可作“轻的”“浅色的”“点燃”",
       "ex": "Sunlight is a kind of natural light.",
       "exZh": "阳光是一种自然光。"
+    },
+    {
+      "w": "shine",
+      "ipa": "/ʃaɪn/",
+      "pos": "n. / v.",
+      "zh": "光泽；发光，照耀",
+      "core": false,
+      "form": [
+        [
+          "shine",
+          "古英语 scīnan，整体记忆"
+        ]
+      ],
+      "infl": "过去式 shone；过去分词 shone；现在分词 shining；三单 shines",
+      "note": "原文 the shine is real 里的 shine 是名词；形容词是 shiny",
+      "ex": "The shine on the feather is real.",
+      "exZh": "羽毛上的光泽是真实的。"
     },
     {
       "w": "shape",
@@ -612,6 +924,70 @@ module.exports = {
       "exZh": "它的棕色羽毛与地面完全相配。"
     },
     {
+      "w": "perfectly",
+      "ipa": "/ˈpɜːrfɪktli/",
+      "pos": "adv.",
+      "zh": "完美地，完全地",
+      "core": true,
+      "form": [
+        [
+          "perfect",
+          "完美的"
+        ],
+        [
+          "-ly",
+          "副词后缀"
+        ]
+      ],
+      "note": "perfect 本身已表“完全”，一般不说 more perfect；perfectly well 完全没问题",
+      "ex": "The feathers match the ground perfectly.",
+      "exZh": "羽毛与地面完全相配。"
+    },
+    {
+      "w": "protective",
+      "ipa": "/prəˈtektɪv/",
+      "pos": "adj.",
+      "zh": "保护性的，防护的",
+      "core": false,
+      "form": [
+        [
+          "pro-",
+          "向前"
+        ],
+        [
+          "tect",
+          "覆盖"
+        ],
+        [
+          "-ive",
+          "形容词后缀"
+        ]
+      ],
+      "note": "protect 保护 → protection 保护 → protective 保护性的；protective coloration 保护色",
+      "ex": "This pattern is called protective coloration.",
+      "exZh": "这种花纹叫保护色。"
+    },
+    {
+      "w": "coloration",
+      "ipa": "/ˌkʌləˈreɪʃn/",
+      "pos": "n.",
+      "zh": "色彩，（动植物的）配色",
+      "core": false,
+      "form": [
+        [
+          "color",
+          "颜色"
+        ],
+        [
+          "-ation",
+          "名词后缀"
+        ]
+      ],
+      "note": "生物学用词；protective coloration 保护色；英式也写 colouration",
+      "ex": "Protective coloration helps animals hide.",
+      "exZh": "保护色能帮动物藏起来。"
+    },
+    {
       "w": "fox",
       "ipa": "/fɑːks/",
       "pos": "n.",
@@ -659,6 +1035,126 @@ module.exports = {
       "note": "同义 smart；be clever at 擅长；反义 stupid",
       "ex": "The clever wild turkey hides in the leaves.",
       "exZh": "这只聪明的野火鸡藏在落叶里。"
+    },
+    {
+      "w": "survival",
+      "ipa": "/sərˈvaɪvl/",
+      "pos": "n.",
+      "zh": "生存，存活",
+      "core": true,
+      "form": [
+        [
+          "sur-",
+          "超过，在上"
+        ],
+        [
+          "viv",
+          "活（拉丁 vivere）"
+        ],
+        [
+          "-al",
+          "名词后缀"
+        ]
+      ],
+      "note": "survive 幸存 → survival 生存；a tool for survival 生存工具",
+      "ex": "Feathers are a tool for survival.",
+      "exZh": "羽毛是一种生存工具。"
+    },
+    {
+      "w": "bird",
+      "ipa": "/bɜːrd/",
+      "pos": "n.",
+      "zh": "鸟",
+      "core": false,
+      "form": [
+        [
+          "bird",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "复数 birds；a wild bird 野鸟",
+      "ex": "The bird has colorful feathers.",
+      "exZh": "这只鸟有彩色的羽毛。"
+    },
+    {
+      "w": "ground",
+      "ipa": "/ɡraʊnd/",
+      "pos": "n.",
+      "zh": "地面",
+      "core": false,
+      "form": [
+        [
+          "ground",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "on the ground 在地上",
+      "ex": "The turkey walks on the ground.",
+      "exZh": "火鸡在地面上走。"
+    },
+    {
+      "w": "leaf",
+      "ipa": "/liːf/",
+      "pos": "n.",
+      "zh": "树叶",
+      "core": false,
+      "form": [
+        [
+          "leaf",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "复数 leaves（f 变 v 加 -es）",
+      "ex": "A leaf falls from the tree.",
+      "exZh": "一片树叶从树上落下。"
+    },
+    {
+      "w": "egg",
+      "ipa": "/eɡ/",
+      "pos": "n.",
+      "zh": "蛋",
+      "core": false,
+      "form": [
+        [
+          "egg",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "复数 eggs；sit on eggs 孵蛋",
+      "ex": "The female bird sits on the eggs.",
+      "exZh": "雌鸟坐在蛋上。"
+    },
+    {
+      "w": "fox",
+      "ipa": "/fɑːks/",
+      "pos": "n.",
+      "zh": "狐狸",
+      "core": false,
+      "form": [
+        [
+          "fox",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "复数 foxes",
+      "ex": "A fox may eat the bird.",
+      "exZh": "狐狸可能会吃鸟。"
+    },
+    {
+      "w": "eagle",
+      "ipa": "/ˈiːɡl/",
+      "pos": "n.",
+      "zh": "鹰",
+      "core": false,
+      "form": [
+        [
+          "eagle",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "复数 eagles",
+      "ex": "An eagle can see small animals from high up.",
+      "exZh": "鹰能从高处看到小动物。"
     }
   ],
 

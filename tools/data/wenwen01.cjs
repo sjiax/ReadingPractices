@@ -3,8 +3,8 @@ module.exports = {
   no: 1,
   titleEn: 'A Letter of Thanks on Labor Thanksgiving Day',
   titleZh: '劳动感谢日的一封感谢信',
-  level: '初一 · 词汇难度按初中一年级筛选',
-  gradeZh: '初一',
+  level: '中职三年级 · 词汇难度按初中一年级筛选',
+  gradeZh: '中职三年级',
   student: 'wenwen',
   studentZh: '文文',
   source: '阅读练习1(答案ABCDD)',
@@ -58,52 +58,163 @@ module.exports = {
   ],
 
   // 文中实际出现的词形（逐句高亮匹配用）
-  forms: {
-    celebrate: ['celebrates'],
-    special: ['special'],
-    includes: ['includes'],
-    anyone: ['anyone'],
-    daily: ['daily'],
-    learn: ['learn'],
-    decide: ['decided'],
-    choose: ['chose'],
-    safe: ['safe'],
-    important: ['important'],
-    during: ['during'],
-    exactly: ['exactly'],
-    buying: ['buying'],
-    government: ['government'],
-    explain: ['explains'],
-    value: ['value'],
-    production: ['production'],
-    gratitude: ['gratitude'],
-    respect: ['respect'],
-    society: ['society'],
-    'primary school': ['primary schools'],
-    ceremony: ['ceremony'],
-    recognition: ['recognition'],
-    recently: ['recently'],
-    colorful: ['colorful'],
-    message: ['message'],
-    hallway: ['hallway'],
-    tidy: ['tidy'],
-    sweep: ['sweeping'],
-    describe: ['described'],
-    appreciate: ['appreciate'],
-    expensive: ['expensive'],
-    real: ['real'],
-    simple: ['simple'],
-    specific: ['specific'],
-    detail: ['details'],
-    effort: ['effort'],
-    valuable: ['valuable'],
-    receive: ['received'],
-    smile: ['smiled'],
-    brightly: ['brightly'],
-    lesson: ['lesson'],
-    everyone: ['everyone'],
-    'hand-drawn': ['hand-drawn'],
-    'hard-working': ['hard-working']
+  forms:   {
+    "celebrate": [
+      "celebrates"
+    ],
+    "special": [
+      "special"
+    ],
+    "includes": [
+      "includes"
+    ],
+    "anyone": [
+      "anyone"
+    ],
+    "daily": [
+      "daily"
+    ],
+    "learn": [
+      "learn"
+    ],
+    "decide": [
+      "decided"
+    ],
+    "choose": [
+      "chose"
+    ],
+    "safe": [
+      "safe"
+    ],
+    "important": [
+      "important"
+    ],
+    "during": [
+      "during"
+    ],
+    "exactly": [
+      "exactly"
+    ],
+    "buying": [
+      "buying"
+    ],
+    "government": [
+      "government"
+    ],
+    "explain": [
+      "explains"
+    ],
+    "value": [
+      "value"
+    ],
+    "production": [
+      "production"
+    ],
+    "gratitude": [
+      "gratitude"
+    ],
+    "respect": [
+      "respect"
+    ],
+    "society": [
+      "society"
+    ],
+    "primary school": [
+      "primary schools"
+    ],
+    "ceremony": [
+      "ceremony"
+    ],
+    "recognition": [
+      "recognition"
+    ],
+    "recently": [
+      "recently"
+    ],
+    "colorful": [
+      "colorful"
+    ],
+    "message": [
+      "message"
+    ],
+    "hallway": [
+      "hallway"
+    ],
+    "tidy": [
+      "tidy"
+    ],
+    "sweep": [
+      "sweeping"
+    ],
+    "describe": [
+      "described"
+    ],
+    "appreciate": [
+      "appreciate"
+    ],
+    "expensive": [
+      "expensive"
+    ],
+    "real": [
+      "real"
+    ],
+    "simple": [
+      "simple"
+    ],
+    "specific": [
+      "specific"
+    ],
+    "detail": [
+      "details"
+    ],
+    "effort": [
+      "effort"
+    ],
+    "valuable": [
+      "valuable"
+    ],
+    "receive": [
+      "received"
+    ],
+    "smile": [
+      "smiled"
+    ],
+    "brightly": [
+      "brightly"
+    ],
+    "lesson": [
+      "lesson"
+    ],
+    "everyone": [
+      "everyone"
+    ],
+    "hand-drawn": [
+      "hand-drawn"
+    ],
+    "hard-working": [
+      "hard-working"
+    ],
+    "holiday": [
+      "holiday"
+    ],
+    "worker": [
+      "worker",
+      "workers"
+    ],
+    "letter": [
+      "letter",
+      "letters"
+    ],
+    "cleaner": [
+      "cleaner",
+      "cleaners"
+    ],
+    "gift": [
+      "gift"
+    ],
+    "heart": [
+      "heart"
+    ]
   },
 
   // 可在原文中直接高亮的短语（含 sb/sth/… 的抽象短语不参与行内高亮）
@@ -117,7 +228,7 @@ module.exports = {
     'next to': ['next to']
   },
 
-  vocab: [
+  vocab:   [
     {
       "w": "celebrate",
       "ipa": "/ˈselɪbreɪt/",
@@ -159,6 +270,30 @@ module.exports = {
       "note": "special needs 特殊需要；especially 尤其",
       "ex": "It is a special day for workers.",
       "exZh": "这是劳动者的一个特别日子。"
+    },
+    {
+      "w": "includes",
+      "ipa": "/ɪnˈkluːdz/",
+      "pos": "v.",
+      "zh": "包含，包括（include 的第三人称单数）",
+      "form": [
+        [
+          "in-",
+          "进入"
+        ],
+        [
+          "clud",
+          "关闭（同 close）"
+        ],
+        [
+          "-es",
+          "第三人称单数词尾"
+        ]
+      ],
+      "infl": "原形 include；过去式 included；过去分词 included；现在分词 including",
+      "note": "原形 include；名词 inclusion（包含）；反义 exclude（排除）",
+      "ex": "The price includes breakfast.",
+      "exZh": "这个价格包含早餐。"
     },
     {
       "w": "government",
@@ -222,6 +357,49 @@ module.exports = {
       "exZh": "我们应该重视清洁工的工作。"
     },
     {
+      "w": "production",
+      "ipa": "/prəˈdʌkʃn/",
+      "pos": "n.",
+      "zh": "生产，生产劳动",
+      "form": [
+        [
+          "pro-",
+          "向前"
+        ],
+        [
+          "duct",
+          "引导（同 conduct）"
+        ],
+        [
+          "-ion",
+          "名词后缀"
+        ]
+      ],
+      "note": "动词 produce（生产）；同族 introduce、reduce",
+      "ex": "The factory increased its production last year.",
+      "exZh": "这家工厂去年提高了产量。"
+    },
+    {
+      "w": "gratitude",
+      "ipa": "/ˈɡrætɪtuːd/",
+      "pos": "n.",
+      "zh": "感激，感恩",
+      "core": true,
+      "form": [
+        [
+          "grat-",
+          "感谢、令人愉快（同 grateful）"
+        ],
+        [
+          "-itude",
+          "名词后缀，表状态"
+        ]
+      ],
+      "note": "形容词 grateful（感激的）；近义词 thankfulness",
+      "ex": "She wrote a letter to show her gratitude.",
+      "exZh": "她写了一封信来表达感激。"
+    },
+    {
       "w": "respect",
       "ipa": "/rɪˈspekt/",
       "pos": "v. / n.",
@@ -241,6 +419,26 @@ module.exports = {
       "note": "原义\"回头再看一眼\"→ 看重、尊敬；形容词 respectful",
       "ex": "We should respect everyone who works hard.",
       "exZh": "我们应该尊重每一位努力工作的人。"
+    },
+    {
+      "w": "society",
+      "ipa": "/səˈsaɪəti/",
+      "pos": "n.",
+      "zh": "社会",
+      "core": true,
+      "form": [
+        [
+          "soci-",
+          "同伴、联合（同 social）"
+        ],
+        [
+          "-ety",
+          "名词后缀"
+        ]
+      ],
+      "note": "形容词 social（社会的）；socialist 社会主义者",
+      "ex": "Cleaners are important workers in society.",
+      "exZh": "清洁工是社会中重要的劳动者。"
     },
     {
       "w": "anyone",
@@ -400,6 +598,30 @@ module.exports = {
       "note": "decide to do sth 决定做某事；名词 decision",
       "ex": "The class decided to write letters.",
       "exZh": "这个班决定写感谢信。"
+    },
+    {
+      "w": "recognition",
+      "ipa": "/ˌrekəɡˈnɪʃn/",
+      "pos": "n.",
+      "zh": "认可，承认；认出",
+      "core": true,
+      "form": [
+        [
+          "re-",
+          "再"
+        ],
+        [
+          "cogn",
+          "知道（同 know）"
+        ],
+        [
+          "-ition",
+          "名词后缀"
+        ]
+      ],
+      "note": "动词 recognize（认出）→ 名词 recognition",
+      "ex": "The letter is a form of recognition of her work.",
+      "exZh": "这封信是对她工作的一种认可。"
     },
     {
       "w": "recently",
@@ -592,6 +814,52 @@ module.exports = {
       "exZh": "那正是我的意思。"
     },
     {
+      "w": "appreciate",
+      "ipa": "/əˈpriːʃieɪt/",
+      "pos": "v.",
+      "zh": "感激；欣赏",
+      "core": true,
+      "form": [
+        [
+          "ap-",
+          "= ad-，朝向"
+        ],
+        [
+          "preci",
+          "价格、价值（同 price）"
+        ],
+        [
+          "-ate",
+          "动词后缀"
+        ]
+      ],
+      "infl": "过去式 appreciated；过去分词 appreciated；现在分词 appreciating；三单 appreciates",
+      "note": "原义\"看出价值\"→ 欣赏、感激；名词 appreciation",
+      "ex": "We really appreciate your help.",
+      "exZh": "我们非常感激你的帮助。"
+    },
+    {
+      "w": "buying",
+      "ipa": "/ˈbaɪɪŋ/",
+      "pos": "v.",
+      "zh": "买（buy 的动名词／现在分词）",
+      "core": true,
+      "form": [
+        [
+          "buy",
+          "买"
+        ],
+        [
+          "-ing",
+          "动名词后缀"
+        ]
+      ],
+      "infl": "原形 buy；过去式 bought；过去分词 bought；现在分词 buying",
+      "note": "mean doing sth 意味着做某事；mean to do sth 打算做某事",
+      "ex": "To appreciate someone does not mean buying an expensive gift.",
+      "exZh": "感激一个人并不意味着要买昂贵的礼物。"
+    },
+    {
       "w": "expensive",
       "ipa": "/ɪkˈspensɪv/",
       "pos": "adj.",
@@ -617,6 +885,22 @@ module.exports = {
       "exZh": "昂贵的礼物不一定是最好的。"
     },
     {
+      "w": "real",
+      "ipa": "/ˈriːəl/",
+      "pos": "adj.",
+      "zh": "真正的，真实的",
+      "core": true,
+      "form": [
+        [
+          "real",
+          "整体记忆（拉丁 res 事物）"
+        ]
+      ],
+      "note": "real life 现实生活；副词 really 真正地",
+      "ex": "Real gratitude comes from the heart.",
+      "exZh": "真正的感激来自内心。"
+    },
+    {
       "w": "simple",
       "ipa": "/ˈsɪmpl/",
       "pos": "adj.",
@@ -636,6 +920,87 @@ module.exports = {
       "note": "反义 complex（复杂的）；keep it simple 保持简单",
       "ex": "A simple letter is enough.",
       "exZh": "一封简单的信就够了。"
+    },
+    {
+      "w": "specific",
+      "ipa": "/spəˈsɪfɪk/",
+      "pos": "adj.",
+      "zh": "具体的，明确的",
+      "form": [
+        [
+          "spec-",
+          "看（同 spectacle 景象）"
+        ],
+        [
+          "-ific",
+          "形容词后缀"
+        ]
+      ],
+      "infl": "比较级 more specific；最高级 most specific",
+      "note": "动词 specify（明确说明）；名词 specifics（具体细节）",
+      "ex": "Please give me a specific example.",
+      "exZh": "请给我一个具体的例子。"
+    },
+    {
+      "w": "detail",
+      "ipa": "/ˈdiːteɪl/",
+      "pos": "n.",
+      "zh": "细节，详情",
+      "core": true,
+      "form": [
+        [
+          "de-",
+          "分开、向下"
+        ],
+        [
+          "tail",
+          "切（同 tailor 裁缝）"
+        ]
+      ],
+      "note": "原义\"切成小块\"→ 细目、细节；in detail 详细地",
+      "ex": "The letter is full of details about her work.",
+      "exZh": "这封信里写满了关于她工作的细节。"
+    },
+    {
+      "w": "effort",
+      "ipa": "/ˈefərt/",
+      "pos": "n.",
+      "zh": "努力，付出",
+      "core": true,
+      "form": [
+        [
+          "ef-",
+          "= ex-，向外"
+        ],
+        [
+          "fort",
+          "力量（同 force）"
+        ]
+      ],
+      "note": "make an effort to do sth 努力做某事",
+      "ex": "Thank you for your effort.",
+      "exZh": "谢谢你的付出。"
+    },
+    {
+      "w": "valuable",
+      "ipa": "/ˈvæljuəbl/",
+      "pos": "adj.",
+      "zh": "宝贵的，有价值的",
+      "core": true,
+      "form": [
+        [
+          "value",
+          "价值"
+        ],
+        [
+          "-able",
+          "形容词后缀，能……的"
+        ]
+      ],
+      "infl": "比较级 more valuable；最高级 most valuable",
+      "note": "反义词 worthless（无价值的）；valuables 贵重物品",
+      "ex": "This lesson is valuable for children.",
+      "exZh": "这一课对孩子们很有价值。"
     },
     {
       "w": "receive",
@@ -674,6 +1039,44 @@ module.exports = {
       "note": "smile at sb 对某人微笑",
       "ex": "She smiled brightly at the children.",
       "exZh": "她对孩子们灿烂地笑了。"
+    },
+    {
+      "w": "brightly",
+      "ipa": "/ˈbraɪtli/",
+      "pos": "adv.",
+      "zh": "明亮地；灿烂地",
+      "form": [
+        [
+          "bright",
+          "明亮的"
+        ],
+        [
+          "-ly",
+          "副词后缀"
+        ]
+      ],
+      "note": "smile brightly 笑得很灿烂；形容词 bright",
+      "ex": "She smiled brightly at the children.",
+      "exZh": "她对孩子们灿烂地笑了。"
+    },
+    {
+      "w": "hand-drawn",
+      "ipa": "/ˌhænd ˈdrɔːn/",
+      "pos": "adj.",
+      "zh": "手绘的，手画的",
+      "form": [
+        [
+          "hand",
+          "手"
+        ],
+        [
+          "drawn",
+          "draw 的过去分词，画"
+        ]
+      ],
+      "note": "复合形容词；同类 hand-made（手工的）",
+      "ex": "She kept the hand-drawn letter.",
+      "exZh": "她收下了那封手绘的信。"
     },
     {
       "w": "lesson",
@@ -731,6 +1134,110 @@ module.exports = {
       "note": "复合形容词；名词短语 a hard worker（勤奋的人）",
       "ex": "Farmers are hard-working people.",
       "exZh": "农民是勤劳的人。"
+    },
+    {
+      "w": "holiday",
+      "ipa": "/ˈhɑːlədeɪ/",
+      "pos": "n.",
+      "zh": "假日，节日",
+      "core": false,
+      "form": [
+        [
+          "holiday",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "summer holiday 暑假；on holiday 在度假",
+      "ex": "This holiday is in November.",
+      "exZh": "这个节日在十一月。"
+    },
+    {
+      "w": "worker",
+      "ipa": "/ˈwɜːrkər/",
+      "pos": "n.",
+      "zh": "工人，工作者",
+      "core": false,
+      "form": [
+        [
+          "work",
+          "工作"
+        ],
+        [
+          "-er",
+          "人"
+        ]
+      ],
+      "note": "work（工作）+ -er（人）；复数 workers",
+      "ex": "Every worker needs respect.",
+      "exZh": "每个劳动者都需要尊重。"
+    },
+    {
+      "w": "letter",
+      "ipa": "/ˈletər/",
+      "pos": "n.",
+      "zh": "信；字母",
+      "core": false,
+      "form": [
+        [
+          "letter",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "write a letter 写信；复数 letters",
+      "ex": "She wrote a thank-you letter.",
+      "exZh": "她写了一封感谢信。"
+    },
+    {
+      "w": "cleaner",
+      "ipa": "/ˈkliːnər/",
+      "pos": "n.",
+      "zh": "清洁工；清洁剂",
+      "core": false,
+      "form": [
+        [
+          "clean",
+          "打扫"
+        ],
+        [
+          "-er",
+          "人"
+        ]
+      ],
+      "note": "clean（打扫）+ -er（人）；复数 cleaners",
+      "ex": "The cleaner keeps our school tidy.",
+      "exZh": "清洁工把学校保持得很整洁。"
+    },
+    {
+      "w": "gift",
+      "ipa": "/ɡɪft/",
+      "pos": "n.",
+      "zh": "礼物",
+      "core": false,
+      "form": [
+        [
+          "gift",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "a small gift 小礼物；buy a gift 买礼物",
+      "ex": "A gift is not always expensive.",
+      "exZh": "礼物不一定昂贵。"
+    },
+    {
+      "w": "heart",
+      "ipa": "/hɑːrt/",
+      "pos": "n.",
+      "zh": "心；内心",
+      "core": false,
+      "form": [
+        [
+          "heart",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "from the heart 发自内心",
+      "ex": "Real thanks comes from the heart.",
+      "exZh": "真正的感谢来自内心。"
     }
   ],
 

@@ -4,8 +4,8 @@ module.exports = {
   no: 2,
   titleEn: 'The Secret of a Shorter Subway Transfer',
   titleZh: '地铁换乘怎么少走路',
-  level: '初一 · 词汇难度按初中一年级筛选',
-  gradeZh: '初一',
+  level: '中职三年级 · 词汇难度按初中一年级筛选',
+  gradeZh: '中职三年级',
   student: 'wenwen',
   studentZh: '文文',
   source: '阅读练习2（答案暂无）',
@@ -64,50 +64,161 @@ module.exports = {
   ],
 
   // 文中实际出现的词形（行内高亮用）
-  forms: {
-    subway: ['subway'],
-    however: ['however'],
-    confusing: ['confusing'],
-    rider: ['riders'],
-    planner: ['planners'],
-    design: ['design'],
-    interchange: ['interchange'],
-    special: ['special'],
-    signage: ['signage'],
-    apart: ['apart'],
-    correct: ['correct'],
-    platform: ['platform'],
-    alone: ['alone'],
-    direction: ['direction', 'directions'],
-    carefully: ['carefully'],
-    opposite: ['opposite'],
-    navigation: ['navigation'],
-    detail: ['detail'],
-    board: ['boards'],
-    arrow: ['arrows'],
-    path: ['path', 'paths'],
-    safely: ['safely'],
-    transfer: ['transfer'],
-    colored: ['colored'],
-    guide: ['guide'],
-    choice: ['choice'],
-    wheelchair: ['wheelchair'],
-    modern: ['modern'],
-    focus: ['focus'],
-    heavily: ['heavily'],
-    accessibility: ['accessibility'],
-    passenger: ['passengers'],
-    smooth: ['smoother'],
-    route: ['route'],
-    elevator: ['elevators'],
-    specific: ['specific'],
-    accessible: ['accessible'],
-    hall: ['hall'],
-    match: ['matches'],
-    final: ['final'],
-    destination: ['destination'],
-    daily: ['daily'],
-    friendly: ['friendlier']
+  forms:   {
+    "subway": [
+      "subway"
+    ],
+    "however": [
+      "however"
+    ],
+    "confusing": [
+      "confusing"
+    ],
+    "rider": [
+      "riders"
+    ],
+    "planner": [
+      "planners"
+    ],
+    "design": [
+      "design"
+    ],
+    "interchange": [
+      "interchange"
+    ],
+    "special": [
+      "special"
+    ],
+    "signage": [
+      "signage"
+    ],
+    "apart": [
+      "apart"
+    ],
+    "correct": [
+      "correct"
+    ],
+    "platform": [
+      "platform"
+    ],
+    "alone": [
+      "alone"
+    ],
+    "direction": [
+      "direction",
+      "directions"
+    ],
+    "carefully": [
+      "carefully"
+    ],
+    "opposite": [
+      "opposite"
+    ],
+    "navigation": [
+      "navigation"
+    ],
+    "detail": [
+      "detail"
+    ],
+    "board": [
+      "boards"
+    ],
+    "arrow": [
+      "arrows"
+    ],
+    "path": [
+      "path",
+      "paths"
+    ],
+    "safely": [
+      "safely"
+    ],
+    "transfer": [
+      "transfer"
+    ],
+    "colored": [
+      "colored"
+    ],
+    "guide": [
+      "guide"
+    ],
+    "choice": [
+      "choice"
+    ],
+    "wheelchair": [
+      "wheelchair"
+    ],
+    "modern": [
+      "modern"
+    ],
+    "focus": [
+      "focus"
+    ],
+    "heavily": [
+      "heavily"
+    ],
+    "accessibility": [
+      "accessibility"
+    ],
+    "passenger": [
+      "passengers"
+    ],
+    "smooth": [
+      "smoother"
+    ],
+    "route": [
+      "route"
+    ],
+    "elevator": [
+      "elevators"
+    ],
+    "specific": [
+      "specific"
+    ],
+    "accessible": [
+      "accessible"
+    ],
+    "hall": [
+      "hall"
+    ],
+    "match": [
+      "matches"
+    ],
+    "final": [
+      "final"
+    ],
+    "destination": [
+      "destination"
+    ],
+    "daily": [
+      "daily"
+    ],
+    "friendly": [
+      "friendlier"
+    ],
+    "city": [
+      "city",
+      "cities"
+    ],
+    "line": [
+      "line",
+      "lines"
+    ],
+    "station": [
+      "station",
+      "stations"
+    ],
+    "map": [
+      "map",
+      "maps"
+    ],
+    "train": [
+      "train",
+      "trains"
+    ],
+    "stairs": [
+      "stairs"
+    ]
   },
 
   // 原文里能字面命中的短语（只决定是否涂绿底）
@@ -152,7 +263,7 @@ module.exports = {
 
   // 生词 43 个，按出现先后；标准：初中一年级（初一没学过的都收）
   // 形容词写比较级/最高级，动词写时态变化（infl 字段）
-  vocab: [
+  vocab:   [
     {
       "w": "subway",
       "ipa": "/ˈsʌbweɪ/",
@@ -275,6 +386,26 @@ module.exports = {
       "exZh": "这个车站的设计很智能。"
     },
     {
+      "w": "interchange",
+      "ipa": "/ˈɪntərtʃeɪndʒ/",
+      "pos": "n.",
+      "zh": "换乘站；互换",
+      "core": true,
+      "form": [
+        [
+          "inter-",
+          "相互（同 international）"
+        ],
+        [
+          "change",
+          "更换"
+        ]
+      ],
+      "note": "动词 interchange 表示“互换”；interchange station = 换乘站",
+      "ex": "This is a busy interchange station.",
+      "exZh": "这是一个繁忙的换乘站。"
+    },
+    {
       "w": "special",
       "ipa": "/ˈspeʃl/",
       "pos": "adj.",
@@ -294,6 +425,25 @@ module.exports = {
       "note": "special needs 特殊需要；especially 尤其",
       "ex": "Each line has a special color.",
       "exZh": "每条线路都有一个专属颜色。"
+    },
+    {
+      "w": "signage",
+      "ipa": "/ˈsaɪnɪdʒ/",
+      "pos": "n.",
+      "zh": "标识系统，标志",
+      "form": [
+        [
+          "sign",
+          "标志"
+        ],
+        [
+          "-age",
+          "名词后缀，表总称"
+        ]
+      ],
+      "note": "不可数名词；sign 指单个牌子，signage 指整套标识",
+      "ex": "Clear signage helps passengers.",
+      "exZh": "清晰的标识对乘客有帮助。"
     },
     {
       "w": "apart",
@@ -438,6 +588,26 @@ module.exports = {
       "note": "反义 same；opposite direction 反方向",
       "ex": "They walked in opposite directions.",
       "exZh": "他们朝相反的方向走了。"
+    },
+    {
+      "w": "navigation",
+      "ipa": "/ˌnævɪˈɡeɪʃn/",
+      "pos": "n.",
+      "zh": "导航，航行",
+      "core": true,
+      "form": [
+        [
+          "navig",
+          "航行（同 navy 海军）"
+        ],
+        [
+          "-ation",
+          "名词后缀"
+        ]
+      ],
+      "note": "动词 navigate；手机里的 navigation 就是“导航”",
+      "ex": "Good navigation saves time.",
+      "exZh": "良好的导航能省时间。"
     },
     {
       "w": "detail",
@@ -622,6 +792,123 @@ module.exports = {
       "exZh": "他坐轮椅。"
     },
     {
+      "w": "modern",
+      "ipa": "/ˈmɑːdərn/",
+      "pos": "adj.",
+      "zh": "现代的，现代化的",
+      "core": true,
+      "form": [
+        [
+          "mod",
+          "方式、尺度（同 mode 方式）"
+        ],
+        [
+          "-ern",
+          "形容词后缀"
+        ]
+      ],
+      "infl": "比较级 more modern；最高级 most modern",
+      "note": "modern stations 现代化车站；modern life 现代生活",
+      "ex": "Modern stations have elevators.",
+      "exZh": "现代化的车站有电梯。"
+    },
+    {
+      "w": "focus",
+      "ipa": "/ˈfoʊkəs/",
+      "pos": "v.",
+      "zh": "集中，专注于",
+      "core": true,
+      "form": [
+        [
+          "focus",
+          "焦点，整体记忆"
+        ]
+      ],
+      "infl": "过去式 focused；过去分词 focused；现在分词 focusing；三单 focuses",
+      "note": "focus on sth 专注于某事；the focus of attention 关注焦点",
+      "ex": "The design focuses on safety.",
+      "exZh": "这个设计着重于安全。"
+    },
+    {
+      "w": "heavily",
+      "ipa": "/ˈhevɪli/",
+      "pos": "adv.",
+      "zh": "在很大程度上；沉重地",
+      "form": [
+        [
+          "heavy",
+          "重的"
+        ],
+        [
+          "-ly",
+          "副词后缀"
+        ]
+      ],
+      "note": "rain heavily 雨下得大；focus heavily on 高度重视",
+      "ex": "It rained heavily last night.",
+      "exZh": "昨晚雨下得很大。"
+    },
+    {
+      "w": "accessibility",
+      "ipa": "/əkˌsesəˈbɪləti/",
+      "pos": "n.",
+      "zh": "无障碍；可及性",
+      "form": [
+        [
+          "access",
+          "进入"
+        ],
+        [
+          "-ible",
+          "能……的"
+        ],
+        [
+          "-ity",
+          "名词后缀"
+        ]
+      ],
+      "note": "形容词 accessible；指“人人都能方便使用”",
+      "ex": "The station is famous for its accessibility.",
+      "exZh": "这个车站以无障碍设计闻名。"
+    },
+    {
+      "w": "passenger",
+      "ipa": "/ˈpæsɪndʒər/",
+      "pos": "n.",
+      "zh": "乘客",
+      "core": true,
+      "form": [
+        [
+          "pass",
+          "经过"
+        ],
+        [
+          "-enger",
+          "表人的后缀"
+        ]
+      ],
+      "note": "同义 rider；passenger train 客车",
+      "ex": "Passengers waited on the platform.",
+      "exZh": "乘客们在站台上等候。"
+    },
+    {
+      "w": "smooth",
+      "ipa": "/smuːð/",
+      "pos": "adj.",
+      "zh": "平滑的，平顺的",
+      "core": true,
+      "form": [
+        [
+          "smooth",
+          "整体记忆（古英语 smōth）"
+        ]
+      ],
+      "infl": "比较级 smoother；最高级 smoothest",
+      "note": "比较级 smoother 就出现在课文里；也可作动词“使平整”",
+      "ex": "This route is smoother.",
+      "exZh": "这条路更平顺。"
+    },
+    {
       "w": "route",
       "ipa": "/ruːt/",
       "pos": "n.",
@@ -658,6 +945,46 @@ module.exports = {
       "exZh": "坐电梯去下一条线。"
     },
     {
+      "w": "specific",
+      "ipa": "/spəˈsɪfɪk/",
+      "pos": "adj.",
+      "zh": "特定的，具体的",
+      "form": [
+        [
+          "spec-",
+          "看（同 spectacle 景象）"
+        ],
+        [
+          "-ific",
+          "形容词后缀"
+        ]
+      ],
+      "infl": "比较级 more specific；最高级 most specific",
+      "note": "动词 specify（明确说明）；specific ≠ special（特殊的）",
+      "ex": "Take the path for a specific group.",
+      "exZh": "走那条为特定人群设置的路。"
+    },
+    {
+      "w": "accessible",
+      "ipa": "/əkˈsesəbl/",
+      "pos": "adj.",
+      "zh": "无障碍的；可进入的",
+      "form": [
+        [
+          "access",
+          "进入"
+        ],
+        [
+          "-ible",
+          "能……的"
+        ]
+      ],
+      "infl": "比较级 more accessible；最高级 most accessible",
+      "note": "be accessible to sb 对某人开放／可用",
+      "ex": "The elevator makes the station accessible.",
+      "exZh": "电梯让车站变得无障碍。"
+    },
+    {
       "w": "hall",
       "ipa": "/hɔːl/",
       "pos": "n.",
@@ -687,6 +1014,45 @@ module.exports = {
       "note": "match A with B 把 A 和 B 配对；名词“比赛、火柴”",
       "ex": "The color must match the line.",
       "exZh": "颜色必须和线路一致。"
+    },
+    {
+      "w": "final",
+      "ipa": "/ˈfaɪnl/",
+      "pos": "adj.",
+      "zh": "最后的，最终的",
+      "form": [
+        [
+          "fin",
+          "结束（同 finish）"
+        ],
+        [
+          "-al",
+          "形容词后缀"
+        ]
+      ],
+      "note": "finally 最后；the final decision 最终决定",
+      "ex": "Check your final destination.",
+      "exZh": "确认你的最终目的地。"
+    },
+    {
+      "w": "destination",
+      "ipa": "/ˌdestɪˈneɪʃn/",
+      "pos": "n.",
+      "zh": "目的地",
+      "core": true,
+      "form": [
+        [
+          "destin",
+          "注定、指定"
+        ],
+        [
+          "-ation",
+          "名词后缀"
+        ]
+      ],
+      "note": "final destination 终点站；动词 destine",
+      "ex": "Is this train going to my destination?",
+      "exZh": "这趟车到我的目的地吗？"
     },
     {
       "w": "daily",
@@ -727,6 +1093,102 @@ module.exports = {
       "note": "friendly 是形容词，不是副词；副词用 in a friendly way",
       "ex": "The new design is friendly to passengers.",
       "exZh": "新设计对乘客很友好。"
+    },
+    {
+      "w": "city",
+      "ipa": "/ˈsɪti/",
+      "pos": "n.",
+      "zh": "城市",
+      "core": false,
+      "form": [
+        [
+          "city",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "复数 cities（y 变 i 加 -es）",
+      "ex": "The city has a new subway line.",
+      "exZh": "这座城市有一条新地铁线。"
+    },
+    {
+      "w": "line",
+      "ipa": "/laɪn/",
+      "pos": "n.",
+      "zh": "线路；线",
+      "core": false,
+      "form": [
+        [
+          "line",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "subway line 地铁线；复数 lines",
+      "ex": "This line goes to the airport.",
+      "exZh": "这条线路开往机场。"
+    },
+    {
+      "w": "station",
+      "ipa": "/ˈsteɪʃn/",
+      "pos": "n.",
+      "zh": "车站",
+      "core": false,
+      "form": [
+        [
+          "station",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "subway station 地铁站；复数 stations",
+      "ex": "The station is very busy.",
+      "exZh": "这个车站很繁忙。"
+    },
+    {
+      "w": "map",
+      "ipa": "/mæp/",
+      "pos": "n.",
+      "zh": "地图",
+      "core": false,
+      "form": [
+        [
+          "map",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "read a map 看地图；复数 maps",
+      "ex": "Look at the map first.",
+      "exZh": "先看地图。"
+    },
+    {
+      "w": "train",
+      "ipa": "/treɪn/",
+      "pos": "n.",
+      "zh": "火车",
+      "core": false,
+      "form": [
+        [
+          "train",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "by train 乘火车；复数 trains",
+      "ex": "The train is coming.",
+      "exZh": "火车来了。"
+    },
+    {
+      "w": "stairs",
+      "ipa": "/sterz/",
+      "pos": "n.",
+      "zh": "楼梯",
+      "core": false,
+      "form": [
+        [
+          "stairs",
+          "复数，单数是 stair"
+        ]
+      ],
+      "note": "take the stairs 走楼梯",
+      "ex": "These stairs are hard for a wheelchair.",
+      "exZh": "这些楼梯对轮椅来说很难走。"
     }
   ],
 

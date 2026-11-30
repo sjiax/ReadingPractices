@@ -3,8 +3,8 @@ module.exports = {
   no: 3,
   titleEn: 'Safe Steps to School: The Last Walk',
   titleZh: '让上学最后一程更安全',
-  level: '初一 · 词汇难度按初中一年级筛选',
-  gradeZh: '初一',
+  level: '中职三年级 · 词汇难度按初中一年级筛选',
+  gradeZh: '中职三年级',
   student: 'wenwen',
   studentZh: '文文',
   audios: [
@@ -54,47 +54,150 @@ module.exports = {
     { p: 3, en: 'Good design makes green travel possible for all students.', zh: '好的设计让“绿色出行”对全体学生成为可能。' }
   ],
 
-  forms: {
-    commute: ['commute'],
-    public: ['public'],
-    transport: ['transport'],
-    connection: ['connection'],
-    gate: ['gate'],
-    project: ['project'],
-    pedestrian: ['pedestrian'],
-    safe: ['safer'],
-    wide: ['wide'],
-    sidewalk: ['sidewalk'],
-    corner: ['corner'],
-    continuous: ['continuous'],
-    path: ['paths', 'path'],
-    ramp: ['ramps', 'ramp'],
-    matter: ['matter'],
-    traveler: ['travelers'],
-    safely: ['safely'],
-    crossing: ['crossing'],
-    wait: ['wait'],
-    crosswalk: ['crosswalks'],
-    traffic: ['traffic'],
-    remove: ['removes'],
-    dangerous: ['dangerous'],
-    barrier: ['barrier'],
-    finally: ['finally'],
-    reach: ['reach'],
-    gentle: ['gentle'],
-    straight: ['straight'],
-    however: ['however'],
-    real: ['real'],
-    finish: ['finish'],
-    step: ['steps'],
-    edge: ['edges'],
-    smooth: ['smooth'],
-    flat: ['flat'],
-    necessary: ['necessary'],
-    change: ['changes'],
-    freely: ['freely'],
-    possible: ['possible'],
-    green: ['green']
+  forms:   {
+    "commute": [
+      "commute"
+    ],
+    "public": [
+      "public"
+    ],
+    "transport": [
+      "transport"
+    ],
+    "connection": [
+      "connection"
+    ],
+    "gate": [
+      "gate"
+    ],
+    "project": [
+      "project"
+    ],
+    "pedestrian": [
+      "pedestrian"
+    ],
+    "safe": [
+      "safer"
+    ],
+    "wide": [
+      "wide"
+    ],
+    "sidewalk": [
+      "sidewalk"
+    ],
+    "corner": [
+      "corner"
+    ],
+    "continuous": [
+      "continuous"
+    ],
+    "path": [
+      "paths",
+      "path"
+    ],
+    "ramp": [
+      "ramps",
+      "ramp"
+    ],
+    "matter": [
+      "matter"
+    ],
+    "traveler": [
+      "travelers"
+    ],
+    "safely": [
+      "safely"
+    ],
+    "crossing": [
+      "crossing"
+    ],
+    "wait": [
+      "wait"
+    ],
+    "crosswalk": [
+      "crosswalks"
+    ],
+    "traffic": [
+      "traffic"
+    ],
+    "remove": [
+      "removes"
+    ],
+    "dangerous": [
+      "dangerous"
+    ],
+    "barrier": [
+      "barrier"
+    ],
+    "finally": [
+      "finally"
+    ],
+    "reach": [
+      "reach"
+    ],
+    "gentle": [
+      "gentle"
+    ],
+    "straight": [
+      "straight"
+    ],
+    "however": [
+      "however"
+    ],
+    "real": [
+      "real"
+    ],
+    "finish": [
+      "finish"
+    ],
+    "step": [
+      "steps"
+    ],
+    "edge": [
+      "edges"
+    ],
+    "smooth": [
+      "smooth"
+    ],
+    "flat": [
+      "flat"
+    ],
+    "necessary": [
+      "necessary"
+    ],
+    "change": [
+      "changes"
+    ],
+    "freely": [
+      "freely"
+    ],
+    "possible": [
+      "possible"
+    ],
+    "green": [
+      "green"
+    ],
+    "bus": [
+      "bus",
+      "buses"
+    ],
+    "train": [
+      "train",
+      "trains"
+    ],
+    "trip": [
+      "trip"
+    ],
+    "stop": [
+      "stop"
+    ],
+    "road": [
+      "road"
+    ],
+    "light": [
+      "light",
+      "lights"
+    ]
   },
 
   phraseSurfaces: {
@@ -134,7 +237,28 @@ module.exports = {
     { p: 'green travel', at: 20, m: 'green travel', zh: '绿色出行', ex: 'Walking and cycling are green travel.', exZh: '步行和骑车都是绿色出行。' }
   ],
 
-  vocab: [
+  vocab:   [
+    {
+      "w": "commute",
+      "ipa": "/kəˈmjuːt/",
+      "pos": "v. / n.",
+      "zh": "通勤，上下班（学）路程",
+      "core": true,
+      "form": [
+        [
+          "com-",
+          "共同"
+        ],
+        [
+          "mut",
+          "改变（同 mutual 相互的）"
+        ]
+      ],
+      "infl": "过去式 commuted；过去分词 commuted；现在分词 commuting；三单 commutes",
+      "note": "原义“交换、往返”；commuter 通勤者",
+      "ex": "She commutes to work by bus.",
+      "exZh": "她坐公交上下班。"
+    },
     {
       "w": "public",
       "ipa": "/ˈpʌblɪk/",
@@ -174,6 +298,30 @@ module.exports = {
       "note": "动词重音在后 /trænˈspɔːrt/；英式 transport，美式 transportation",
       "ex": "Buses are a cheap form of transport.",
       "exZh": "公交车是一种便宜的交通方式。"
+    },
+    {
+      "w": "connection",
+      "ipa": "/kəˈnekʃn/",
+      "pos": "n.",
+      "zh": "连接，衔接",
+      "core": true,
+      "form": [
+        [
+          "con-",
+          "共同"
+        ],
+        [
+          "nect",
+          "绑、系（同 connect）"
+        ],
+        [
+          "-ion",
+          "名词后缀"
+        ]
+      ],
+      "note": "动词 connect；a good connection 良好的衔接",
+      "ex": "There is a connection between the two roads.",
+      "exZh": "这两条路之间是连通的。"
     },
     {
       "w": "gate",
@@ -304,6 +452,25 @@ module.exports = {
       "exZh": "人行道一直通到街角。"
     },
     {
+      "w": "continuous",
+      "ipa": "/kənˈtɪnjuəs/",
+      "pos": "adj.",
+      "zh": "连续的，不断的",
+      "form": [
+        [
+          "continue",
+          "继续"
+        ],
+        [
+          "-ous",
+          "形容词后缀"
+        ]
+      ],
+      "note": "副词 continuously；continuous 强调“一直不断”，continual 是“时断时续”",
+      "ex": "There is a continuous path along the road.",
+      "exZh": "沿路有一条连续不断的通道。"
+    },
+    {
       "w": "path",
       "ipa": "/pæθ/",
       "pos": "n.",
@@ -351,6 +518,25 @@ module.exports = {
       "note": "It does not matter. 没关系；名词“事情、问题”",
       "ex": "Safety matters most.",
       "exZh": "安全最重要。"
+    },
+    {
+      "w": "traveler",
+      "ipa": "/ˈtrævələr/",
+      "pos": "n.",
+      "zh": "行人，旅客",
+      "form": [
+        [
+          "travel",
+          "旅行"
+        ],
+        [
+          "-er",
+          "表人的后缀"
+        ]
+      ],
+      "note": "英式拼写 traveller（双写 l）；美式 traveler",
+      "ex": "The road is busy with travelers.",
+      "exZh": "这条路上行人很多。"
     },
     {
       "w": "safely",
@@ -486,6 +672,46 @@ module.exports = {
       "exZh": "繁忙的马路对行人很危险。"
     },
     {
+      "w": "barrier",
+      "ipa": "/ˈbæriər/",
+      "pos": "n.",
+      "zh": "障碍（物）",
+      "core": true,
+      "form": [
+        [
+          "barr",
+          "栏杆（同 bar 横杆）"
+        ],
+        [
+          "-ier",
+          "表物的后缀"
+        ]
+      ],
+      "note": "动词 bar 表“阻挡”；language barrier 语言障碍",
+      "ex": "Steps are a barrier for wheelchair users.",
+      "exZh": "台阶对轮椅使用者是个障碍。"
+    },
+    {
+      "w": "finally",
+      "ipa": "/ˈfaɪnəli/",
+      "pos": "adv.",
+      "zh": "最后，终于",
+      "core": true,
+      "form": [
+        [
+          "final",
+          "最后的"
+        ],
+        [
+          "-ly",
+          "副词后缀"
+        ]
+      ],
+      "note": "课文中与 First、Next 连用，表示顺序；形容词 final",
+      "ex": "Finally, students reach the school gate.",
+      "exZh": "最后，学生们到达校门。"
+    },
+    {
       "w": "reach",
       "ipa": "/riːtʃ/",
       "pos": "v.",
@@ -554,6 +780,43 @@ module.exports = {
       "note": "放句首时后面加逗号；比 but 正式",
       "ex": "However, the line on the map is not easy in real life.",
       "exZh": "然而，地图上的这条线在现实中并不好走。"
+    },
+    {
+      "w": "real",
+      "ipa": "/ˈriːəl/",
+      "pos": "adj.",
+      "zh": "真实的，现实的",
+      "core": true,
+      "form": [
+        [
+          "real",
+          "整体记忆（拉丁 res 事物）"
+        ]
+      ],
+      "note": "in real life 在现实生活中；副词 really 真正地",
+      "ex": "In real life, the walk is longer.",
+      "exZh": "在现实生活中，这段路更长。"
+    },
+    {
+      "w": "finish",
+      "ipa": "/ˈfɪnɪʃ/",
+      "pos": "v.",
+      "zh": "完成，走完",
+      "core": true,
+      "form": [
+        [
+          "fin",
+          "结束（同 final）"
+        ],
+        [
+          "-ish",
+          "动词后缀"
+        ]
+      ],
+      "infl": "过去式 finished；过去分词 finished；现在分词 finishing；三单 finishes",
+      "note": "finish doing sth 做完某事；finish the walk 走完这段路",
+      "ex": "He cannot finish the walk without help.",
+      "exZh": "没有帮助他走不完这段路。"
     },
     {
       "w": "step",
@@ -664,6 +927,45 @@ module.exports = {
       "exZh": "这些改变让每个人都能安全通行。"
     },
     {
+      "w": "freely",
+      "ipa": "/ˈfriːli/",
+      "pos": "adv.",
+      "zh": "自由地，无阻碍地",
+      "form": [
+        [
+          "free",
+          "自由的"
+        ],
+        [
+          "-ly",
+          "副词后缀"
+        ]
+      ],
+      "note": "形容词 free；free 还可作动词“释放”",
+      "ex": "Everyone can move freely here.",
+      "exZh": "在这里每个人都能自由通行。"
+    },
+    {
+      "w": "possible",
+      "ipa": "/ˈpɑːsəbl/",
+      "pos": "adj.",
+      "zh": "可能的",
+      "core": true,
+      "form": [
+        [
+          "poss",
+          "能（同 power 力量）"
+        ],
+        [
+          "-ible",
+          "能……的"
+        ]
+      ],
+      "note": "as … as possible 尽可能……；反义 impossible",
+      "ex": "Good design makes green travel possible.",
+      "exZh": "好的设计让绿色出行成为可能。"
+    },
+    {
       "w": "green",
       "ipa": "/ɡriːn/",
       "pos": "adj.",
@@ -677,6 +979,103 @@ module.exports = {
       "note": "green travel 绿色出行；green energy 清洁能源",
       "ex": "Walking is a green way to travel.",
       "exZh": "步行是一种绿色出行方式。"
+    },
+    {
+      "w": "bus",
+      "ipa": "/bʌs/",
+      "pos": "n.",
+      "zh": "公共汽车",
+      "core": false,
+      "form": [
+        [
+          "bus",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "by bus 乘公交；复数 buses",
+      "ex": "I go to school by bus.",
+      "exZh": "我乘公共汽车上学。"
+    },
+    {
+      "w": "train",
+      "ipa": "/treɪn/",
+      "pos": "n.",
+      "zh": "火车",
+      "core": false,
+      "form": [
+        [
+          "train",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "by train 乘火车；复数 trains",
+      "ex": "The train stops near the school.",
+      "exZh": "火车在学校附近停。"
+    },
+    {
+      "w": "trip",
+      "ipa": "/trɪp/",
+      "pos": "n.",
+      "zh": "旅程，出行",
+      "core": false,
+      "form": [
+        [
+          "trip",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "a school trip 学校出行；复数 trips",
+      "ex": "The trip to school is short.",
+      "exZh": "上学的路程很短。"
+    },
+    {
+      "w": "stop",
+      "ipa": "/stɑːp/",
+      "pos": "n. / v.",
+      "zh": "车站；停止",
+      "core": false,
+      "nudge": 6,
+      "form": [
+        [
+          "stop",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "bus stop 公交站；stop doing 停止做",
+      "ex": "Wait at the bus stop.",
+      "exZh": "在公交站等。"
+    },
+    {
+      "w": "road",
+      "ipa": "/roʊd/",
+      "pos": "n.",
+      "zh": "路，马路",
+      "core": false,
+      "form": [
+        [
+          "road",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "cross the road 过马路；复数 roads",
+      "ex": "Look both ways before crossing the road.",
+      "exZh": "过马路前看两边。"
+    },
+    {
+      "w": "light",
+      "ipa": "/laɪt/",
+      "pos": "n.",
+      "zh": "灯；光",
+      "core": false,
+      "form": [
+        [
+          "light",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "traffic lights 红绿灯",
+      "ex": "The traffic light turns red.",
+      "exZh": "红绿灯变红了。"
     }
   ],
 

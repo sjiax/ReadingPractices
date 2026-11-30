@@ -4,8 +4,8 @@ module.exports = {
   no: 5,
   titleEn: 'Folding Old Paper into New Joy',
   titleZh: '把旧日历折成新礼盒',
-  level: '初一 · 词汇难度按初中一年级筛选',
-  gradeZh: '初一',
+  level: '中职三年级 · 词汇难度按初中一年级筛选',
+  gradeZh: '中职三年级',
   student: 'wenwen',
   studentZh: '文文',
   source: '阅读练习5',
@@ -58,53 +58,162 @@ module.exports = {
     { p: 5, en: 'This simple craft connects us to past wisdom while protecting our future.', zh: '这门简单的手艺把现在的我们和过去的智慧连在一起，同时也在保护我们的未来。' }
   ],
 
-  forms: {
-    craft: ['craft'],
-    calendar: ['calendar', 'calendars'],
-    traditional: ['traditional'],
-    planet: ['planet'],
-    choose: ['choose'],
-    thickness: ['thickness'],
-    matter: ['matters'],
-    fold: ['fold', 'folding'],
-    colorful: ['colorful'],
-    flat: ['flat'],
-    sheet: ['sheets'],
-    crease: ['crease'],
-    sharp: ['sharp'],
-    exact: ['exact'],
-    stable: ['stable'],
-    exciting: ['exciting'],
-    lid: ['lid'],
-    glue: ['glue'],
-    sticky: ['sticky'],
-    tape: ['tape'],
-    smart: ['smart'],
-    lock: ['locking'],
-    design: ['design'],
-    edge: ['edges'],
-    tuck: ['tucked'],
-    tight: ['tight'],
-    cotton: ['cotton'],
-    ribbon: ['ribbon'],
-    tie: ['tied'],
-    festive: ['festive'],
-    touch: ['touch'],
-    wonder: ['wondered'],
-    plastic: ['plastic'],
-    handmade: ['handmade'],
-    cultural: ['cultural'],
-    warmth: ['warmth'],
-    remind: ['reminded'],
-    reuse: ['reuse'],
-    material: ['materials'],
-    'single-use': ['single-use'],
-    wrapping: ['wrapping'],
-    wisdom: ['wisdom'],
-    connect: ['connects']
+  forms:   {
+    "craft": [
+      "craft"
+    ],
+    "calendar": [
+      "calendar",
+      "calendars"
+    ],
+    "traditional": [
+      "traditional"
+    ],
+    "planet": [
+      "planet"
+    ],
+    "choose": [
+      "choose"
+    ],
+    "thickness": [
+      "thickness"
+    ],
+    "matter": [
+      "matters"
+    ],
+    "fold": [
+      "fold",
+      "folding"
+    ],
+    "colorful": [
+      "colorful"
+    ],
+    "flat": [
+      "flat"
+    ],
+    "sheet": [
+      "sheets"
+    ],
+    "crease": [
+      "crease"
+    ],
+    "sharp": [
+      "sharp"
+    ],
+    "exact": [
+      "exact"
+    ],
+    "stable": [
+      "stable"
+    ],
+    "exciting": [
+      "exciting"
+    ],
+    "lid": [
+      "lid"
+    ],
+    "glue": [
+      "glue"
+    ],
+    "sticky": [
+      "sticky"
+    ],
+    "tape": [
+      "tape"
+    ],
+    "smart": [
+      "smart"
+    ],
+    "lock": [
+      "locking"
+    ],
+    "design": [
+      "design"
+    ],
+    "edge": [
+      "edges"
+    ],
+    "tuck": [
+      "tucked"
+    ],
+    "tight": [
+      "tight"
+    ],
+    "cotton": [
+      "cotton"
+    ],
+    "ribbon": [
+      "ribbon"
+    ],
+    "tie": [
+      "tied"
+    ],
+    "festive": [
+      "festive"
+    ],
+    "touch": [
+      "touch"
+    ],
+    "wonder": [
+      "wondered"
+    ],
+    "plastic": [
+      "plastic"
+    ],
+    "handmade": [
+      "handmade"
+    ],
+    "cultural": [
+      "cultural"
+    ],
+    "warmth": [
+      "warmth"
+    ],
+    "remind": [
+      "reminded"
+    ],
+    "reuse": [
+      "reuse"
+    ],
+    "material": [
+      "materials"
+    ],
+    "single-use": [
+      "single-use"
+    ],
+    "wrapping": [
+      "wrapping"
+    ],
+    "wisdom": [
+      "wisdom"
+    ],
+    "connect": [
+      "connects"
+    ],
+    "class": [
+      "class",
+      "classes"
+    ],
+    "paper": [
+      "paper"
+    ],
+    "gift": [
+      "gift"
+    ],
+    "box": [
+      "box",
+      "boxes"
+    ],
+    "teacher": [
+      "teacher",
+      "teachers"
+    ],
+    "future": [
+      "future"
+    ]
   },
 
-  vocab: [
+  vocab:   [
     {
       "w": "craft",
       "ipa": "/kræft/",
@@ -190,6 +299,26 @@ module.exports = {
       "note": "名词 choice 选择；choose from 从…中挑选",
       "ex": "Choose the right paper first.",
       "exZh": "先挑合适的纸。"
+    },
+    {
+      "w": "thickness",
+      "ipa": "/ˈθɪknəs/",
+      "pos": "n.",
+      "zh": "厚度",
+      "core": false,
+      "form": [
+        [
+          "thick",
+          "厚的"
+        ],
+        [
+          "-ness",
+          "名词后缀"
+        ]
+      ],
+      "note": "thick 厚的 → thickness 厚度；不可数",
+      "ex": "The thickness of the paper matters.",
+      "exZh": "纸的厚度很重要。"
     },
     {
       "w": "matter",
@@ -282,6 +411,22 @@ module.exports = {
       "exZh": "请拿一张纸。"
     },
     {
+      "w": "crease",
+      "ipa": "/kriːs/",
+      "pos": "n.",
+      "zh": "折痕，折线",
+      "core": true,
+      "form": [
+        [
+          "crease",
+          "中古英语 creste，整体记忆"
+        ]
+      ],
+      "note": "折出来的那条线；也可作动词“使起皱”",
+      "ex": "Make each crease sharp and exact.",
+      "exZh": "让每条折痕都清楚、准确。"
+    },
+    {
       "w": "sharp",
       "ipa": "/ʃɑːrp/",
       "pos": "adj.",
@@ -297,6 +442,69 @@ module.exports = {
       "note": "原文 a sharp crease 指折痕“清楚、挺括”；本义“锋利”",
       "ex": "A sharp crease keeps the box stable.",
       "exZh": "清楚的折痕能让盒子更稳。"
+    },
+    {
+      "w": "exact",
+      "ipa": "/ɪɡˈzækt/",
+      "pos": "adj.",
+      "zh": "精确的，准确的",
+      "core": true,
+      "form": [
+        [
+          "ex-",
+          "向外"
+        ],
+        [
+          "act",
+          "做、驱动（拉丁 agere）"
+        ]
+      ],
+      "infl": "比较级 more exact；最高级 most exact",
+      "note": "副词 exactly 正好、确切地；to be exact 确切地说",
+      "ex": "The fold lines must be exact.",
+      "exZh": "这些折线必须准确。"
+    },
+    {
+      "w": "stable",
+      "ipa": "/ˈsteɪbl/",
+      "pos": "adj.",
+      "zh": "稳固的，稳定的",
+      "core": false,
+      "form": [
+        [
+          "sta",
+          "站（拉丁 stare）"
+        ],
+        [
+          "-ble",
+          "能…的"
+        ]
+      ],
+      "infl": "比较级 more stable；最高级 most stable",
+      "note": "反义 unstable 不稳固的；名词 stability 稳定性",
+      "ex": "A stable box will not fall over.",
+      "exZh": "稳固的盒子不会倒。"
+    },
+    {
+      "w": "exciting",
+      "ipa": "/ɪkˈsaɪtɪŋ/",
+      "pos": "adj.",
+      "zh": "令人兴奋的",
+      "core": false,
+      "form": [
+        [
+          "excit(e)",
+          "使兴奋"
+        ],
+        [
+          "-ing",
+          "形容词后缀"
+        ]
+      ],
+      "infl": "比较级 more exciting；最高级 most exciting",
+      "note": "exciting 修饰物（令人兴奋）；excited 修饰人（感到兴奋）",
+      "ex": "Closing the lid was the most exciting part.",
+      "exZh": "合上盖子是最让人兴奋的一步。"
     },
     {
       "w": "lid",
@@ -439,6 +647,40 @@ module.exports = {
       "exZh": "纸边互相收进去。"
     },
     {
+      "w": "tuck",
+      "ipa": "/tʌk/",
+      "pos": "v.",
+      "zh": "塞进，收进",
+      "core": false,
+      "form": [
+        [
+          "tuck",
+          "中古英语 tuken，整体记忆"
+        ]
+      ],
+      "infl": "过去式 tucked；过去分词 tucked；现在分词 tucking；三单 tucks",
+      "note": "tuck A into B 把 A 塞进 B；tuck in 塞好被子",
+      "ex": "Tuck the edge into the box.",
+      "exZh": "把纸边塞进盒子里。"
+    },
+    {
+      "w": "tight",
+      "ipa": "/taɪt/",
+      "pos": "adj.",
+      "zh": "紧的，不松的",
+      "core": false,
+      "form": [
+        [
+          "tight",
+          "古英语 tīht，整体记忆"
+        ]
+      ],
+      "infl": "比较级 tighter；最高级 tightest",
+      "note": "stay tight 保持紧绷、不散开；反义 loose 松的",
+      "ex": "The box stays tight without glue.",
+      "exZh": "盒子不用胶水也很紧。"
+    },
+    {
       "w": "cotton",
       "ipa": "/ˈkɑːtn/",
       "pos": "n.",
@@ -486,6 +728,26 @@ module.exports = {
       "note": "现在分词特殊：去 e 加 -ing → tying；tie A to B 把 A 系在 B 上",
       "ex": "Tie the ribbon around the box.",
       "exZh": "把丝带系在盒子上。"
+    },
+    {
+      "w": "festive",
+      "ipa": "/ˈfestɪv/",
+      "pos": "adj.",
+      "zh": "节日的，喜庆的",
+      "core": true,
+      "form": [
+        [
+          "fest",
+          "节日（拉丁 festum）"
+        ],
+        [
+          "-ive",
+          "形容词后缀"
+        ]
+      ],
+      "note": "festival 节日 → festive 节日的；a festive touch 节日气氛",
+      "ex": "The ribbon added a festive touch.",
+      "exZh": "丝带给盒子增添了节日气氛。"
     },
     {
       "w": "touch",
@@ -562,6 +824,47 @@ module.exports = {
       "exZh": "这个手工盒子看起来温暖又特别。"
     },
     {
+      "w": "cultural",
+      "ipa": "/ˈkʌltʃərəl/",
+      "pos": "adj.",
+      "zh": "文化的",
+      "core": false,
+      "form": [
+        [
+          "cultur(e)",
+          "文化"
+        ],
+        [
+          "-al",
+          "形容词后缀"
+        ]
+      ],
+      "infl": "比较级 more cultural；最高级 most cultural",
+      "note": "culture 文化 → cultural 文化的；cultural warmth 文化上的温度",
+      "ex": "Paper folding has deep cultural meaning.",
+      "exZh": "折纸有很深的文化含义。"
+    },
+    {
+      "w": "warmth",
+      "ipa": "/wɔːrmθ/",
+      "pos": "n.",
+      "zh": "温暖，暖意",
+      "core": false,
+      "form": [
+        [
+          "warm",
+          "温暖的"
+        ],
+        [
+          "-th",
+          "名词后缀"
+        ]
+      ],
+      "note": "warm 温暖的 → warmth 温暖；不可数，-th 同 length、depth",
+      "ex": "The gift box carried a feeling of warmth.",
+      "exZh": "这个礼盒带着一种温暖的感觉。"
+    },
+    {
       "w": "remind",
       "ipa": "/rɪˈmaɪnd/",
       "pos": "v.",
@@ -620,6 +923,26 @@ module.exports = {
       "exZh": "旧纸是做盒子的好材料。"
     },
     {
+      "w": "single-use",
+      "ipa": "/ˌsɪŋɡl ˈjuːs/",
+      "pos": "adj.",
+      "zh": "一次性使用的",
+      "core": true,
+      "form": [
+        [
+          "single",
+          "单一的"
+        ],
+        [
+          "use",
+          "使用"
+        ]
+      ],
+      "note": "single-use wrapping 一次性包装；反义 reusable 可重复使用的",
+      "ex": "Single-use bags are bad for the earth.",
+      "exZh": "一次性袋子对地球不好。"
+    },
+    {
       "w": "wrapping",
       "ipa": "/ˈræpɪŋ/",
       "pos": "n.",
@@ -638,6 +961,26 @@ module.exports = {
       "note": "wrap 包 → wrapping 包装材料（双写 p）；wrapping paper 包装纸",
       "ex": "They need less wrapping for gifts.",
       "exZh": "他们送礼物需要的包装更少。"
+    },
+    {
+      "w": "wisdom",
+      "ipa": "/ˈwɪzdəm/",
+      "pos": "n.",
+      "zh": "智慧",
+      "core": true,
+      "form": [
+        [
+          "wis(e)",
+          "明智的"
+        ],
+        [
+          "-dom",
+          "名词后缀（表状态、领域）"
+        ]
+      ],
+      "note": "wise 明智的 → wisdom 智慧；不可数；-dom 同 freedom 自由",
+      "ex": "Old crafts carry the wisdom of past people.",
+      "exZh": "老手艺带着前人的智慧。"
     },
     {
       "w": "connect",
@@ -659,6 +1002,106 @@ module.exports = {
       "note": "connect A to / with B 把 A 与 B 连起来；名词 connection 联系",
       "ex": "This craft connects us to the past.",
       "exZh": "这门手艺把我们和过去连在一起。"
+    },
+    {
+      "w": "class",
+      "ipa": "/klæs/",
+      "pos": "n.",
+      "zh": "班级；课",
+      "core": false,
+      "form": [
+        [
+          "class",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "复数 classes；in class 在课上",
+      "ex": "Our class had a craft lesson.",
+      "exZh": "我们班上了一节手工课。"
+    },
+    {
+      "w": "paper",
+      "ipa": "/ˈpeɪpər/",
+      "pos": "n.",
+      "zh": "纸",
+      "core": false,
+      "form": [
+        [
+          "paper",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "a piece of paper 一张纸；不可数",
+      "ex": "Use old paper to make a box.",
+      "exZh": "用旧纸做一个盒子。"
+    },
+    {
+      "w": "gift",
+      "ipa": "/ɡɪft/",
+      "pos": "n.",
+      "zh": "礼物",
+      "core": false,
+      "form": [
+        [
+          "gift",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "a gift box 礼盒",
+      "ex": "They made a gift box.",
+      "exZh": "他们做了一个礼盒。"
+    },
+    {
+      "w": "box",
+      "ipa": "/bɑːks/",
+      "pos": "n.",
+      "zh": "盒子",
+      "core": false,
+      "form": [
+        [
+          "box",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "复数 boxes；a gift box 礼盒",
+      "ex": "The box is made of old paper.",
+      "exZh": "这个盒子是用旧纸做的。"
+    },
+    {
+      "w": "teacher",
+      "ipa": "/ˈtiːtʃər/",
+      "pos": "n.",
+      "zh": "老师",
+      "core": false,
+      "form": [
+        [
+          "teach",
+          "教"
+        ],
+        [
+          "-er",
+          "人"
+        ]
+      ],
+      "note": "teach（教）+ -er（人）；复数 teachers",
+      "ex": "The teacher showed them how to fold.",
+      "exZh": "老师教他们怎么折。"
+    },
+    {
+      "w": "future",
+      "ipa": "/ˈfjuːtʃər/",
+      "pos": "n.",
+      "zh": "未来",
+      "core": false,
+      "form": [
+        [
+          "future",
+          "基础词，整体记忆"
+        ]
+      ],
+      "note": "in the future 在未来",
+      "ex": "This craft protects our future.",
+      "exZh": "这种手工保护我们的未来。"
     }
   ],
 
@@ -730,7 +1173,7 @@ module.exports = {
       note: '比较级的标志；than 后面接被比较的对象',
       ex: 'This box feels more traditional than that one.', exZh: '这个盒子比那个更有传统感。' },
 
-    { p: 'after the holidays', at: 15, m: 'after the holidays', zh: '假期之后',
+    { p: 'after the holidays', at: 15, m: 'after the holidays', shift: 40, zh: '假期之后',
       note: 'holiday 用复数 the holidays 指“假期这一段”',
       ex: 'We will meet again after the holidays.', exZh: '假期过后我们会再见。' },
 

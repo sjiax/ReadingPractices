@@ -75,7 +75,7 @@ Set-Location $tool; npm install msedge-tts --no-audit --no-fund
 动手前先定死：
 
 - **逐句切开**：每段按句号/问号切，`lines[].en` 必须能拼回 `paragraphs[]`（`build-html.cjs` 会校验，不一致直接退出）。
-- **生词 35–45 个**，标准是**初中一年级**（初一没学过的都收）：`smoother`、`modern`、`choice`、`hall`、`daily`、`however`、`design` 这个级别都要进表，别只挑初中 1600 词表外的难词。基础词（`important`、`during`）学生如果吃力也收，`note` 里写清搭配与派生。`core: true` 打 ★ 的必须会拼写（16–20 个）。
+- **生词 35–50 个**，标准是**初中一年级**（初一没学过的都收）：`smoother`、`modern`、`choice`、`hall`、`daily`、`however`、`design` 这个级别都要进表，别只挑初中 1600 词表外的难词。基础词（`important`、`during`）学生如果吃力也收，`note` 里写清搭配与派生；基础特别薄弱的学生把 `holiday`、`worker`、`letter` 这类简单词也收，可到 50 左右，用 `core:false` 标为基础支持词。`core: true` 打 ★ 的必须会拼写（16–20 个）。
 - **形容词写比较级/最高级，动词写时态变化**：`infl` 字段，一行中文标签串，例如
   `infl: '比较级 smoother；最高级 smoothest'`、
   `infl: '过去式 guided；过去分词 guided；现在分词 guiding；三单 guides'`。
