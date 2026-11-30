@@ -36,6 +36,9 @@ if (!sets.length) {
   console.error('没有可用的音色套（缺 full.mp3 / words.mp3）：' + declaredSets.map((s) => baseOf(s)).join('、'));
   process.exit(4);
 }
+// 默认女声（ava）；数据里写了 defaultVoice 就用它。新篇一般只生成 ava 一套。
+const DEFAULT_VOICE = d.defaultVoice || 'ava';
+sets.sort((a, b) => (b.key === DEFAULT_VOICE ? 1 : 0) - (a.key === DEFAULT_VOICE ? 1 : 0));
 const skipped = declaredSets.filter((s) => !setReady(s));
 if (skipped.length) console.warn('警告：以下音色套音频不全，已跳过：' + skipped.map((s) => s.key || '(默认)').join('、'));
 
@@ -94,6 +97,14 @@ function buildSurfaces() {
 const WORD_SURFACES = buildSurfaces();
 
 // 逐句里只标生词（长词优先，同一形态多次出现都标）；短语不涂色、不发音，朗读走句下注解的 ▶
+// opts.gloss：原文里在生词上方加一行「中文短义 + 音标」（短义取释义的第一个义项，去掉括号补充；
+// 数据里写了 v.gloss 就用它，比如 sheet 在“纸页”语境下不能只写“一张”）
+const glossOf = (v) => v.gloss || String(v.zh)
+  .split(/[，,；;、]/)[0]
+  .replace(/（[^）]*）/g, '')
+  .replace(/\([^)]*\)/g, '')
+  .trim() || String(v.zh);
+
 function annotate(raw) {
   let out = esc(raw);
   const toks = [];
@@ -109,6 +120,98 @@ function annotate(raw) {
     const t = toks[Number(i)];
     return `<span class="w" data-w="${t.s.i}" data-audio="${wordAudio(t.s.i)}" tabindex="0">${t.m}</span>`;
   });
+}
+
+// ---------- 原文的标注：生词 + 重点短语 ----------
+// 短语在数据里用 m 指明实际出现的文字（如 turn sth into sth → turn）；
+// 短语范围里如果还有生词，就把生词套在短语里面；范围完全重合时合成一个 span，卡片里两块都显示。
+function annotateText(raw, li) {
+  const titleMode = li == null;
+  const spans = [];
+  WORD_SURFACES.forEach((s) => {
+    const re = new RegExp('\\b' + escRe(s.surface) + '\\b', 'gi');
+    let m;
+    while ((m = re.exec(raw))) {
+      spans.push({ start: m.index, end: m.index + m[0].length, kind: 'w', i: s.i });
+      if (m.index === re.lastIndex) re.lastIndex += 1;
+    }
+  });
+  d.phrases.forEach((p, pi) => {
+    if (!titleMode && p.at !== li) return;
+    const needle = p.m || (titleMode ? p.p : '');
+    if (!needle) return;
+    // 标题里只匹配字面短语，模板（sb/sth/…/+）跳过
+    if (titleMode && /(^|\s)(sb|sth)($|\s)|…|\+|adj\.|n\./.test(needle)) return;
+    const re = new RegExp('\\b' + escRe(needle) + '\\b', 'gi');
+    const m = re.exec(raw);
+    if (m) spans.push({ start: m.index, end: m.index + m[0].length, kind: 'p', pi });
+  });
+
+  // 同一段文字既是短语又是生词：合并
+  spans.forEach((ph) => {
+    if (ph.kind !== 'p') return;
+    const w = spans.find((s) => s.kind === 'w' && s.start === ph.start && s.end === ph.end);
+    if (w) { ph.wi = w.i; w.drop = true; }
+  });
+  const list = spans.filter((s) => !s.drop);
+  list.sort((a, b) => a.start - b.start || (b.end - a.end));
+
+  // 建成树：短语可以包住生词；部分交叠的（理论上不该有）丢掉
+  const roots = [];
+  const stack = [];
+  list.forEach((s) => {
+    while (stack.length && s.start >= stack[stack.length - 1].end) stack.pop();
+    const top = stack[stack.length - 1];
+    if (!top) { roots.push(s); stack.push(s); return; }
+    if (s.end <= top.end && top.kind === 'p') {
+      (top.children = top.children || []).push(s);
+      stack.push(s);
+    }
+    // 剩下的（部分交叠）丢掉：正常数据里不会出现
+  });
+
+  function wordSpan(node, full, pi, noGloss) {
+    const v = d.vocab[node.i];
+    // 生词小注两行：中文在上、音标在下（NOTE_CORE=1 时只给 core 词加注，用于测注密度）
+    const skipGloss = noGloss || process.env.NOTE_PHRASE === '1' || (process.env.NOTE_CORE === '1' && !v.core);
+    const nudge = v.nudge ? ` style="--nudge:${v.nudge}px"` : '';
+    const gl = skipGloss
+      ? ''
+      : `<span class="gl"${nudge}><span class="gz">${esc(glossOf(v))}</span><span class="gi">${esc(v.ipa)}</span></span>`;
+    if (pi != null) {
+      return `<span class="w wp" data-w="${node.i}" data-p="${pi}" data-audio="${wordAudio(node.i)}" tabindex="0">${gl}${full}</span>`;
+    }
+    return `<span class="w" data-w="${node.i}" data-audio="${wordAudio(node.i)}" tabindex="0">${gl}${full}</span>`;
+  }
+
+  function inner(node, noGloss) {
+    if (!node.children || !node.children.length) return esc(raw.slice(node.start, node.end));
+    let out = '';
+    let pos = node.start;
+    node.children.slice().sort((a, b) => a.start - b.start).forEach((ch) => {
+      out += esc(raw.slice(pos, ch.start)) + render(ch, noGloss);
+      pos = ch.end;
+    });
+    return out + esc(raw.slice(pos, node.end));
+  }
+
+  function render(node, noGloss) {
+    if (node.kind === 'w') return wordSpan(node, inner(node), null, noGloss);
+    if (node.wi != null) return wordSpan({ start: node.start, end: node.end, i: node.wi }, inner(node), node.pi, noGloss);
+    const ph = d.phrases[node.pi];
+    const shift = ph.shift ? ` style="--shift:${ph.shift}px"` : '';
+    const pn = `<span class="pnh${ph.lift ? ' lift' : ''}"${shift}><span class="pz">${esc(ph.gloss || ph.zh)}</span><span class="pe">${esc(ph.p)}</span></span>`;
+    // 短语注已经解释了这一段，短语内部的生词不再单独顶着一条小注
+    return `<span class="ph" data-p="${node.pi}" tabindex="0">${pn}${inner(node, true)}</span>`;
+  }
+
+  let out = '';
+  let pos = 0;
+  roots.forEach((r) => {
+    out += esc(raw.slice(pos, r.start)) + render(r);
+    pos = r.end;
+  });
+  return out + esc(raw.slice(pos));
 }
 
 // ---------- 组装 ----------
@@ -190,11 +293,27 @@ d.phrases.forEach((p, i) => {
   phByLine.get(at).push({ p, i });
 });
 
-// 一、原文（整段通读）
+// 一、原文（句下译文 + 生词上方短义/音标；双击句子或生词播放）
 H.push('<section id="text">');
-H.push('<h2><span class="no">一</span>原文<small>先通读一遍，再做题</small></h2>');
-H.push('<div class="plaintext">');
-d.paragraphs.forEach((p) => H.push(`<p>${esc(p)}</p>`));
+H.push('<h2><span class="no">一</span>原文<small>双击句子听整句，双击生词或短语听发音</small></h2>');
+// 文章标题：屏幕上给这一节一个“文档头”，打印原文时它就是卷首标题
+H.push('<div class="txbar"><span class="txhint"><b>金色下划线</b> = 生词 · <b class="p">绿色下划线</b> = 重点短语 · 上方小字是中文+音标 / 短语原型 · 点开看卡片</span>'
+  + '<button class="printbtn" type="button" id="printText" title="只打印这一节的原文">打印原文</button>'
+  + '<label class="switch"><input type="checkbox" id="txZh" checked> 显示生词注</label></div>');
+H.push('<div class="txtitle tx-flowp">');
+H.push(`<h3>${annotateText(d.titleEn, null)}</h3>`);
+H.push(`<p>${esc(d.titleZh)}</p>`);
+H.push('</div>');
+H.push('<div class="tx tx-flowp" id="tx">');
+d.paragraphs.forEach((p, pi) => {
+  H.push('<p class="tx-para">');
+  d.lines.forEach((l, li) => {
+    if (l.p !== pi + 1) return;
+    const en = annotateText(l.en, li);
+    H.push(`<span class="sent" data-say="${sentAudio(li)}">${en}</span> `);
+  });
+  H.push('</p>');
+});
 H.push('</div>');
 H.push('</section>');
 
@@ -313,12 +432,15 @@ H.push('</footer>');
 H.push('</div>');
 H.push('<div id="card" role="tooltip"></div>');
 
-// 数据（短语只在句子下面注解里出现，不再弹短语卡，所以只发 words）
+// 数据（生词卡 + 短语卡共用一张卡片；短语只在原文里标，逐句里仍是句下注解）
 // sets：可切换的音色套（含每套的音频前缀与时长），app.js 据此换路径
 const DOC = {
   words: d.vocab.map((v, i) => ({
     w: v.w, ipa: v.ipa, pos: v.pos, zh: v.zh, ex: v.ex, exZh: v.exZh,
     form: v.form || null, infl: v.infl || '', note: v.note || '', audio: wordAudio(i)
+  })),
+  phrases: d.phrases.map((p, i) => ({
+    p: p.p, zh: p.zh, note: p.note || '', ex: p.ex, exZh: p.exZh, audio: phraseAudio(i)
   })),
   sets: setMeta,
   voiceDefault: setMeta[0].key

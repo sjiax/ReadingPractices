@@ -10,8 +10,8 @@ module.exports = {
   studentZh: '文文',
   source: '阅读练习5',
   audios: [
-    { key: 'andrew', label: '男声 Andrew', sent: 'AndrewNeural', word: 'AndrewNeural', phrase: 'AndrewNeural' },
-    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'AndrewNeural', phrase: 'Ava Multilingual' }
+    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'AndrewNeural', phrase: 'Ava Multilingual' },
+    { key: 'andrew', label: '男声 Andrew', sent: 'AndrewNeural', word: 'AndrewNeural', phrase: 'AndrewNeural' }
   ],
 
   leadZh:
@@ -66,7 +66,7 @@ module.exports = {
     choose: ['choose'],
     thickness: ['thickness'],
     matter: ['matters'],
-    fold: ['fold'],
+    fold: ['fold', 'folding'],
     colorful: ['colorful'],
     flat: ['flat'],
     sheet: ['sheets'],
@@ -368,7 +368,7 @@ module.exports = {
       note: 'into 后面接变化的结果；也可说 change sth into sth',
       ex: 'She turned a box into a small garden.', exZh: '她把一个盒子变成了一个小花园。' },
 
-    { p: 'help our planet', at: 2, m: 'help our planet', zh: '对地球有好处，保护地球',
+    { p: 'help our planet', at: 2, m: 'help our planet', gloss: '对地球有益', zh: '对地球有好处，保护地球',
       note: '这里的 help 不是“帮助某人”，而是“对…有益”',
       ex: 'Sorting waste can help our planet.', exZh: '垃圾分类对地球有帮助。' },
 
@@ -396,7 +396,7 @@ module.exports = {
       note: '用于两者或更多人；所有格写 each other\'s',
       ex: 'The two edges hold each other.', exZh: '两条边互相卡住。' },
 
-    { p: 'a piece of', at: 12, m: 'piece of', zh: '一张 / 一块 / 一段',
+    { p: 'a piece of', at: 12, m: 'piece of', gloss: '一张 / 一块', zh: '一张 / 一块 / 一段',
       note: '修饰不可数名词，如 a piece of paper；复数 pieces of',
       ex: 'Give me a piece of paper, please.', exZh: '请给我一张纸。' },
 
@@ -404,7 +404,7 @@ module.exports = {
       note: 'tie A around B 把 A 系在 B 上；tie 的过去式 tied',
       ex: 'She tied a ribbon around the box.', exZh: '她把丝带系在盒子上。' },
 
-    { p: 'add a festive touch', at: 12, m: 'added a festive touch', zh: '增添节日的气氛',
+    { p: 'add a festive touch', at: 12, m: 'added a festive touch', gloss: '增添气氛', zh: '增添节日的气氛',
       note: 'touch 在这里是“格调、韵味”，不是“摸”',
       ex: 'Some lights add a festive touch to the room.', exZh: '几盏灯给房间增添了节日气氛。' },
 

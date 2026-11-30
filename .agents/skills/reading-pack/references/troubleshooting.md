@@ -154,3 +154,28 @@ if (!TPL) console.warn('警告：找不到 assets/style.css 模板');
 - `app.js` 启动时：`localStorage['rp.showNotes'] === '1'` 才全开，否则保持全收；总开关 `change` → `setAllRows(checked)` 并存值。
 - 单行「译」：flip 该行 `row-hide`，然后 `showNotes.checked = allRowsShown()`，让勾选状态跟真实状态一致；总关时点它同样生效。
 - 单行状态不持久化，刷新回到默认（首次全收；存过 `'1'` 则全开）。
+
+## 14. 连续段落 + 行间注：注压字 / 同排注重叠
+
+- **原因**：注是绝对定位在词上方（`bottom:100%`），不是文档流。行高必须给两行注留够空间：屏幕 `line-height:3.2`、打印 `3.5`；再小注就会压到上一行文字。
+- **同排相邻注**会横向重叠（词挨得近、注比词宽）。处理顺序：数据里加 `phrases[].gloss` 缩短行内短义 → `shift` 横移几像素 → `lift` 单独抬一层。改完用脚本量 `.gl/.pnh` 的 `getBoundingClientRect` 交叉，别只看截图。
+- **短语内部的生词不单独加注**（由短语注覆盖），否则两层注必撞；短语与生词完全重合时只解释生词、卡片里两块都有。
+- 句首/段首第一行的注会向上伸出段落框：`.tx-flowp` 要有 `padding-top`（约 46px），段落之间留 28px（打印 5mm），否则第一行的注会贴到上一段。
+
+## 15. 打印：页首注被裁 / 分页变多
+
+- 「打印原文」用 `body.print-text` 只留 `#text`；打印 CSS 必须把 `.tx-flowp .tx-para` 的行高也放大（3.5），并把 `.gl/.pnh` 字号换成 pt，否则注会压字或溢出。
+- 打印 A4 比屏幕窄，换行更多：屏幕量过 0 重叠不代表打印也 0，必须在 `print` 媒体下再量一遍（或导出 PDF 看）。
+- 段落不允许跨页会留下大块空白；长段落可以允许 `break-inside:auto`，但页首那行的注要检查有没有被裁到页面外。
+
+## 16. 划词：注混进选中文本 / 双击选中被阻止
+
+- 原文要能选中：`.tx-para` 默认可选；`.gl/.pnh` 必须 `user-select:none`，否则拖动选英文会带出中文和音标。
+- 双击 `.sent` 播放时不要 `preventDefault()`，否则浏览器不会选中词；已经选中文本时点击不要弹卡（`hasTextSelection()` 判断）。
+- 播放高亮用粉色 `#ffd6e6`，不要和生词的金色下划线混；`padding` 只加纵向（`2px 0`），加横向会让文字在播放时横向跳动。
+
+## 17. 默认音色不是女声
+
+- 数据里 `audios` 把 `ava` 放第一；`build-html` 按 `defaultVoice`（缺省 `ava`）排序，`app.js` 在没有 `localStorage['rp.voice']` 时也优先 `ava`。
+- 新篇默认只生成 `ava` 一套；老的 `andrew` 目录保留，但不再作为默认。
+- 如果首屏下拉还是男声：检查 `audios` 顺序、`defaultVoice`、以及浏览器里是否存过旧的 `rp.voice`。

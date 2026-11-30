@@ -327,7 +327,7 @@ h2 small {
   margin: 10px 0 18px;
 }
 
-/* ---------- 原文（整段通读??---------- */
+/* ---------- 原文（整段通读）---------- */
 .plaintext { margin: 14px 0 4px; }
 
 .plaintext p {
@@ -339,18 +339,16 @@ h2 small {
 
 .plaintext p:last-child { margin-bottom: 0; }
 
-/* ---------- 原文：句下译??+ 生词上方短义/音标??026-11 试验，先??wenwen05 用） ---------- */
+/* ---------- 原文：句下译文 + 生词上方短义/音标（2026-11 试验，先在 wenwen05 用） ---------- */
 .txbar { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; margin: 0 0 12px; }
 
 .txhint { font-family: var(--f-ui); font-size: 14px; color: #74818e; }
 .txhint b { color: #8a6a1f; font-weight: 600; }
 .txhint b.p { color: #1c6047; }
 
-.txbar .printlegend { display: none; }
-
 .printbtn { margin-left: auto; }
 
-/* 文章标题：原文区的“文档头”，打印时作为卷首标??*/
+/* 文章标题：原文区的“文档头”，打印时作为卷首标题*/
 .txtitle {
   margin: 0 0 10px;
   padding: 10px 0 12px;
@@ -373,7 +371,8 @@ h2 small {
   color: #5a6773;
 }
 
-.printlegend { display: none; }
+.txtitle h3, .txtitle p { text-align: center; }
+.txtitle.tx-flowp { padding-top: 40px; }
 
 .printbtn {
   font-family: var(--f-ui);
@@ -397,7 +396,7 @@ h2 small {
 .tx-para:last-child { margin-bottom: 0; }
 
 .tx-row {
-  padding: 5px 10px 7px;
+  padding: 16px 10px 7px;
   border-radius: 10px;
   border-left: 3px solid transparent;
   transition: background .15s, border-color .15s;
@@ -405,39 +404,40 @@ h2 small {
 
 .tx-row.playing { background: #fff8e0; border-left-color: #b98600; }
 
+/* 原文字号比逐句对照小一号（20px），行距留给两行小注 */
 .tx-row .en {
   position: relative;
-  font-size: 21px;
+  font-size: 20px;
   font-weight: 700;
-  line-height: 2.18;
+  line-height: 2.6;
   color: #10151b;
   overflow-wrap: break-word;
 }
 
 .tx-row .zh {
-  margin: -9px 0 0;
+  margin: -12px 0 0;
   font-family: var(--f-zh);
   font-size: 19px;
   line-height: 1.72;
   color: #3d4a57;
 }
 
-/* 重点短语：绿底 + 绿点线；生词是黄底 + 金点线，靠颜色区分 */
+/* 重点短语：绿底 + 绿点线；生词是黄底 + 金点线，靠颜色区分*/
 .tx-row .ph {
-  background: #e6f6ee;
+  position: relative;
   border-bottom: 2px dotted #1c6047;
   border-radius: 3px;
   padding: 0 1px;
   cursor: pointer;
-  transition: background .12s;
+  transition: border-color .12s;
 }
 
-.tx-row .ph:hover, .tx-row .ph:focus, .tx-row .ph.on { background: #cfeddd; outline: none; }
+.tx-row .ph:hover, .tx-row .ph:focus, .tx-row .ph.on { border-bottom-style: solid; outline: none; }
 
-/* 同时又是一个短语的生词：保留黄底，下划线用短语的绿色 */
+/* 同时又是一个短语的生词：保留黄底，下划线用短语的绿色*/
 .tx-row .w.wp { border-bottom-color: #1c6047; }
 
-/* 生词上方的小注：中文短义 + 音标，同一行；只有金色下划线，没有底色 */
+/* 生词小注：两行，中文在上、音标在下；只有金色下划线，没有底色 */
 .tx-row .w { position: relative; }
 
 .tx-row .gl {
@@ -445,38 +445,218 @@ h2 small {
   left: 50%;
   bottom: 100%;
   transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   white-space: nowrap;
   background: var(--paper);
   padding: 0 2px 1px;
-  font-family: var(--f-zh);
-  font-size: 12.5px;
-  line-height: 1.2;
-  font-weight: 400;
-  color: #6d5518;
-  border-bottom: 1.5px solid #d8b45e;
   pointer-events: none;
 }
 
-.tx-row .gl i {
-  font-family: var(--f-en);
-  font-style: normal;
-  font-size: 12px;
-  color: #8a7440;
-  margin-left: 4px;
+.tx-row .gl .gz {
+  font-family: var(--f-zh);
+  font-size: 12.5px;
+  line-height: 1.15;
+  color: #6d5518;
+  border-bottom: 1.5px solid #d8b45e;
+  padding-bottom: 1px;
 }
 
-/* 相邻生词的小注错开一层（否则两个注会压在一起）。只加行的上内边距给第二层让位，
-   不拉行高：句子换行时行距仍是正常的，不会出现一大截空档 */
-.tx-row .gl.l2 { bottom: calc(100% + 0.95em); }
-.tx-row.tall { padding-top: 15px; }
+.tx-row .gl .gi {
+  font-family: var(--f-en);
+  font-size: 11px;
+  line-height: 1.15;
+  color: #8a7440;
+  margin-top: 1px;
+}
 
-/* 双击播放是手势，原文行内不让选中（否则双击会选中一个词） */
-.tx-row .en, .tx-row .zh { -webkit-user-select: none; user-select: none; }
+/* 短语解释：两行，中文（楷体）在上、短语原型（英文）在下；和生词注同一高度 */
+.tx-row .pnh {
+  position: absolute;
+  left: -2px;
+  bottom: 100%;
+  display: flex;
+  flex-direction: column;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.tx-row .pnh .pz {
+  font-family: "KaiTi", "STKaiti", "Kaiti SC", "PingFang SC", serif;
+  font-size: 13.5px;
+  line-height: 1.25;
+  color: #14603f;
+}
+
+.tx-row .pnh .pe {
+  font-family: var(--f-en);
+  font-size: 11px;
+  line-height: 1.25;
+  color: #3f7f66;
+}
+
+/* 有短语注的行，上方留出注的高度（和只有生词注的行一样高） */
+.tx-row.pnrow { padding-top: 18px; }
+
+/* 极少数短语（词太密、注解又长）压到旁边的词注，单独抬一层；数据里 lift: true */
+.tx-row .pnh.lift { bottom: calc(100% + 32px); }
+.tx-row.liftrow { padding-top: 50px; }
+
+/* 原文允许鼠标选中（划词翻译用）；双击播放仍然保留 */
+.tx-row .en, .tx-row .zh { -webkit-user-select: text; user-select: text; }
+
+/* 注只是浮层，不能混进划词/复制的内容里 */
+.tx-row .gl, .tx-row .pnh { -webkit-user-select: none; user-select: none; }
 
 /* 收回中文：只留英文 */
-.tx.hidezh .zh, .tx.hidezh .gl { display: none; }
-.tx.hidezh .tx-row .en, .tx.hidezh .tx-row.tall .en { line-height: 1.62; padding-top: 0; }
+.tx.hidezh .zh, .tx.hidezh .gl, .tx.hidezh .pnh { display: none; }
+.tx.hidezh.tx-flowp { padding-top: 16px; }
+.tx.hidezh.tx-flowp .tx-para { line-height: 1.9; }
+.tx.hidezh .tx-row .en { line-height: 1.62; padding-top: 0; }
 .tx.hidezh .tx-row { padding: 3px 10px; }
+
+/* ---------- 原文（连续段落版）：行间注靠加大行距留位置 ---------- */
+.tx-flowp { padding-top: 46px; }
+
+.tx-flowp .tx-para {
+  margin: 0 0 28px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 3.2;
+  color: #10151b;
+  text-indent: 2em;
+}
+
+.tx-flowp .tx-para:last-child { margin-bottom: 0; }
+
+.tx-flowp .sent { display: inline; }
+
+/* 双击播放时整句 span 显示粉底（和生词的黄底区分），上下留 2px */
+.tx-flowp .sent.playing {
+  background: #ffd6e6;
+  padding: 2px 0;
+  border-radius: 5px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background .15s;
+}
+
+/* 连续段落里的注：和逐句版同一套样式，只是作用域换成 .tx-flowp */
+.tx-flowp .w { position: relative; }
+
+.tx-flowp .ph {
+  position: relative;
+  border-bottom: 2px dotted #1c6047;
+  border-radius: 3px;
+  padding: 0 1px;
+  cursor: pointer;
+  transition: border-color .12s;
+}
+
+.tx-flowp .ph:hover, .tx-flowp .ph:focus, .tx-flowp .ph.on { border-bottom-style: solid; outline: none; }
+
+.tx-flowp .w.wp { border-bottom-color: #1c6047; }
+
+.tx-flowp .gl {
+  position: absolute;
+  left: calc(50% + var(--nudge, 0px));
+  bottom: 100%;
+  transform: translateX(-50%);
+  z-index: 2;
+  width: auto;
+  word-spacing: normal;
+  text-indent: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  white-space: nowrap;
+  background: var(--paper);
+  padding: 0 2px 1px;
+  border-radius: 6px;
+  pointer-events: auto;
+  transition: box-shadow .15s;
+}
+
+.tx-flowp .gl .gz {
+  font-family: "Microsoft YaHei", "微软雅黑", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.15;
+  color: #6d5518;
+  text-decoration: underline;
+  text-decoration-color: #d8b45e;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 2px;
+  text-decoration-skip-ink: none;
+  width: max-content;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tx-flowp .gl .gi {
+  font-family: "Microsoft YaHei", "微软雅黑", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.15;
+  color: #8a7440;
+  margin-top: 1px;
+  width: max-content;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tx-flowp .pnh {
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  transform: translateX(calc(-50% + var(--shift, 0px)));
+  z-index: 2;
+  width: auto;
+  word-spacing: normal;
+  text-indent: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  white-space: nowrap;
+  padding: 0 2px 1px;
+  border-radius: 6px;
+  pointer-events: auto;
+  transition: box-shadow .15s, background .15s;
+}
+
+.tx-flowp .gl:hover, .tx-flowp .pnh:hover {
+  z-index: 60;
+  background: var(--paper);
+}
+
+.tx-flowp .gl:hover { outline: 1px solid #d8b45e; outline-offset: 2px; }
+.tx-flowp .pnh:hover { outline: 1px solid #1c6047; outline-offset: 2px; }
+
+.tx-flowp .pnh.lift { bottom: calc(100% + 32px); }
+
+.tx-flowp .pnh .pz {
+  font-family: "KaiTi", "STKaiti", "Kaiti SC", "PingFang SC", serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: #14603f;
+}
+
+.tx-flowp .pnh .pe {
+  font-family: var(--f-en);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: #3f7f66;
+  margin-top: 1px;
+}
+
+.tx-flowp .gl, .tx-flowp .pnh { -webkit-user-select: none; user-select: none; }
 
 /* ---------- 逐句对照 ---------- */
 .para { margin: 0 0 34px; }
@@ -618,12 +798,11 @@ h2 small {
   border-radius: 3px;
   padding: 0 1px;
   cursor: pointer;
-  transition: background .12s;
-  background: #fdf0c2;
+  transition: border-color .12s;
   border-bottom: 2px dotted #9c6a10;
 }
 
-.w:hover, .w:focus, .w.on { background: #fbdf85; outline: none; }
+.w:hover, .w:focus, .w.on { border-bottom-style: solid; outline: none; }
 
 .legend {
   display: flex;
@@ -638,7 +817,7 @@ h2 small {
 
 .legend span { display: flex; align-items: center; gap: 7px; }
 .legend i { width: 24px; height: 14px; border-radius: 3px; display: inline-block; }
-.legend .k-w i { background: #fdf0c2; border-bottom: 2px dotted #9c6a10; }
+.legend .k-w i { background: transparent; border-bottom: 2px dotted #9c6a10; }
 
 /* ---------- 表格 ---------- */
 .tablewrap {
@@ -1098,23 +1277,39 @@ footer {
   }
   body.print-text .txtitle h3 { font-size: 19pt; line-height: 1.3; }
   body.print-text .txtitle p { margin-top: 1mm; font-size: 11.5pt; color: #333; }
-  body.print-text .printlegend { display: block; margin-top: 2mm; font-size: 9pt; color: #555; }
+  body.print-text .txtitle.tx-flowp { padding-top: 10mm; }
 
   body.print-text .tx { padding-top: 0; }
   body.print-text .tx-para { margin: 0 0 6mm; }
-  body.print-text .tx-row { padding: 0 0 1.5mm; break-inside: avoid; }
-  body.print-text .tx-row.tall { padding-top: 3.5mm; }
-  body.print-text .tx-row .en { font-size: 13pt; line-height: 2.4; color: #000; }
-  body.print-text .tx-row .zh { margin-top: -6.5pt; font-size: 10.5pt; line-height: 1.7; color: #222; }
-  body.print-text .tx-row .gl { font-size: 8.4pt; line-height: 1.2; color: #4a3c16; border-bottom: .6pt solid #c9a24a; }
-  body.print-text .tx-row .gl i { font-size: 7.8pt; color: #6f5a2c; }
-  body.print-text .tx-row .w { background: #fdf3cd; border-bottom: .6pt dotted #9c6a10; }
+  body.print-text .tx-flowp { padding-top: 0; }
+  body.print-text .tx-flowp .tx-para { margin: 0 0 5mm; font-size: 14pt; line-height: 3.3; text-indent: 2em; }
+  body.print-text .tx.hidezh.tx-flowp .tx-para { line-height: 1.8; }
+  body.print-text .tx-flowp .tx-para:last-child { margin-bottom: 0; }
+  body.print-text .tx-flowp .ph { border-bottom: .6pt dotted #1c6047; }
+  body.print-text .tx-flowp .w.wp { border-bottom-color: #1c6047; }
+  body.print-text .tx-flowp .gl .gz { font-size: 8.5pt; line-height: 1.15; }
+  body.print-text .tx-flowp .gl .gi { font-size: 7.5pt; line-height: 1.15; }
+  body.print-text .tx-flowp .pnh .pz { font-size: 9pt; line-height: 1.25; }
+  body.print-text .tx-flowp .pnh .pe { font-size: 8pt; line-height: 1.25; }
+  body.print-text .tx-row { padding: 3.5mm 0 1.5mm; break-inside: avoid; }
+  body.print-text .tx-row.pnrow { padding-top: 3.5mm; }
+  body.print-text .tx-row.liftrow { padding-top: 11mm; }
+  body.print-text .tx-row .pnh.lift { bottom: calc(100% + 20pt); }
+  body.print-text .tx-row .en { font-size: 13pt; line-height: 2.5; color: #000; }
+  body.print-text .tx-row .zh { margin-top: -7pt; font-size: 10.5pt; line-height: 1.7; color: #222; }
+  body.print-text .tx-row .gl .gz { font-size: 7.8pt; line-height: 1.15; }
+  body.print-text .tx-row .gl .gi { font-size: 7pt; line-height: 1.15; }
+  body.print-text .tx-row .pnh { bottom: 100%; }
+  body.print-text .tx-row .pnh .pz { font-size: 8pt; line-height: 1.25; }
+  body.print-text .tx-row .pnh .pe { font-size: 7pt; line-height: 1.25; }
+  body.print-text .tx-row .w { border-bottom: .6pt dotted #9c6a10; }
   body.print-text .tx-row .w.wp { border-bottom-color: #1c6047; }
-  body.print-text .tx-row .ph { background: #e6f6ee; border-bottom: .6pt dotted #1c6047; }
+  body.print-text .tx-row .ph { border-bottom: .6pt dotted #1c6047; }
   body.print-text { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
 

@@ -18,7 +18,7 @@ Practices/                     # 仓库根 + 站点根
   wenwenNN/ · anqiNN/          # 每篇一个目录，名字就是 URL（学生前缀 + 两位序号）
     index.html
     assets/  practice.json · audio/<音色>/{full,words,s,w,p}
-                             # 一套音色一个子目录（andrew/、ava/），页面上可切换
+                             # 默认 ava/；老篇可能还有 andrew/，多套时页面可切换
   source/                      # 原始 PDF 素材（存档用；公开仓库，等于公开可下载）
   tools/                       # 生成脚本 + 模板 + 源数据（公开，但不会被页面引用）
     build-*.cjs  check-links.cjs  test-bubble.cjs  list-voices.cjs  sample-voices.cjs
@@ -45,7 +45,7 @@ Practices/                     # 仓库根 + 站点根
 
 1. 「← 所有篇目」+ 标题区（中文名、英文标题、统计、导读）；
 2. 吸顶播放条（全文 / 生词连读 / 变速 / **音色**（多套时出现）/ 点词自动发音）；
-3. **一 原文**：整段英文，纯文本，不加标注；
+3. **一 原文**：连续段落（段首缩进 2em，不再一句一行），生词/短语两行小注压在词上方、只靠下划线颜色区分（生词金色点线、短语绿色点线），不显示整句译文；文章标题居中，标题里的生词/短语同样标注；说明文字 + 打印按钮 + 显示生词注在标题上方；双击句子播整句并加粉底，双击生词/短语播对应音频；「打印原文」只打这一节，且不含任何说明文字。
 4. **二 阅读理解题**：题干 + 题干中文 + A–D（含选项中文），答案与依据默认折叠；
 5. 三 逐句对照（点句子的 ▶ 朗读、点生词弹卡、短语注解挂句下）；
 6. 四 重点生词；五 建议学习顺序。
@@ -76,12 +76,12 @@ Practices/                     # 仓库根 + 站点根
 Set-Location "D:\_文文安琪\文文\Practices\tools"
 $data = ".\data\wenwenNN.cjs"          # 安琪的篇目换成 .\data\anqiNN.cjs
 $web  = "..\wenwenNN"                  # 安琪的篇目换成 ..\anqiNN
-# 一套音色一组命令；最后一个参数 = assets/audio/ 下的子目录名，必须等于数据里 audios[].key
-node build-tts.cjs          $data "$web\assets\audio\andrew"
-node build-audio-assets.cjs $data $web en-US-AndrewNeural "-6%" en-US-AndrewNeural en-US-AndrewNeural andrew
-# 想再加女声一套（页面自动出现「音色」下拉）
+# 默认只做女声 Ava 一套（新篇不再生成男声；已生成的 andrew 保留）
 node build-tts.cjs          $data "$web\assets\audio\ava" en-US-AvaMultilingualNeural "-6%" en-US-AndrewNeural
 node build-audio-assets.cjs $data $web en-US-AvaMultilingualNeural "-6%" en-US-AndrewNeural en-US-AvaMultilingualNeural ava
+# 需要男声时才额外加一套（最后一个参数必须等于数据里 audios[].key）
+# node build-tts.cjs          $data "$web\assets\audio\andrew"
+# node build-audio-assets.cjs $data $web en-US-AndrewNeural "-6%" en-US-AndrewNeural en-US-AndrewNeural andrew
 node build-html.cjs         $data $web
 node build-catalog.cjs      ".."
 node check-links.cjs        ".."
@@ -94,9 +94,9 @@ node check-links.cjs        ".."
 
 音频约定（2026-11 定稿）：**一篇可以有多套音色**，一套一个目录 `assets/audio/<key>/`（`key` = 数据里 `audios[].key`），页面播放条上出现「音色」下拉，选择存 `localStorage`（全站通用，某篇缺这套时自动退回第一套）。**只有整组齐（full/words + 全部 s/w/p）的套才会出现在下拉里**，半套会被 `build-html` 跳过并打印警告。
 
-- 默认两套：`andrew`（全篇 `en-US-AndrewNeural`，句子 −6%，单词/短语 −8%）与 `ava`（句子/短语 `en-US-AvaMultilingualNeural`，单词仍用 `en-US-AndrewNeural`，因为 Multilingual 读孤立单词会走音）。
+- **默认女声 `ava` 一套**（句子/短语 `en-US-AvaMultilingualNeural`，单词仍用 `en-US-AndrewNeural`，因为 Multilingual 读孤立单词会走音）。老篇的 `andrew`（全篇 `en-US-AndrewNeural`）保留，多套时页面仍可切换，默认仍选 `ava`。
 - 语速固定：句子 `-6%`，单词与短语 `-8%`；短语整条连读、不逐词断开。
-- **2026-11 的状态**：七篇（wenwen01–05、anqi01–02）的 `ava` / `andrew` 两套都齐了，每篇播放条上都有「音色」下拉；新加篇目至少要生成一套，缺的那套不会出现在下拉里。
+- **2026-11 的状态**：新篇默认只生成 `ava`，不再生成男声；老七篇（wenwen01–05、anqi01–02）已有的 `andrew` 保留不动。只有整组齐（full/words + 全部 s/w/p）的套才会出现在下拉里。
 
 ## 5. 内容约定
 
@@ -108,17 +108,18 @@ node check-links.cjs        ".."
 
 ## 6. 版式约定（读者是基础较弱的学生，主要用 iPad）
 
-- 纯白底、苹方中文、Georgia 英文；正文 20px / 英文句 21px / 译文 19px；**英文原文加粗**。
+- 纯白底、苹方中文（**例外**：原文里短语的行间注用楷体；生词注的中文和音标用**微软雅黑**）、Georgia 英文；原文 22px＋行间注 13/11px（短语中文 14 / 原型 11），逐句英文 21px、译文 19px；英文原文加粗；文章英文标题居中，标题里的生词/短语同样标注。
+- **原文行间注**：连续段落、段首缩进 2em、段间 28px；生词/短语两行注（中文在上，单词+音标 / 短语原型在下），**只靠下划线颜色区分**（生词金色点线 `#9c6a10`、短语绿色点线 `#1c6047`），**不加底色**；行高屏幕 3.2、打印 3.5。注是绝对定位、`width:auto`，必须给注设 `text-indent:0`（否则继承段首缩进，盒子会凭空多 44px，互相遮挡）；下划线用 `text-decoration`，不要用盒子 border。同一行相邻注横向重叠时用 `phrases[].gloss` 缩短、`shift` 横移或 `lift` 抬层；hover 时只加彩色边框（生词金、短语绿）并置顶，不加投影。
 - 生词**点击**弹出（不是悬停）；卡片给音标、词性、释义、构词、**变形**（形容词比较级/最高级、动词时态）、记忆点、例句；**点单词本身发音，底部不放“听发音”按钮**。
-- **弹卡只服务生词**：句子正文里只标生词（黄底），点开就是生词卡；**短语不涂色、不发音、不弹卡**，短语的释义、例句、用法和朗读全在句子下面的浅绿注解里。之前句子里的绿底短语既弹卡又和注解重复，还把盖住的生词挡住了，已去掉。
-- **句子和短语都只有 ▶ 能播**：逐句对照里点句子正文不发声（只关掉卡片），整句朗读只走句首的 ▶；短语注解里点文字也不播，只有小 ▶ 播这一条；**生词卡是打开就自动播**。两路音频都等 `canplaythrough`（下载得能连续播）再开声，避免网慢时第一次只响前半段。
+- **弹卡**：原文里生词（金色下划线）和重点短语（绿色下划线）都能点开同一张卡；两者完全重合时只解释生词（卡片里两块都有）。逐句对照里的短语仍是句下浅绿注解，不涂色、不弹卡、不单独发音。生词卡打开自动播（受点词自动发音开关控制）。
+- **播放**：原文双击句子（inline `.sent` span）播整句并加粉色底 `#ffd6e6`（上下 2px，跨行连续，播完自动移除），双击生词/短语播对应音频，单击生词/短语弹卡；逐句对照仍是**只有 ▶ 才播**（点句子正文/短语文字不发声）。**生词卡是打开就自动播**。两路音频都等 `canplaythrough`（下载得能连续播）再开声，避免网慢时第一次只响前半段。
 - 重点短语的释义与例句挂在它所在句子下面（浅绿注解），注解里可选一行「用法：…」，写易错点（数据 `phrases[].note`）。
-- **译文与注解两级开关**：右上「显示译文与注解」一键全开/全关（收起中文译文 + 短语注解，状态存 `localStorage`）；**首次打开默认全部收起**（英文视图）；每句右侧圆形「译」按钮只收/放这一行，**总开关全关时点它也能单独打开**，勾选状态跟着同步。
+- **译文与注解两级开关**：右上「显示译文与注解」一键全开/全关（收起中文译文 + 短语注解，状态存 `localStorage`）；**首次打开默认全部收起**（英文视图）；每句右侧圆形「译」按钮只收/放这一行，**总开关全关时点它也能单独打开**，勾选状态跟着同步。原文没有整句译文，它的「显示生词注」只收注，并把行高压回 1.9。
 - 题目答案默认折叠，展开后才把正确项标绿。
 - 字号再调只做“整体加一档”，别单独放大某一块。
 - **宽屏（≥1500px）整页放大 1.75 倍**：`@media (min-width: 1500px) { :root { --rp-zoom: 1.75 } body { zoom: 1.75 } }`（目录首页的样式里也有同样一条）。这是家长在 Edge 里把页面缩放到 175% 时的观感固化——阅读栏约 1645px、正文约 35px；**≤1500px 的窗口和 iPad 保持原尺寸**。改版式时别删这条；以后再加用 `getBoundingClientRect` 定位的浮层，要像 `placeCard` 那样除以 `--rp-zoom`，否则放大后会偏到一边。
 - **右侧悬浮站内导航**：页面右边贴一个「≡ 目录」小胶囊，点开是「原文 / 阅读理解题 / 逐句对照 / 重点生词 / 学习顺序」，点条目平滑滚到对应区块并按 `section` 的 `scroll-margin-top` 让开吸顶播放条；滚动时高亮当前区块，点空白处或 `Esc` 收起，打印时隐藏。改区块标题时记得同步 `build-html.cjs` 里那张导航表。
-- 打印用用户提供的源 PDF，网页不做“只打印某块”。
+- 打印：网页提供「打印原文」（只输出原文这一节，A4：居中标题（含标题注）+ 连续段落 + 行间注）；**不输出说明文字、图例、按钮和勾选框**；整页打印仍用用户提供的源 PDF。
 - **页脚最后一项「更新于 YYYY-MM-DD HH:mm」是构建时间戳**（`build-html` / `build-catalog` 用北京时间生成），用来判断线上是不是最新一版：打开页面看这个时间对不对就知道部署有没有生效。不要手改，也不要删。
 
 ## 7. 技能位置与分工

@@ -105,23 +105,23 @@ module.exports = {
 
   // at = 该短语出现在第几句（lines 的 0 基下标）
   phrases: [
-    { p: 'make a promise', at: 1, zh: '许下承诺', ex: 'He made a promise to his mother.', exZh: '他向妈妈许下了承诺。' },
-    { p: 'make a resolution', at: 4, zh: '下决心', ex: 'She made a resolution to read more.', exZh: '她下决心多读书。' },
-    { p: 'physical health', at: 6, zh: '身体健康', ex: 'Exercise is good for physical health.', exZh: '锻炼对身体健康有好处。' },
-    { p: 'for example', at: 7, zh: '例如', ex: 'Some people swim, for example.', exZh: '有些人去游泳，例如。' },
-    { p: 'have to do with', at: 8, zh: '与……有关', ex: 'This question has to do with health.', exZh: '这个问题与健康有关。' },
-    { p: 'take up a hobby', at: 9, zh: '培养一项爱好', ex: 'He took up a hobby last year.', exZh: '他去年培养了一项爱好。' },
-    { p: 'in common', at: 12, zh: '共同，共有', ex: 'We have a lot in common.', exZh: '我们有很多共同点。' },
-    { p: 'hardly ever', at: 12, zh: '几乎从不', ex: 'She hardly ever watches TV.', exZh: '她几乎从不看电视。' },
-    { p: 'too … to …', at: 14, zh: '太……而不能……', ex: 'The box is too heavy to carry.', exZh: '这个箱子太重了，搬不动。' },
-    { p: 'plan sth wisely', at: 16, zh: '明智地规划某事', ex: 'You should plan your time wisely.', exZh: '你应该明智地规划时间。' },
-    { p: 'make sure', at: 17, zh: '确保，核实', ex: 'Make sure the door is closed.', exZh: '确认门关好了。' },
-    { p: 'be possible to achieve', at: 17, zh: '是可以实现的', ex: 'This goal is possible to achieve.', exZh: '这个目标是可以实现的。' },
-    { p: 'set a goal', at: 18, zh: '设定目标', ex: 'Set a goal for this month.', exZh: '给这个月定一个目标。' },
-    { p: 'write down', at: 20, zh: '写下来', ex: 'Write down your ideas.', exZh: '把你的想法写下来。' },
-    { p: 'talk about sth with sb', at: 21, zh: '和某人谈论某事', ex: 'Talk about it with your parents.', exZh: '和你父母谈谈这件事。' },
-    { p: 'remind sb of sth', at: 22, zh: '使某人想起某事', ex: 'This song reminds me of my school.', exZh: '这首歌让我想起我的学校。' },
-    { p: 'encourage sb to do sth', at: 22, zh: '鼓励某人做某事', ex: 'Teachers encourage us to read.', exZh: '老师鼓励我们读书。', note: 'encourage 后面接 to do，不接 doing。' }
+    { p: 'make a promise', at: 1, m: 'make', zh: '许下承诺', ex: 'He made a promise to his mother.', exZh: '他向妈妈许下了承诺。' },
+    { p: 'make a resolution', at: 4, m: 'making resolutions', zh: '下决心', ex: 'She made a resolution to read more.', exZh: '她下决心多读书。' },
+    { p: 'physical health', at: 6, m: 'physical health', zh: '身体健康', ex: 'Exercise is good for physical health.', exZh: '锻炼对身体健康有好处。' },
+    { p: 'for example', at: 7, m: 'For example', zh: '例如', ex: 'Some people swim, for example.', exZh: '有些人去游泳，例如。' },
+    { p: 'have to do with', at: 8, m: 'have to do with', zh: '与……有关', ex: 'This question has to do with health.', exZh: '这个问题与健康有关。' },
+    { p: 'take up a hobby', at: 9, m: 'take up a hobby', zh: '培养一项爱好', ex: 'He took up a hobby last year.', exZh: '他去年培养了一项爱好。' },
+    { p: 'in common', at: 12, m: 'in common', zh: '共同，共有', ex: 'We have a lot in common.', exZh: '我们有很多共同点。' },
+    { p: 'hardly ever', at: 12, m: 'hardly ever', zh: '几乎从不', ex: 'She hardly ever watches TV.', exZh: '她几乎从不看电视。' },
+    { p: 'too … to …', at: 14, m: 'too difficult to', zh: '太……而不能……', ex: 'The box is too heavy to carry.', exZh: '这个箱子太重了，搬不动。' },
+    { p: 'plan sth wisely', at: 16, m: 'plan them wisely', zh: '明智地规划某事', ex: 'You should plan your time wisely.', exZh: '你应该明智地规划时间。' },
+    { p: 'make sure', at: 17, m: 'make sure', zh: '确保，核实', ex: 'Make sure the door is closed.', exZh: '确认门关好了。' },
+    { p: 'be possible to achieve', at: 17, m: 'possible to achieve', zh: '是可以实现的', ex: 'This goal is possible to achieve.', exZh: '这个目标是可以实现的。' },
+    { p: 'set a goal', at: 18, m: 'set a goal', zh: '设定目标', ex: 'Set a goal for this month.', exZh: '给这个月定一个目标。' },
+    { p: 'write down', at: 20, m: 'write them down', zh: '写下来', ex: 'Write down your ideas.', exZh: '把你的想法写下来。' },
+    { p: 'talk about sth with sb', at: 21, m: 'talk about them', zh: '和某人谈论某事', ex: 'Talk about it with your parents.', exZh: '和你父母谈谈这件事。' },
+    { p: 'remind sb of sth', at: 22, m: 'remind you of', zh: '使某人想起某事', ex: 'This song reminds me of my school.', exZh: '这首歌让我想起我的学校。' },
+    { p: 'encourage sb to do sth', at: 22, m: 'Encourage them to', zh: '鼓励某人做某事', ex: 'Teachers encourage us to read.', exZh: '老师鼓励我们读书。', note: 'encourage 后面接 to do，不接 doing。' }
   ],
 
   // 生词 31 个，按出现顺序；标准：初中一年级（初一没学过的都收）

@@ -94,7 +94,7 @@ h1 {
   padding: 5px 12px;
 }
 
-/* 课本篇目的单元/板块标签（如 Unit 6 · Section B 1b） */
+/* 课本篇目的单??板块标签（如 Unit 6 · Section B 1b??*/
 .chip.unit {
   color: #7a4b00;
   background: #fff8e8;
@@ -115,7 +115,7 @@ h1 {
   border-radius: 0 10px 10px 0;
 }
 
-/* ---------- 悬浮播放条 ---------- */
+/* ---------- 悬浮播放??---------- */
 .bar {
   position: sticky;
   top: 0;
@@ -256,10 +256,10 @@ footer .build::before { content: "· "; }
 .pn-list a:hover { background: var(--navy-soft); color: var(--navy); }
 .pn-list a.on { background: var(--navy-soft); color: var(--navy); font-weight: 700; }
 
-/* 锚点跳转时给吸顶播放条留位置（宽屏 zoom 下同比例放大，配合 scrollIntoView 用） */
+/* 锚点跳转时给吸顶播放条留位置（宽??zoom 下同比例放大，配??scrollIntoView 用） */
 section { scroll-margin-top: 112px; }
 
-/* 音色选择器（同一篇有多套人声时才出现） */
+/* 音色选择器（同一篇有多套人声时才出现??*/
 .vsel {
   display: flex;
   align-items: center;
@@ -327,7 +327,7 @@ h2 small {
   margin: 10px 0 18px;
 }
 
-/* ---------- 原文（整段通读） ---------- */
+/* ---------- 原文（整段通读）---------- */
 .plaintext { margin: 14px 0 4px; }
 
 .plaintext p {
@@ -338,6 +338,325 @@ h2 small {
 }
 
 .plaintext p:last-child { margin-bottom: 0; }
+
+/* ---------- 原文：句下译文 + 生词上方短义/音标（2026-11 试验，先在 wenwen05 用） ---------- */
+.txbar { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; margin: 0 0 12px; }
+
+.txhint { font-family: var(--f-ui); font-size: 14px; color: #74818e; }
+.txhint b { color: #8a6a1f; font-weight: 600; }
+.txhint b.p { color: #1c6047; }
+
+.printbtn { margin-left: auto; }
+
+/* 文章标题：原文区的“文档头”，打印时作为卷首标题*/
+.txtitle {
+  margin: 0 0 10px;
+  padding: 10px 0 12px;
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.txtitle h3 {
+  margin: 0;
+  font-size: 23px;
+  line-height: 1.35;
+  color: #10151b;
+  letter-spacing: .01em;
+}
+
+.txtitle p {
+  margin: 3px 0 0;
+  font-family: var(--f-zh);
+  font-size: 16px;
+  color: #5a6773;
+}
+
+.txtitle h3, .txtitle p { text-align: center; }
+.txtitle.tx-flowp { padding-top: 40px; }
+
+.printbtn {
+  font-family: var(--f-ui);
+  font-size: 14px;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid #b9c6d6;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+
+.printbtn:hover, .printbtn:focus-visible { background: #eef4fa; border-color: #93a9c4; outline: none; }
+
+.txbar .switch { margin-left: 0; }
+
+.tx { padding-top: 16px; }
+
+.tx-para { margin: 0 0 18px; }
+.tx-para:last-child { margin-bottom: 0; }
+
+.tx-row {
+  padding: 16px 10px 7px;
+  border-radius: 10px;
+  border-left: 3px solid transparent;
+  transition: background .15s, border-color .15s;
+}
+
+.tx-row.playing { background: #fff8e0; border-left-color: #b98600; }
+
+/* 原文字号比逐句对照小一号（20px），行距留给两行小注 */
+.tx-row .en {
+  position: relative;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 2.6;
+  color: #10151b;
+  overflow-wrap: break-word;
+}
+
+.tx-row .zh {
+  margin: -12px 0 0;
+  font-family: var(--f-zh);
+  font-size: 19px;
+  line-height: 1.72;
+  color: #3d4a57;
+}
+
+/* 重点短语：绿底 + 绿点线；生词是黄底 + 金点线，靠颜色区分*/
+.tx-row .ph {
+  position: relative;
+  border-bottom: 2px dotted #1c6047;
+  border-radius: 3px;
+  padding: 0 1px;
+  cursor: pointer;
+  transition: border-color .12s;
+}
+
+.tx-row .ph:hover, .tx-row .ph:focus, .tx-row .ph.on { border-bottom-style: solid; outline: none; }
+
+/* 同时又是一个短语的生词：保留黄底，下划线用短语的绿色*/
+.tx-row .w.wp { border-bottom-color: #1c6047; }
+
+/* 生词小注：两行，中文在上、音标在下；只有金色下划线，没有底色 */
+.tx-row .w { position: relative; }
+
+.tx-row .gl {
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  white-space: nowrap;
+  background: var(--paper);
+  padding: 0 2px 1px;
+  pointer-events: none;
+}
+
+.tx-row .gl .gz {
+  font-family: var(--f-zh);
+  font-size: 12.5px;
+  line-height: 1.15;
+  color: #6d5518;
+  border-bottom: 1.5px solid #d8b45e;
+  padding-bottom: 1px;
+}
+
+.tx-row .gl .gi {
+  font-family: var(--f-en);
+  font-size: 11px;
+  line-height: 1.15;
+  color: #8a7440;
+  margin-top: 1px;
+}
+
+/* 短语解释：两行，中文（楷体）在上、短语原型（英文）在下；和生词注同一高度 */
+.tx-row .pnh {
+  position: absolute;
+  left: -2px;
+  bottom: 100%;
+  display: flex;
+  flex-direction: column;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.tx-row .pnh .pz {
+  font-family: "KaiTi", "STKaiti", "Kaiti SC", "PingFang SC", serif;
+  font-size: 13.5px;
+  line-height: 1.25;
+  color: #14603f;
+}
+
+.tx-row .pnh .pe {
+  font-family: var(--f-en);
+  font-size: 11px;
+  line-height: 1.25;
+  color: #3f7f66;
+}
+
+/* 有短语注的行，上方留出注的高度（和只有生词注的行一样高） */
+.tx-row.pnrow { padding-top: 18px; }
+
+/* 极少数短语（词太密、注解又长）压到旁边的词注，单独抬一层；数据里 lift: true */
+.tx-row .pnh.lift { bottom: calc(100% + 32px); }
+.tx-row.liftrow { padding-top: 50px; }
+
+/* 原文允许鼠标选中（划词翻译用）；双击播放仍然保留 */
+.tx-row .en, .tx-row .zh { -webkit-user-select: text; user-select: text; }
+
+/* 注只是浮层，不能混进划词/复制的内容里 */
+.tx-row .gl, .tx-row .pnh { -webkit-user-select: none; user-select: none; }
+
+/* 收回中文：只留英文 */
+.tx.hidezh .zh, .tx.hidezh .gl, .tx.hidezh .pnh { display: none; }
+.tx.hidezh.tx-flowp { padding-top: 16px; }
+.tx.hidezh.tx-flowp .tx-para { line-height: 1.9; }
+.tx.hidezh .tx-row .en { line-height: 1.62; padding-top: 0; }
+.tx.hidezh .tx-row { padding: 3px 10px; }
+
+/* ---------- 原文（连续段落版）：行间注靠加大行距留位置 ---------- */
+.tx-flowp { padding-top: 46px; }
+
+.tx-flowp .tx-para {
+  margin: 0 0 28px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 3.2;
+  color: #10151b;
+  text-indent: 2em;
+}
+
+.tx-flowp .tx-para:last-child { margin-bottom: 0; }
+
+.tx-flowp .sent { display: inline; }
+
+/* 双击播放时整句 span 显示粉底（和生词的黄底区分），上下留 2px */
+.tx-flowp .sent.playing {
+  background: #ffd6e6;
+  padding: 2px 0;
+  border-radius: 5px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background .15s;
+}
+
+/* 连续段落里的注：和逐句版同一套样式，只是作用域换成 .tx-flowp */
+.tx-flowp .w { position: relative; }
+
+.tx-flowp .ph {
+  position: relative;
+  border-bottom: 2px dotted #1c6047;
+  border-radius: 3px;
+  padding: 0 1px;
+  cursor: pointer;
+  transition: border-color .12s;
+}
+
+.tx-flowp .ph:hover, .tx-flowp .ph:focus, .tx-flowp .ph.on { border-bottom-style: solid; outline: none; }
+
+.tx-flowp .w.wp { border-bottom-color: #1c6047; }
+
+.tx-flowp .gl {
+  position: absolute;
+  left: calc(50% + var(--nudge, 0px));
+  bottom: 100%;
+  transform: translateX(-50%);
+  z-index: 2;
+  width: auto;
+  word-spacing: normal;
+  text-indent: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  white-space: nowrap;
+  background: var(--paper);
+  padding: 0 2px 1px;
+  border-radius: 6px;
+  pointer-events: auto;
+  transition: box-shadow .15s;
+}
+
+.tx-flowp .gl .gz {
+  font-family: "Microsoft YaHei", "微软雅黑", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.15;
+  color: #6d5518;
+  text-decoration: underline;
+  text-decoration-color: #d8b45e;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 2px;
+  text-decoration-skip-ink: none;
+  width: max-content;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tx-flowp .gl .gi {
+  font-family: "Microsoft YaHei", "微软雅黑", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.15;
+  color: #8a7440;
+  margin-top: 1px;
+  width: max-content;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tx-flowp .pnh {
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  transform: translateX(calc(-50% + var(--shift, 0px)));
+  z-index: 2;
+  width: auto;
+  word-spacing: normal;
+  text-indent: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  white-space: nowrap;
+  padding: 0 2px 1px;
+  border-radius: 6px;
+  pointer-events: auto;
+  transition: box-shadow .15s, background .15s;
+}
+
+.tx-flowp .gl:hover, .tx-flowp .pnh:hover {
+  z-index: 60;
+  background: var(--paper);
+}
+
+.tx-flowp .gl:hover { outline: 1px solid #d8b45e; outline-offset: 2px; }
+.tx-flowp .pnh:hover { outline: 1px solid #1c6047; outline-offset: 2px; }
+
+.tx-flowp .pnh.lift { bottom: calc(100% + 32px); }
+
+.tx-flowp .pnh .pz {
+  font-family: "KaiTi", "STKaiti", "Kaiti SC", "PingFang SC", serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: #14603f;
+}
+
+.tx-flowp .pnh .pe {
+  font-family: var(--f-en);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: #3f7f66;
+  margin-top: 1px;
+}
+
+.tx-flowp .gl, .tx-flowp .pnh { -webkit-user-select: none; user-select: none; }
 
 /* ---------- 逐句对照 ---------- */
 .para { margin: 0 0 34px; }
@@ -385,7 +704,7 @@ h2 small {
 .s .play:hover, .s .play:focus-visible, .s.playing .play { opacity: 1; }
 .s .play:hover { background: #eef4fa; }
 
-/* 每句右侧的单行开关：只收这一行的译文与注解 */
+/* 每句右侧的单行开关：只收这一行的译文与注??*/
 .s .snote {
   grid-area: tg;
   align-self: start;
@@ -427,7 +746,7 @@ h2 small {
   color: #3d4a57;
 }
 
-/* 句子下方的短语注解 */
+/* 句子下方的短语注??*/
 .pnotes {
   grid-area: nt;
   margin: 9px 0 2px;
@@ -469,22 +788,21 @@ h2 small {
 
 .pmini:hover { background: #daf0e4; border-color: #7fbba1; }
 
-/* 单行收起：总开关与每句的“译”都走这个 class */
+/* 单行收起：总开关与每句的“译”都走这??class */
 .s.row-hide .zh, .s.row-hide .pnotes { display: none; }
 
 .legend .switch { margin-left: auto; }
 
-/* 行内标注：句子里只标生词（短语不涂色，朗读走句下注解的 ▶） */
+/* 行内标注：句子里只标生词（短语不涂色，朗读走句下注解??▶） */
 .w {
   border-radius: 3px;
   padding: 0 1px;
   cursor: pointer;
-  transition: background .12s;
-  background: #fdf0c2;
+  transition: border-color .12s;
   border-bottom: 2px dotted #9c6a10;
 }
 
-.w:hover, .w:focus, .w.on { background: #fbdf85; outline: none; }
+.w:hover, .w:focus, .w.on { border-bottom-style: solid; outline: none; }
 
 .legend {
   display: flex;
@@ -499,7 +817,7 @@ h2 small {
 
 .legend span { display: flex; align-items: center; gap: 7px; }
 .legend i { width: 24px; height: 14px; border-radius: 3px; display: inline-block; }
-.legend .k-w i { background: #fdf0c2; border-bottom: 2px dotted #9c6a10; }
+.legend .k-w i { background: transparent; border-bottom: 2px dotted #9c6a10; }
 
 /* ---------- 表格 ---------- */
 .tablewrap {
@@ -618,8 +936,8 @@ summary {
 }
 
 summary::-webkit-details-marker { display: none; }
-summary::before { content: "▸ "; }
-details[open] summary::before { content: "▾ "; }
+summary::before { content: "??"; }
+details[open] summary::before { content: "??"; }
 
 .ans { font-family: var(--f-ui); font-weight: 700; color: var(--green); margin: 10px 0 6px; font-size: 17px; }
 .ev { font-size: 18px; color: #1a2029; background: var(--green-soft); padding: 11px 13px; border-radius: 8px; margin: 0 0 8px; }
@@ -677,10 +995,11 @@ details[open] summary::before { content: "▾ "; }
 }
 
 #card.show { opacity: 1; transform: none; pointer-events: auto; }
+#card.phrase { border-left-color: #1c6047; }
 
 #card .cw { font-size: 27px; font-weight: 700; color: var(--navy); letter-spacing: -.01em; }
 
-/* 右上角关闭按钮 */
+/* 右上角关闭按??*/
 #card .cclose {
   position: absolute;
   top: 8px;
@@ -786,6 +1105,38 @@ details[open] summary::before { content: "▾ "; }
 #card .cfoot { margin-top: 11px; }
 #card .tip { font-family: var(--f-ui); font-size: 13.5px; color: #6b7784; }
 
+/* ---------- 短语卡（和生词卡共用 #card??---------- */
+#card .cphead { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 9px; }
+
+#card .cpw {
+  font-family: var(--f-en);
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  color: #12624a;
+}
+
+#card .cpw.sayable {
+  cursor: pointer;
+  border-bottom: 2px dotted rgba(28, 96, 71, .35);
+  padding-bottom: 1px;
+}
+
+#card .cpw.sayable:hover { border-bottom-color: #12624a; color: #0b4631; }
+#card .cpw.sayable:focus { outline: 2px solid rgba(28, 96, 71, .35); outline-offset: 2px; border-radius: 3px; }
+
+#card .cbadge {
+  font-family: var(--f-ui);
+  font-size: 12px;
+  color: #fff;
+  background: #1c6047;
+  border-radius: 4px;
+  padding: 1px 7px;
+  vertical-align: 3px;
+}
+
+#card .cphrase.sep { border-top: 1px solid var(--line-soft); margin-top: 13px; padding-top: 13px; }
+
 /* ---------- 页脚 ---------- */
 footer {
   margin-top: 56px;
@@ -810,7 +1161,7 @@ footer {
   thead th, tbody td { padding: 12px 10px; }
 }
 
-/* 窄屏下生词表改成卡片，避免六列挤在一起 */
+/* 窄屏下生词表改成卡片，避免六列挤在一??*/
 @media (max-width: 900px) {
   #words .tablewrap {
     border: none;
@@ -884,10 +1235,9 @@ footer {
   thead th, tbody td { padding: 10px 9px; }
 }
 
-/* ---------- 宽屏：把“缩放 175%”的观感固化下来 ---------- */
-/* 家长在 Edge 里把页面缩放到 175% 时的舒适尺寸 = 940px 阅读栏 × 1.75 ≈ 1645px。
-   这里整页等比放大 1.75 倍，只在 ≥1500px 的电脑屏幕生效（窄一点的窗口保持原样，免得版心被挤窄）；
-   平板和手机（≤1024px）也不受影响。app.js 的 placeCard 会读 --rp-zoom 把弹卡坐标换算回布局坐标。 */
+/* ---------- 宽屏：把“缩??175%”的观感固化下来 ---------- */
+/* 家长??Edge 里把页面缩放??175% 时的舒适尺??= 940px 阅读??× 1.75 ??1645px??   这里整页等比放大 1.75 倍，只在 ??500px 的电脑屏幕生效（窄一点的窗口保持原样，免得版心被挤窄）；
+   平板和手机（??024px）也不受影响。app.js ??placeCard 会读 --rp-zoom 把弹卡坐标换算回布局坐标??*/
 @media (min-width: 1500px) {
   :root { --rp-zoom: 1.75; }
   body { zoom: 1.75; }
@@ -909,9 +1259,57 @@ footer {
   details { display: block; }
   .q { break-inside: avoid; }
   footer { margin-top: 20px; }
+
+  /* ---------- 只打印“原文”（页内「打印原文」按钮触发 body.print-text） ---------- */
+  body.print-text { zoom: 1 !important; }
+  body.print-text .wrap { max-width: none; }
+  body.print-text .wrap > :not(#text) { display: none !important; }
+  body.print-text #text { margin-top: 0; }
+  body.print-text #text > h2,
+  body.print-text .txbar { display: none !important; }
+
+  body.print-text .txtitle {
+    margin: 0 0 7mm;
+    padding: 0 0 3.5mm;
+    border-top: 0;
+    border-bottom: .75pt solid #999;
+    break-after: avoid;
+  }
+  body.print-text .txtitle h3 { font-size: 19pt; line-height: 1.3; }
+  body.print-text .txtitle p { margin-top: 1mm; font-size: 11.5pt; color: #333; }
+  body.print-text .txtitle.tx-flowp { padding-top: 10mm; }
+
+  body.print-text .tx { padding-top: 0; }
+  body.print-text .tx-para { margin: 0 0 6mm; }
+  body.print-text .tx-flowp { padding-top: 0; }
+  body.print-text .tx-flowp .tx-para { margin: 0 0 5mm; font-size: 14pt; line-height: 3.3; text-indent: 2em; }
+  body.print-text .tx.hidezh.tx-flowp .tx-para { line-height: 1.8; }
+  body.print-text .tx-flowp .tx-para:last-child { margin-bottom: 0; }
+  body.print-text .tx-flowp .ph { border-bottom: .6pt dotted #1c6047; }
+  body.print-text .tx-flowp .w.wp { border-bottom-color: #1c6047; }
+  body.print-text .tx-flowp .gl .gz { font-size: 8.5pt; line-height: 1.15; }
+  body.print-text .tx-flowp .gl .gi { font-size: 7.5pt; line-height: 1.15; }
+  body.print-text .tx-flowp .pnh .pz { font-size: 9pt; line-height: 1.25; }
+  body.print-text .tx-flowp .pnh .pe { font-size: 8pt; line-height: 1.25; }
+  body.print-text .tx-row { padding: 3.5mm 0 1.5mm; break-inside: avoid; }
+  body.print-text .tx-row.pnrow { padding-top: 3.5mm; }
+  body.print-text .tx-row.liftrow { padding-top: 11mm; }
+  body.print-text .tx-row .pnh.lift { bottom: calc(100% + 20pt); }
+  body.print-text .tx-row .en { font-size: 13pt; line-height: 2.5; color: #000; }
+  body.print-text .tx-row .zh { margin-top: -7pt; font-size: 10.5pt; line-height: 1.7; color: #222; }
+  body.print-text .tx-row .gl .gz { font-size: 7.8pt; line-height: 1.15; }
+  body.print-text .tx-row .gl .gi { font-size: 7pt; line-height: 1.15; }
+  body.print-text .tx-row .pnh { bottom: 100%; }
+  body.print-text .tx-row .pnh .pz { font-size: 8pt; line-height: 1.25; }
+  body.print-text .tx-row .pnh .pe { font-size: 7pt; line-height: 1.25; }
+  body.print-text .tx-row .w { border-bottom: .6pt dotted #9c6a10; }
+  body.print-text .tx-row .w.wp { border-bottom-color: #1c6047; }
+  body.print-text .tx-row .ph { border-bottom: .6pt dotted #1c6047; }
+  body.print-text { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
 

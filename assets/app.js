@@ -131,6 +131,12 @@
     try { savedVoice = localStorage.getItem('rp.voice'); } catch (err) { savedVoice = null; }
     var initVoice = voiceSets[0].key;
     voiceSets.forEach(function (s) { if (s.key === savedVoice) initVoice = s.key; });
+    // 没存过偏好时默认女声 ava（老页面不用重建也能生效）
+    if (!savedVoice) {
+      for (var vi = 0; vi < voiceSets.length; vi += 1) {
+        if (voiceSets[vi].key === 'ava') { initVoice = 'ava'; break; }
+      }
+    }
     if (voiceSel) {
       voiceSel.value = initVoice;
       voiceSel.addEventListener('change', function () { applyVoice(voiceSel.value, true); });
@@ -263,6 +269,12 @@
   });
 
   /* ---------- 点击：生词弹卡；句子只有点 ▶ 才朗读；短语只有点 ▶ 才播放 ---------- */
+  // 划词翻译时（已有选中文本），不要误开生词/短语卡片
+  function hasTextSelection() {
+    var sel = window.getSelection ? window.getSelection() : null;
+    return !!(sel && !sel.isCollapsed && String(sel).trim().length);
+  }
+
   document.addEventListener('click', function (e) {
     // 每句右侧的单行开关：只收/放这一行的译文与注解（总开关全开/全关时同样有效）
     var rowBtn = e.target.closest ? e.target.closest('.snote') : null;
@@ -277,15 +289,15 @@
 
     var word = e.target.closest ? e.target.closest('.w') : null;
     if (word) {
-      // 双击（第二次 click 的 detail > 1）交给 dblclick 播放，别再开关一次卡片
-      if (e.detail > 1) return;
+      // 双击（第二次 click 的 detail > 1）交给 dblclick 播放；划词时也不弹卡
+      if (e.detail > 1 || hasTextSelection()) return;
       toggleCard(word);
       return;
     }
 
     var phrase = e.target.closest ? e.target.closest('.ph') : null;
     if (phrase) {
-      if (e.detail > 1) return;
+      if (e.detail > 1 || hasTextSelection()) return;
       toggleCard(phrase);
       return;
     }
@@ -299,27 +311,22 @@
     }
   });
 
-  /* ---------- 双击：原文句子播整句，生词播单词，短语播短语 ---------- */
+  /* ---------- 双击：原文句子播整句，生词播单词，短语播短语（不阻止浏览器选中） ---------- */
   document.addEventListener('dblclick', function (e) {
     var word = e.target.closest ? e.target.closest('.w') : null;
     if (word) {
       var tw = itemOf(word);
       if (tw.word) playWord(tw.word.audio);
-      e.preventDefault();
       return;
     }
     var phrase = e.target.closest ? e.target.closest('.ph') : null;
     if (phrase) {
       var tp = itemOf(phrase);
       if (tp.phrase) playWord(tp.phrase.audio);
-      e.preventDefault();
       return;
     }
-    var row = e.target.closest ? e.target.closest('.tx-row') : null;
-    if (row) {
-      play(row.getAttribute('data-say'), row);
-      e.preventDefault();
-    }
+    var row = e.target.closest ? e.target.closest('.tx-row, .sent') : null;
+    if (row) play(row.getAttribute('data-say'), row);
   });
 
   /* ---------- 原文：显示 / 收起译文与生词注 ---------- */

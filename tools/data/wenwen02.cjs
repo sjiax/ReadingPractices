@@ -129,25 +129,25 @@ module.exports = {
 
   // at = 该短语出现在第几句（lines 的 0 基下标）
   phrases: [
-    { p: 'the fastest way to travel', at: 0, zh: '最快的出行方式', ex: 'The subway is the fastest way to travel in big cities.', exZh: '在大城市，地铁是最快的出行方式。' },
-    { p: 'change lines', at: 1, zh: '换乘线路', ex: 'You need to change lines at the next station.', exZh: '你需要在下一站换乘。' },
-    { p: 'be confusing for sb', at: 1, zh: '让某人感到困惑', ex: 'The map is confusing for new riders.', exZh: '这张地图让新乘客很困惑。' },
-    { p: "find one's way", at: 2, zh: '找到路，认得路', ex: 'She could not find her way in the big station.', exZh: '她在这个大车站里找不到路。' },
-    { p: 'tell sth apart', at: 5, zh: '把看着差不多的两样（或几样）东西分辨开、分清',
+    { p: 'the fastest way to travel', at: 0, m: 'the fastest way to travel', zh: '最快的出行方式', ex: 'The subway is the fastest way to travel in big cities.', exZh: '在大城市，地铁是最快的出行方式。' },
+    { p: 'change lines', at: 1, m: 'changing lines', shift: 6, zh: '换乘线路', ex: 'You need to change lines at the next station.', exZh: '你需要在下一站换乘。' },
+    { p: 'be confusing for sb', at: 1, m: 'be confusing for', zh: '让某人感到困惑', ex: 'The map is confusing for new riders.', exZh: '这张地图让新乘客很困惑。' },
+    { p: "find one's way", at: 2, m: 'find their way', zh: '找到路，认得路', ex: 'She could not find her way in the big station.', exZh: '她在这个大车站里找不到路。' },
+    { p: 'tell sth apart', at: 5, m: 'tell different lines apart', zh: '把看着差不多的两样（或几样）东西分辨开、分清',
       note: '是“看出差别、辨别”，不是“告诉”，也不是把东西搬开。代词只能放中间：tell them apart；否定最常用 can\'t tell them apart；也能说 tell A from B。',
       ex: 'These two lines look the same, but I can tell them apart.', exZh: '这两条线路看起来一样，但我能分辨出来。' },
-    { p: 'save sb time', at: 6, zh: '为某人省下时间', ex: 'Taking the right exit saves you time.', exZh: '走对出口能为你省时间。' },
-    { p: 'go in opposite directions', at: 10, zh: '朝相反的方向行驶', ex: 'The two trains go in opposite directions.', exZh: '这两列车朝相反的方向行驶。' },
-    { p: 'point sb to', at: 12, zh: '把某人引向，给某人指路', ex: 'The sign points you to the exit.', exZh: '这个标志把你引向出口。' },
-    { p: 'step by step', at: 14, zh: '一步一步地', ex: 'Follow the arrows step by step.', exZh: '一步一步跟着箭头走。' },
-    { p: 'without wrong turns', at: 14, zh: '不走错路', ex: 'He found the platform without wrong turns.', exZh: '他没走错路就找到了站台。' },
-    { p: 'be hard to use', at: 16, zh: '很难使用', ex: 'These old stairs are hard to use.', exZh: '这些旧楼梯很难走。' },
-    { p: 'focus on', at: 17, zh: '专注于，着重于', ex: 'The station focuses on safety.', exZh: '这个车站把重点放在安全上。' },
-    { p: 'all kinds of', at: 17, zh: '各种各样的', ex: 'The shop sells all kinds of tickets.', exZh: '这家店卖各种各样的票。' },
-    { p: 'have to do sth', at: 18, zh: '不得不做某事', ex: 'You have to show your ticket here.', exZh: '你必须在这里出示车票。' },
-    { p: 'one last time', at: 20, zh: '最后再……一次', ex: 'Check your bag one last time.', exZh: '最后再检查一次你的包。' },
-    { p: 'make sure', at: 21, zh: '确保，核实', ex: 'Make sure the door is closed.', exZh: '确认门关好了。' },
-    { p: 'daily travel', at: 22, zh: '日常出行', ex: 'The new line makes daily travel easier.', exZh: '这条新线路让日常出行更方便。' }
+    { p: 'save sb time', at: 6, m: 'saves you time', zh: '为某人省下时间', ex: 'Taking the right exit saves you time.', exZh: '走对出口能为你省时间。' },
+    { p: 'go in opposite directions', at: 10, m: 'go in opposite directions', zh: '朝相反的方向行驶', ex: 'The two trains go in opposite directions.', exZh: '这两列车朝相反的方向行驶。' },
+    { p: 'point sb to', at: 12, m: 'point you to', zh: '把某人引向，给某人指路', ex: 'The sign points you to the exit.', exZh: '这个标志把你引向出口。' },
+    { p: 'step by step', at: 14, m: 'step by step', zh: '一步一步地', ex: 'Follow the arrows step by step.', exZh: '一步一步跟着箭头走。' },
+    { p: 'without wrong turns', at: 14, m: 'without wrong turns', zh: '不走错路', ex: 'He found the platform without wrong turns.', exZh: '他没走错路就找到了站台。' },
+    { p: 'be hard to use', at: 16, m: 'hard to use', zh: '很难使用', ex: 'These old stairs are hard to use.', exZh: '这些旧楼梯很难走。' },
+    { p: 'focus on', at: 17, m: 'focus heavily on', zh: '专注于，着重于', ex: 'The station focuses on safety.', exZh: '这个车站把重点放在安全上。' },
+    { p: 'all kinds of', at: 17, m: 'all kinds of', zh: '各种各样的', ex: 'The shop sells all kinds of tickets.', exZh: '这家店卖各种各样的票。' },
+    { p: 'have to do sth', at: 18, m: 'have to take', zh: '不得不做某事', ex: 'You have to show your ticket here.', exZh: '你必须在这里出示车票。' },
+    { p: 'one last time', at: 20, m: 'one last time', zh: '最后再……一次', ex: 'Check your bag one last time.', exZh: '最后再检查一次你的包。' },
+    { p: 'make sure', at: 21, m: 'Make sure', shift: 6, zh: '确保，核实', ex: 'Make sure the door is closed.', exZh: '确认门关好了。' },
+    { p: 'daily travel', at: 22, m: 'daily travel', zh: '日常出行', ex: 'The new line makes daily travel easier.', exZh: '这条新线路让日常出行更方便。' }
   ],
 
   // 生词 43 个，按出现先后；标准：初中一年级（初一没学过的都收）

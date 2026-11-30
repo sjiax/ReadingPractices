@@ -10,8 +10,8 @@ module.exports = {
   studentZh: '文文',
   source: '阅读练习4',
   audios: [
-    { key: 'andrew', label: '男声 Andrew', sent: 'AndrewNeural', word: 'AndrewNeural', phrase: 'AndrewNeural' },
-    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'AndrewNeural', phrase: 'Ava Multilingual' }
+    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'AndrewNeural', phrase: 'Ava Multilingual' },
+    { key: 'andrew', label: '男声 Andrew', sent: 'AndrewNeural', word: 'AndrewNeural', phrase: 'AndrewNeural' }
   ],
 
   leadZh:
@@ -374,69 +374,69 @@ module.exports = {
   },
 
   phrases: [
-    { p: 'in recent months', at: 0, zh: '在最近几个月里',
+    { p: 'in recent months', at: 0, m: 'In recent months', zh: '在最近几个月里',
       ex: 'In recent months, he has grown much taller.', exZh: '最近几个月他长高了不少。' },
 
-    { p: 'pay attention to sth', at: 0, zh: '注意，关注某人 / 某事',
+    { p: 'pay attention to sth', at: 0, m: 'paid more attention to', zh: '注意，关注某人 / 某事',
       note: 'to 是介词，后面接名词或 -ing，不能接动词原形；对象是人时就是 pay attention to sb',
       ex: 'We should pay attention to wild birds.', exZh: '我们应该关注野生鸟类。' },
 
-    { p: 'wild turkey', at: 1, zh: '野火鸡',
+    { p: 'wild turkey', at: 1, m: 'wild turkey', zh: '野火鸡',
       ex: 'A wild turkey walked across the road.', exZh: '一只野火鸡走过马路。' },
 
-    { p: 'on the ground', at: 3, zh: '在地上',
+    { p: 'on the ground', at: 3, m: 'on the ground', zh: '在地上',
       note: 'ground 指地面，通常加 the；与 in the sky 相对',
       ex: 'The fallen leaves are on the ground.', exZh: '落叶在地上。' },
 
-    { p: 'look closely at sth', at: 4, zh: '凑近仔细看某物',
+    { p: 'look closely at sth', at: 4, m: 'look closely at', zh: '凑近仔细看某物',
       note: 'closely 是“仔细地”，别写成 close（近的）',
       ex: 'Look closely at the little hole.', exZh: '仔细看看这个小洞。' },
 
-    { p: 'protect sb from sth', at: 6, zh: '保护某人 / 某物免受…',
+    { p: 'protect sb from sth', at: 6, m: 'protect the bird from', zh: '保护某人 / 某物免受…',
       note: 'from 后面接危害的来源，如 cold weather、rain、the sun；对象是物时就是 protect sth from sth',
       ex: 'A coat protects you from the cold.', exZh: '外套保护你不受冻。' },
 
-    { p: 'come from', at: 10, zh: '来自，出自',
+    { p: 'come from', at: 10, m: 'come from', zh: '来自，出自',
       note: '不用进行时；后面接来源或地点',
       ex: 'These colors come from nature.', exZh: '这些颜色来自大自然。' },
 
-    { p: 'at all', at: 11, zh: '根本（不），一点也（不）',
+    { p: 'at all', at: 11, m: 'at all', gloss: '根本不', zh: '根本（不），一点也（不）',
       note: '常用在否定句、疑问句末尾起强调作用',
       ex: 'I do not like that color at all.', exZh: '我一点也不喜欢那个颜色。' },
 
-    { p: 'bounce light back', at: 12, zh: '把光反射回来',
+    { p: 'bounce light back', at: 12, m: 'bounce light back', zh: '把光反射回来',
       note: 'back 是“往回”，不能省；bounce sth back 把某物弹回去',
       ex: 'A mirror can bounce light back.', exZh: '镜子能把光反射回来。' },
 
-    { p: 'not just', at: 13, zh: '不只是，不仅仅',
+    { p: 'not just', at: 13, m: 'not just', zh: '不只是，不仅仅',
       note: 'not just A but (also) B 不仅 A 而且 B',
       ex: 'Feathers are not just for flying.', exZh: '羽毛不只是用来飞的。' },
 
-    { p: 'in fall', at: 18, zh: '在秋天',
+    { p: 'in fall', at: 18, m: 'in fall', zh: '在秋天',
       note: '美式 in fall，英式 in autumn；都不加 the',
       ex: 'Leaves drop in fall.', exZh: '秋天树叶会落。' },
 
-    { p: 'stand still', at: 20, zh: '站着不动',
+    { p: 'stand still', at: 20, m: 'stands still', zh: '站着不动',
       note: 'still 这里是副词“不动地”；stand still 不能理解成“安静地站”',
       ex: 'Stand still and the bird will come near.', exZh: '站着别动，鸟就会靠近。' },
 
-    { p: 'match sth perfectly', at: 20, zh: '与某物完全相配',
+    { p: 'match sth perfectly', at: 20, m: 'match the ground', shift: 30, zh: '与某物完全相配',
       note: 'match 是及物动词，后面直接接宾语',
       ex: 'Her shoes match her dress perfectly.', exZh: '她的鞋和裙子完全相配。' },
 
-    { p: 'be called', at: 21, zh: '被称为，叫作',
+    { p: 'be called', at: 21, m: 'is called', zh: '被称为，叫作',
       note: '后面直接接名称；也可换成 be named',
       ex: 'This big bird is called a turkey.', exZh: '这种大鸟叫作火鸡。' },
 
-    { p: 'hide from sth', at: 22, zh: '躲开某人 / 某物',
+    { p: 'hide from sth', at: 22, m: 'hide from', zh: '躲开某人 / 某物',
       note: 'from 后面是被躲开的对象；hide sth from sb 是把某事瞒着某人',
       ex: 'The bird hides from hungry animals.', exZh: '这只鸟躲开饥饿的动物。' },
 
-    { p: 'the next time', at: 23, zh: '下次，下一次',
+    { p: 'the next time', at: 23, m: 'the next time', zh: '下次，下一次',
       note: '可作连词引导时间状语从句，后面直接接句子',
       ex: 'The next time you come, call me first.', exZh: '你下次来的时候先给我打电话。' },
 
-    { p: 'a tool for survival', at: 24, zh: '生存的工具',
+    { p: 'a tool for survival', at: 24, m: 'tool for survival', zh: '生存的工具',
       note: 'for 表用途；a tool for doing sth 做某事的工具',
       ex: 'Water is a tool for survival, too.', exZh: '水也是一种生存工具。' }
   ],

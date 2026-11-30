@@ -325,23 +325,23 @@ module.exports = {
 
   // at = 这条短语出现在第几句（lines 的 0 基下标），页面把释义与例句放在那句话下面
   phrases: [
-    { p: 'every year', at: 0, zh: '每年', ex: 'Every year we visit our grandparents.', exZh: '我们每年都去看望祖父母。' },
-    { p: 'Labor Thanksgiving Day', at: 0, zh: '劳动感谢日（日本节日）', ex: 'Labor Thanksgiving Day is on November 23.', exZh: '劳动感谢日在 11 月 23 日。' },
-    { p: 'show gratitude to sb', at: 2, zh: '向某人表示感激', ex: 'We should show gratitude to our parents.', exZh: '我们应该感激父母。' },
-    { p: 'one another', at: 2, zh: '彼此，互相', ex: 'Students should help one another.', exZh: '学生应该互相帮助。' },
-    { p: 'in society', at: 3, zh: '在社会上', ex: 'Everyone has a role in society.', exZh: '每个人在社会上都有自己的角色。' },
-    { p: 'daily life', at: 5, zh: '日常生活', ex: 'Music is part of my daily life.', exZh: '音乐是我日常生活的一部分。' },
-    { p: 'primary school', at: 7, zh: '小学', ex: 'She teaches English in a primary school.', exZh: '她在一所小学教英语。' },
-    { p: 'during a ceremony', at: 7, zh: '在仪式上；仪式期间', ex: 'The students sang during the ceremony.', exZh: '学生们在仪式上唱了歌。' },
-    { p: 'decide to do sth', at: 8, zh: '决定做某事', ex: 'He decided to write a letter.', exZh: '他决定写一封信。' },
-    { p: 'a form of …', at: 8, zh: '……的一种形式', ex: 'A letter is a form of thanks.', exZh: '写信是道谢的一种形式。' },
-    { p: 'think of', at: 9, zh: '想到，想起；考虑', ex: 'Can you think of one person?', exZh: '你能想到一个人吗？' },
-    { p: 'keep sth + adj.', at: 10, zh: '使某物保持（某种状态）', ex: 'Keep your desk clean and tidy.', exZh: '保持你的书桌干净整洁。' },
-    { p: 'sweep the floor', at: 11, zh: '扫地', ex: 'She sweeps the floor every morning.', exZh: '她每天早上扫地。' },
-    { p: 'next to', at: 11, zh: '在……旁边', ex: 'He wrote a message next to the picture.', exZh: '他在画旁边写了一段话。' },
-    { p: 'come from the heart', at: 15, zh: '发自内心', ex: 'Real thanks come from the heart.', exZh: '真正的感谢发自内心。' },
-    { p: 'teach sb a lesson', at: 18, zh: '给某人上一课；教给某人一个道理', ex: 'The story teaches us a lesson.', exZh: '这个故事给我们上了一课。' },
-    { p: 'find a way to do sth', at: 19, zh: '找到做某事的方法', ex: 'We can find a way to say thank you.', exZh: '我们能找到说谢谢的方式。' }
+    { p: 'every year', at: 0, m: 'Every year', zh: '每年', ex: 'Every year we visit our grandparents.', exZh: '我们每年都去看望祖父母。' },
+    { p: 'Labor Thanksgiving Day', at: 0, m: 'Labor Thanksgiving Day', zh: '劳动感谢日（日本节日）', ex: 'Labor Thanksgiving Day is on November 23.', exZh: '劳动感谢日在 11 月 23 日。' },
+    { p: 'show gratitude to sb', at: 2, m: 'show gratitude to', zh: '向某人表示感激', ex: 'We should show gratitude to our parents.', exZh: '我们应该感激父母。' },
+    { p: 'one another', at: 2, m: 'one another', zh: '彼此，互相', ex: 'Students should help one another.', exZh: '学生应该互相帮助。' },
+    { p: 'in society', at: 3, m: 'in society', zh: '在社会上', ex: 'Everyone has a role in society.', exZh: '每个人在社会上都有自己的角色。' },
+    { p: 'daily life', at: 5, m: 'daily life', zh: '日常生活', ex: 'Music is part of my daily life.', exZh: '音乐是我日常生活的一部分。' },
+    { p: 'primary school', at: 7, m: 'primary schools', zh: '小学', ex: 'She teaches English in a primary school.', exZh: '她在一所小学教英语。' },
+    { p: 'during a ceremony', at: 7, m: 'during a small ceremony', zh: '在仪式上；仪式期间', ex: 'The students sang during the ceremony.', exZh: '学生们在仪式上唱了歌。' },
+    { p: 'decide to do sth', at: 8, m: 'decided to', zh: '决定做某事', ex: 'He decided to write a letter.', exZh: '他决定写一封信。' },
+    { p: 'a form of …', at: 8, m: 'a form of', zh: '……的一种形式', ex: 'A letter is a form of thanks.', exZh: '写信是道谢的一种形式。' },
+    { p: 'think of', at: 9, m: 'think of', zh: '想到，想起；考虑', ex: 'Can you think of one person?', exZh: '你能想到一个人吗？' },
+    { p: 'keep sth + adj.', at: 10, m: 'keeps', gloss: '使…保持', zh: '使某物保持（某种状态）', ex: 'Keep your desk clean and tidy.', exZh: '保持你的书桌干净整洁。' },
+    { p: 'sweep the floor', at: 11, m: 'sweeping the floor', zh: '扫地', ex: 'She sweeps the floor every morning.', exZh: '她每天早上扫地。' },
+    { p: 'next to', at: 11, m: 'next to', zh: '在……旁边', ex: 'He wrote a message next to the picture.', exZh: '他在画旁边写了一段话。' },
+    { p: 'come from the heart', at: 15, m: 'comes from the heart', zh: '发自内心', ex: 'Real thanks come from the heart.', exZh: '真正的感谢发自内心。' },
+    { p: 'teach sb a lesson', at: 18, m: 'teaches children', zh: '给某人上一课；教给某人一个道理', ex: 'The story teaches us a lesson.', exZh: '这个故事给我们上了一课。' },
+    { p: 'find a way to do sth', at: 19, m: 'find a way to', zh: '找到做某事的方法', ex: 'We can find a way to say thank you.', exZh: '我们能找到说谢谢的方式。' }
   ],
 
   questions: [

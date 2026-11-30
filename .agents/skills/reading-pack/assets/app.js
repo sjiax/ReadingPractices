@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var DOC = window.DOC || { words: [] };
+  var DOC = window.DOC || { words: [], phrases: [] };
   var audio = document.getElementById('main');
   var card = document.getElementById('card');
   var autoSound = document.getElementById('autoSound');
@@ -96,9 +96,19 @@
       el.setAttribute('data-rel', rel);
       el.setAttribute('data-play', set.base + rel);
     });
+    // 原文的句子行用 data-say（整行双击播放），换音色时同样要换路径
+    Array.prototype.forEach.call(document.querySelectorAll('[data-say]'), function (el) {
+      var rel = el.getAttribute('data-rel') || relAudio(el.getAttribute('data-say'));
+      el.setAttribute('data-rel', rel);
+      el.setAttribute('data-say', set.base + rel);
+    });
     (DOC.words || []).forEach(function (w) {
       w.rel = w.rel || relAudio(w.audio);
       w.audio = set.base + w.rel;
+    });
+    (DOC.phrases || []).forEach(function (p) {
+      p.rel = p.rel || relAudio(p.audio);
+      p.audio = set.base + p.rel;
     });
 
     var durFull = document.querySelector('[data-dur="full"] small');
@@ -121,6 +131,12 @@
     try { savedVoice = localStorage.getItem('rp.voice'); } catch (err) { savedVoice = null; }
     var initVoice = voiceSets[0].key;
     voiceSets.forEach(function (s) { if (s.key === savedVoice) initVoice = s.key; });
+    // 没存过偏好时默认女声 ava（老页面不用重建也能生效）
+    if (!savedVoice) {
+      for (var vi = 0; vi < voiceSets.length; vi += 1) {
+        if (voiceSets[vi].key === 'ava') { initVoice = 'ava'; break; }
+      }
+    }
     if (voiceSel) {
       voiceSel.value = initVoice;
       voiceSel.addEventListener('change', function () { applyVoice(voiceSel.value, true); });
@@ -253,6 +269,12 @@
   });
 
   /* ---------- 点击：生词弹卡；句子只有点 ▶ 才朗读；短语只有点 ▶ 才播放 ---------- */
+  // 划词翻译时（已有选中文本），不要误开生词/短语卡片
+  function hasTextSelection() {
+    var sel = window.getSelection ? window.getSelection() : null;
+    return !!(sel && !sel.isCollapsed && String(sel).trim().length);
+  }
+
   document.addEventListener('click', function (e) {
     // 每句右侧的单行开关：只收/放这一行的译文与注解（总开关全开/全关时同样有效）
     var rowBtn = e.target.closest ? e.target.closest('.snote') : null;
@@ -267,7 +289,16 @@
 
     var word = e.target.closest ? e.target.closest('.w') : null;
     if (word) {
+      // 双击（第二次 click 的 detail > 1）交给 dblclick 播放；划词时也不弹卡
+      if (e.detail > 1 || hasTextSelection()) return;
       toggleCard(word);
+      return;
+    }
+
+    var phrase = e.target.closest ? e.target.closest('.ph') : null;
+    if (phrase) {
+      if (e.detail > 1 || hasTextSelection()) return;
+      toggleCard(phrase);
       return;
     }
 
@@ -280,6 +311,57 @@
     }
   });
 
+  /* ---------- 双击：原文句子播整句，生词播单词，短语播短语（不阻止浏览器选中） ---------- */
+  document.addEventListener('dblclick', function (e) {
+    var word = e.target.closest ? e.target.closest('.w') : null;
+    if (word) {
+      var tw = itemOf(word);
+      if (tw.word) playWord(tw.word.audio);
+      return;
+    }
+    var phrase = e.target.closest ? e.target.closest('.ph') : null;
+    if (phrase) {
+      var tp = itemOf(phrase);
+      if (tp.phrase) playWord(tp.phrase.audio);
+      return;
+    }
+    var row = e.target.closest ? e.target.closest('.tx-row, .sent') : null;
+    if (row) play(row.getAttribute('data-say'), row);
+  });
+
+  /* ---------- 原文：显示 / 收起译文与生词注 ---------- */
+  (function () {
+    var box = document.getElementById('tx');
+    var cb = document.getElementById('txZh');
+    if (!box || !cb) return;
+    var saved = null;
+    try { saved = localStorage.getItem('rp.txZh'); } catch (err) { saved = null; }
+    var on = saved !== '0'; // 原文默认展开
+    box.classList.toggle('hidezh', !on);
+    cb.checked = on;
+    cb.addEventListener('change', function () {
+      box.classList.toggle('hidezh', !cb.checked);
+      try { localStorage.setItem('rp.txZh', cb.checked ? '1' : '0'); } catch (err) { /* ignore */ }
+    });
+  })();
+
+  /* ---------- 只打印原文：给 body 加 print-text，打印样式只留 #text ---------- */
+  (function () {
+    var btn = document.getElementById('printText');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      document.body.classList.add('print-text');
+      var cleanup = function () {
+        document.body.classList.remove('print-text');
+        window.removeEventListener('afterprint', cleanup);
+      };
+      window.addEventListener('afterprint', cleanup);
+      // 让 class 先应用，再叫出打印面板
+      setTimeout(function () { window.print(); }, 60);
+      setTimeout(cleanup, 15000); // 兜底：个别浏览器不触发 afterprint
+    });
+  })();
+
   /* ---------- 悬停卡片 ---------- */
   function esc(s) {
     return String(s == null ? '' : s)
@@ -288,12 +370,15 @@
   }
 
   function itemOf(el) {
-    return { item: DOC.words[parseInt(el.getAttribute('data-w'), 10)] };
+    var wi = el.getAttribute('data-w');
+    var pi = el.getAttribute('data-p');
+    return {
+      word: wi == null ? null : (DOC.words || [])[Number(wi)],
+      phrase: pi == null ? null : (DOC.phrases || [])[Number(pi)]
+    };
   }
 
-  function fillCard(el) {
-    var it = itemOf(el).item;
-    if (!it) return false;
+  function wordBlock(it) {
     var head = '<span class="cw">' + esc(it.w) + '</span><span class="cipa">' + esc(it.ipa) + '</span>' +
       '<span class="cpos">' + esc(it.pos) + '</span>';
 
@@ -313,13 +398,55 @@
       extra += '<div class="cnote"><span class="clabel">记</span><span class="cnotetext">' + esc(it.note) + '</span></div>';
     }
 
-    card.innerHTML =
-      '<button class="cclose" type="button" aria-label="关闭" title="关闭">✕</button>' +
-      '<div>' + head + '</div>' +
+    return '<div>' + head + '</div>' +
       '<div class="czh">' + esc(it.zh) + '</div>' +
       extra +
-      '<div class="cex">' + esc(it.ex) + '<div class="cexz">' + esc(it.exZh) + '</div></div>' +
-      '<div class="cfoot"><span class="tip">点单词听发音 · 点空白处关闭</span></div>';
+      '<div class="cex">' + esc(it.ex) + '<div class="cexz">' + esc(it.exZh) + '</div></div>';
+  }
+
+  function phraseBlock(p, sep) {
+    return '<div class="cphrase' + (sep ? ' sep' : '') + '">' +
+      '<div class="cphead"><span class="cpw">' + esc(p.p) + '</span><span class="cbadge">短语</span></div>' +
+      '<div class="czh">' + esc(p.zh) + '</div>' +
+      (p.note ? '<div class="cnote"><span class="clabel">用法</span><span class="cnotetext">' + esc(p.note) + '</span></div>' : '') +
+      '<div class="cex">' + esc(p.ex) + '<div class="cexz">' + esc(p.exZh) + '</div></div>' +
+      '</div>';
+  }
+
+  // 卡片里的词 / 短语本身可点，点一下听发音
+  function bindSayable(el, audio) {
+    if (!el || !audio) return;
+    el.classList.add('sayable');
+    el.setAttribute('role', 'button');
+    el.setAttribute('tabindex', '0');
+    el.setAttribute('title', '点一下听发音');
+    el.addEventListener('click', function (ev) {
+      ev.stopPropagation();
+      playWord(audio);
+    });
+    el.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter' || ev.key === ' ') {
+        ev.preventDefault();
+        ev.stopPropagation();
+        playWord(audio);
+      }
+    });
+  }
+
+  function fillCard(el) {
+    var t = itemOf(el);
+    var w = t.word;
+    var p = t.phrase;
+    if (!w && !p) return false;
+
+    var html = '<button class="cclose" type="button" aria-label="关闭" title="关闭">✕</button>';
+    if (w) html += wordBlock(w);
+    if (p) html += phraseBlock(p, !!w);
+    html += '<div class="cfoot"><span class="tip">' +
+      (p ? '点词或短语听发音' : '点单词听发音') + ' · 点空白处关闭</span></div>';
+
+    card.innerHTML = html;
+    card.classList.toggle('phrase', !w && !!p);
 
     var closeBtn = card.querySelector('.cclose');
     if (closeBtn) {
@@ -329,25 +456,8 @@
       });
     }
 
-    // 点气泡里的词本身即发音（不再放底部按钮）
-    var wordEl = card.querySelector('.cw');
-    if (wordEl && it.audio) {
-      wordEl.classList.add('sayable');
-      wordEl.setAttribute('role', 'button');
-      wordEl.setAttribute('tabindex', '0');
-      wordEl.setAttribute('title', '点一下听发音');
-      wordEl.addEventListener('click', function (ev) {
-        ev.stopPropagation();
-        playWord(it.audio);
-      });
-      wordEl.addEventListener('keydown', function (ev) {
-        if (ev.key === 'Enter' || ev.key === ' ') {
-          ev.preventDefault();
-          ev.stopPropagation();
-          playWord(it.audio);
-        }
-      });
-    }
+    if (w) bindSayable(card.querySelector('.cw'), w.audio);
+    if (p) bindSayable(card.querySelector('.cpw'), p.audio);
     return true;
   }
 
@@ -384,9 +494,9 @@
   }
 
   function soundWord(el) {
-    var found = itemOf(el);
-    if (!found.item) return;
-    playWord(found.item.audio);
+    var t = itemOf(el);
+    var audio = t.word ? t.word.audio : (t.phrase ? t.phrase.audio : '');
+    if (audio) playWord(audio);
   }
 
   function hideCard() {
@@ -418,13 +528,22 @@
   });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hideCard(); });
 
-  /* 键盘：Tab 到生词上按 Enter 或空格，与鼠标点击一致 */
+  /* 键盘：Tab 到生词或短语上按 Enter 或空格，与鼠标点击一致 */
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Enter' && e.key !== ' ') return;
-    var el = e.target.closest ? e.target.closest('.w') : null;
+    var el = e.target.closest ? e.target.closest('.w, .ph') : null;
     if (!el) return;
     e.preventDefault();
     toggleCard(el);
+  });
+
+  /* 键盘：原文句子行按 Enter 或空格，播放整句 */
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    var row = e.target.closest ? e.target.closest('.tx-row') : null;
+    if (!row || (e.target.closest && e.target.closest('.w, .ph'))) return;
+    e.preventDefault();
+    play(row.getAttribute('data-say'), row);
   });
 
   /* ---------- 溢出诊断（?debug=overflow） ---------- */
