@@ -11,7 +11,6 @@ module.exports = {
   source: '阅读练习5',
   audios: [
     { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'AndrewNeural', phrase: 'Ava Multilingual' },
-    { key: 'andrew', label: '男声 Andrew', sent: 'AndrewNeural', word: 'AndrewNeural', phrase: 'AndrewNeural' }
   ],
 
   leadZh:

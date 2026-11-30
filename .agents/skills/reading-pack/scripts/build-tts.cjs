@@ -1,19 +1,17 @@
 // 生成整篇朗读与标题朗读音频（Edge 神经语音，需联网）
 // 输出：<audioDir>/title.mp3、<audioDir>/full.mp3
-// 用法: node build-tts.cjs <data.cjs> <audioDir> [voice] [rate] [wordVoice]
+// 用法: node build-tts.cjs <data.cjs> <audioDir> [voice] [rate]
 const path = require('path');
 const fs = require('fs');
 const { MsEdgeTTS, OUTPUT_FORMAT } = require('msedge-tts');
 
 const dataPath = process.argv[2];
 const outDir = process.argv[3];
-const VOICE = process.argv[4] || 'en-US-AndrewNeural';
+// 默认女声 Ava；新篇不再生成男声版本。
+const VOICE = process.argv[4] || 'en-US-AvaMultilingualNeural';
 const RATE = process.argv[5] || '-6%';
-// 全篇统一男声 en-US-AndrewNeural（2026-11 用户试听后定稿：句子、短语、单词不再分音色）。
-// 想换人声/口音时，把同一个音色名作为第 4 和第 6 个参数一起传进来即可。
-const WORD_VOICE = process.argv[6] || 'en-US-AndrewNeural';
 if (!dataPath || !outDir) {
-  console.error('usage: node build-tts.cjs <data.cjs> <audioDir> [voice] [rate] [wordVoice]');
+  console.error('usage: node build-tts.cjs <data.cjs> <audioDir> [voice] [rate]');
   process.exit(1);
 }
 const d = require(path.resolve(dataPath));

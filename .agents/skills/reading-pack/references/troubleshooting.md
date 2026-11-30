@@ -174,8 +174,8 @@ if (!TPL) console.warn('警告：找不到 assets/style.css 模板');
 - 双击 `.sent` 播放时不要 `preventDefault()`，否则浏览器不会选中词；已经选中文本时点击不要弹卡（`hasTextSelection()` 判断）。
 - 播放高亮用粉色 `#ffd6e6`，不要和生词的金色下划线混；`padding` 只加纵向（`2px 0`），加横向会让文字在播放时横向跳动。
 
-## 17. 默认音色不是女声
+## 17. 音色菜单出现男声 / 不是 Ava
 
-- 数据里 `audios` 把 `ava` 放第一；`build-html` 按 `defaultVoice`（缺省 `ava`）排序，`app.js` 在没有 `localStorage['rp.voice']` 时也优先 `ava`。
-- 新篇默认只生成 `ava` 一套；老的 `andrew` 目录保留，但不再作为默认。
-- 如果首屏下拉还是男声：检查 `audios` 顺序、`defaultVoice`、以及浏览器里是否存过旧的 `rp.voice`。
+- 数据里 `audios` 只登记 `ava` 一套（句子/单词/短语都写 `Ava Multilingual`）；旧 `andrew/` 目录可以留在磁盘，但不要写进 `audios`。
+- `build-html` 现在只要有一套就渲染「音色」菜单，所以正常应看到「女声 Ava」一个选项；没有男声选项。
+- 如果页面还出现 andrew：检查 `audios` 是否还留着 `{ key: 'andrew', ... }`；如果浏览器存过 `localStorage['rp.voice'] = 'andrew'`，清掉或重新选 Ava。

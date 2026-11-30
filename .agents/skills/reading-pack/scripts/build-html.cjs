@@ -282,7 +282,7 @@ H.push('<button type="button" data-rate="0.8">0.8×</button>');
 H.push('<button type="button" data-rate="0.9">0.9×</button>');
 H.push('<button type="button" data-rate="1" class="on">1×</button>');
 H.push('</div>');
-if (setMeta.length > 1) {
+if (setMeta.length >= 1) {
   H.push('<label class="vsel"><span>音色</span><select id="voiceSel" aria-label="选择朗读音色">');
   setMeta.forEach((s) => H.push(`<option value="${esc(s.key)}">${esc(s.label)}</option>`));
   H.push('</select></label>');

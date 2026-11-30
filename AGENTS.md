@@ -18,7 +18,7 @@ Practices/                     # 仓库根 + 站点根
   wenwenNN/ · anqiNN/          # 每篇一个目录，名字就是 URL（学生前缀 + 两位序号）
     index.html
     assets/  practice.json · audio/<音色>/{title,full,s,w,p}
-                             # 默认 ava/；老篇可能还有 andrew/，多套时页面可切换
+                             # 默认 ava/；旧 andrew/ 文件可能保留，但不再登记/显示
   source/                      # 原始 PDF 素材（存档用；公开仓库，等于公开可下载）
   tools/                       # 生成脚本 + 模板 + 源数据（公开，但不会被页面引用）
     build-*.cjs  check-links.cjs  test-bubble.cjs  list-voices.cjs  sample-voices.cjs
@@ -44,7 +44,7 @@ Practices/                     # 仓库根 + 站点根
 **每篇页面**（`wenwenNN/index.html` · `anqiNN/index.html`）固定顺序：
 
 1. 「← 所有篇目」+ 标题区（中文名、英文标题、统计、导读）；
-2. 吸顶播放条（自动朗读 / 变速 / **音色**（多套时出现）/ 点词自动发音）；
+2. 吸顶播放条（自动朗读 / 变速 / **音色**（保留，当前只有 Ava 一个选项）/ 点词自动发音）；
 3. **一 原文**：连续段落（段首缩进 2em，不再一句一行），生词/短语两行小注压在词上方、只靠下划线颜色区分（生词金色点线、短语绿色点线），不显示整句译文；文章标题居中，标题里的生词/短语同样标注；说明文字 + 打印按钮 + 显示生词注在标题上方；双击句子播整句并加粉底，双击生词/短语播对应音频；「打印原文」只打这一节，且不含任何说明文字。
 4. **二 阅读理解题**：题干 + 题干中文 + A–D（含选项中文），答案与依据默认折叠；
 5. 三 逐句对照（点句子的 ▶ 朗读、点生词弹卡、短语注解挂句下）；
@@ -76,12 +76,9 @@ Practices/                     # 仓库根 + 站点根
 Set-Location "D:\_文文安琪\文文\Practices\tools"
 $data = ".\data\wenwenNN.cjs"          # 安琪的篇目换成 .\data\anqiNN.cjs
 $web  = "..\wenwenNN"                  # 安琪的篇目换成 ..\anqiNN
-# 默认只做女声 Ava 一套（新篇不再生成男声；已生成的 andrew 保留）
-node build-tts.cjs          $data "$web\assets\audio\ava" en-US-AvaMultilingualNeural "-6%" en-US-AndrewNeural
-node build-audio-assets.cjs $data $web en-US-AvaMultilingualNeural "-6%" en-US-AndrewNeural en-US-AvaMultilingualNeural ava
-# 需要男声时才额外加一套（最后一个参数必须等于数据里 audios[].key）
-# node build-tts.cjs          $data "$web\assets\audio\andrew"
-# node build-audio-assets.cjs $data $web en-US-AndrewNeural "-6%" en-US-AndrewNeural en-US-AndrewNeural andrew
+# 以后只做女声 Ava 一套：句子、单词、短语全部用同一个女声
+node build-tts.cjs          $data "$web\assets\audio\ava" en-US-AvaMultilingualNeural "-6%"
+node build-audio-assets.cjs $data $web en-US-AvaMultilingualNeural "-6%" en-US-AvaMultilingualNeural en-US-AvaMultilingualNeural ava
 node build-html.cjs         $data $web
 node build-catalog.cjs      ".."
 node check-links.cjs        ".."
@@ -92,11 +89,11 @@ node check-links.cjs        ".."
 
 数据里要写 `student` / `studentZh` / `gradeZh`（首页分组和页头 kicker 用）和 `no`（该学生自己的序号）；目录名前缀必须和数据里的 `student` 一致。
 
-音频约定（2026-11 定稿）：**一篇可以有多套音色**，一套一个目录 `assets/audio/<key>/`（`key` = 数据里 `audios[].key`），页面播放条上出现「音色」下拉，选择存 `localStorage`（全站通用，某篇缺这套时自动退回第一套）。**只有整组齐（full.mp3 + 全部 s/w/p）的套才会出现在下拉里**，半套会被 `build-html` 跳过并打印警告。
+音频约定（2026-11 定稿）：**只做女声 Ava 一套**，一套音频放 `assets/audio/ava/`；页面播放条保留「音色」菜单，但只有「女声 Ava」一个选项。**只有整组齐（full.mp3 + 全部 s/w/p）的套才会被登记/显示**，半套会被 `build-html` 跳过并打印警告。旧 `andrew/` 音频文件可以留在磁盘，但不再写进数据、不出现在菜单。
 
-- **默认女声 `ava` 一套**（句子/短语 `en-US-AvaMultilingualNeural`，单词仍用 `en-US-AndrewNeural`，因为 Multilingual 读孤立单词会走音）。老篇的 `andrew`（全篇 `en-US-AndrewNeural`）保留，多套时页面仍可切换，默认仍选 `ava`。
+- **默认女声 `ava` 一套**：句子、单词、短语全部用 `en-US-AvaMultilingualNeural`；新篇不再生成男声版本。老篇的 `andrew` 音频文件可以留在磁盘，但不再写进 `audios`，页面上不显示男声选项。
 - 语速固定：句子 `-6%`，单词与短语 `-8%`；短语整条连读、不逐词断开。
-- **2026-11 的状态**：新篇默认只生成 `ava`，不再生成男声；老七篇（wenwen01–05、anqi01–02）已有的 `andrew` 保留不动。只有整组齐（full + 全部 s/w/p）的套才会出现在下拉里。
+- **2026-11 的状态**：七篇都只登记 `ava` 一套；头部「音色」菜单保留，但只有「女声 Ava」一个选项。`andrew` 音频文件保留，不再被页面引用。
 
 ## 5. 内容约定
 

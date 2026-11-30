@@ -11,9 +11,9 @@ module.exports = {
   titleZh: '劳动感谢日的一封感谢信',        // 8–12 字，别硬译
   level: '中职三年级 · 词汇难度按初中一年级筛选',
   source: '阅读练习1(答案ABCDD)',           // 原文件名
-  audios: [                               // 默认只做女声一套；老的 andrew 保留在数据里也不影响
-    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'AndrewNeural', phrase: 'Ava Multilingual' }
-  ],                                      // key = assets/audio/<key>/ 子目录；第一套是默认（build 会把 ava 排第一）
+  audios: [                               // 默认只做女声 Ava 一套；旧 andrew 文件保留但不登记
+    { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'Ava Multilingual', phrase: 'Ava Multilingual' }
+  ],                                      // key = assets/audio/<key>/ 子目录；唯一一套也是默认
   leadZh: '导读一句话：谁、做了什么、为什么；再补字数、段数、适用读法。',
 
   paragraphs: [                           // 原文，按段落，保持原标点
@@ -99,8 +99,8 @@ module.exports = {
 | `level` | 仅供人看，页面不显示 | 否 |
 | `student` / `studentZh` / `gradeZh` | 目录首页按学生分组、篇目页头 kicker（站点约定，默认 `wenwen` / 文文 / 中职三年级） | 否 |
 | `unit` / `unitLabel` / `part` / `sectionLabel` | 课本篇目的单元与板块，页头亮出「Unit 6 · Section B 1b」，列表页显示同款标签并按 `unit`+`part` 排序 | 否 |
-| `audios` | 音色声明，`[{ key, label, sent, word, phrase }]`：`key` 对应 `assets/audio/<key>/`；**默认只做 ava 一套**，老篇可保留 andrew；≥2 套时出现「音色」下拉，默认 `ava` | 否 |
-| `defaultVoice` | 多套音色时的默认 key（缺省 `ava`） | 否 |
+| `audios` | 音色声明，`[{ key, label, sent, word, phrase }]`：`key` 对应 `assets/audio/<key>/`；**默认只登记 ava 一套**（句子/单词/短语同为 Ava），菜单只显示 Ava；旧 andrew 文件可留但不写进 `audios` | 否 |
+| `defaultVoice` | 保留字段；只有一套 Ava 时可省略 | 否 |
 | `readGap` | 自动逐句朗读每句之后的额外延迟秒数（缺省 `0.05`；句子音频自带头尾静音，实际间隔接近全文朗读） | 否 |
 | `voices` | 旧字段（单套音色文案），`audios` 出现后不再需要；老数据仍兼容 | 否 |
 | `translation` | 作者自检（原文不再显示整句译文） | 否 |
