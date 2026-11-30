@@ -24,7 +24,6 @@ const baseOf = (s) => 'assets/audio/' + (s.key ? s.key + '/' : '');
 // 一套音频算“齐”的标准：full/words + 全部 s/w/p。半套（正在生成）不进下拉，免得切过去没声音。
 const expectedFiles = () => [
   'full.mp3',
-  'words.mp3',
   ...d.lines.map((_, i) => `s/${pad2(i + 1)}.mp3`),
   ...d.vocab.map((v, i) => `w/${pad2(i + 1)}-${slug(v.w)}.mp3`),
   ...d.phrases.map((p, i) => `p/${pad2(i + 1)}-${slug(p.p)}.mp3`)
@@ -33,7 +32,7 @@ const allExpected = expectedFiles();
 const setReady = (s) => allExpected.every((f) => fs.existsSync(path.join(webDir, baseOf(s), f)));
 const sets = declaredSets.filter(setReady);
 if (!sets.length) {
-  console.error('没有可用的音色套（缺 full.mp3 / words.mp3）：' + declaredSets.map((s) => baseOf(s)).join('、'));
+  console.error('没有可用的音色套（缺 full.mp3）：' + declaredSets.map((s) => baseOf(s)).join('、'));
   process.exit(4);
 }
 // 默认女声（ava）；数据里写了 defaultVoice 就用它。新篇一般只生成 ava 一套。
@@ -68,7 +67,6 @@ const setMeta = sets.map((s) => ({
   label: s.label || s.sent || '默认',
   base: baseOf(s),
   durFull: dur(path.join(webDir, baseOf(s), 'full.mp3')),
-  durWords: dur(path.join(webDir, baseOf(s), 'words.mp3')),
   voiceLine: `全文/逐句 ${s.sent} · 单词 ${s.word} · 短语 ${s.phrase}`
 }));
 
@@ -226,7 +224,6 @@ function annotateText(raw, li) {
 // ---------- 组装 ----------
 const H = [];
 const fullDur = setMeta[0].durFull;
-const wordsDur = setMeta[0].durWords;
 const totalSent = d.lines.length;
 const wordCount = d.paragraphs.join(' ').split(/\s+/).filter(Boolean).length;
 
@@ -280,7 +277,6 @@ H.push('<div class="bar-row">');
 H.push(`<button class="btn" id="autoRead" type="button" data-dur="full" title="自动逐句朗读；按空格暂停 / 继续"><span class="alabel">▶ 自动朗读</span><small>${fullDur}s</small></button>`);
 H.push('<button class="btn ghost readstep" id="readPrev" type="button" title="上一句（←）">◀ 上一句</button>');
 H.push('<button class="btn ghost readstep" id="readNext" type="button" title="下一句（→）">下一句 ▶</button>');
-H.push(`<button class="btn ghost" data-play="${baseOf(cur)}words.mp3" data-dur="words">▶ 生词连读<small>${wordsDur}s</small></button>`);
 H.push('<div class="rate"><span>语速</span>');
 H.push('<button type="button" data-rate="0.8">0.8×</button>');
 H.push('<button type="button" data-rate="0.9">0.9×</button>');

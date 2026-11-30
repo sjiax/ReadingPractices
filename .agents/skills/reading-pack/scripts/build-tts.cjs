@@ -1,5 +1,5 @@
-// 生成整篇朗读与生词连读音频（Edge 神经语音，需联网）
-// 输出：<audioDir>/title.mp3、<audioDir>/full.mp3、<audioDir>/words.mp3
+// 生成整篇朗读与标题朗读音频（Edge 神经语音，需联网）
+// 输出：<audioDir>/title.mp3、<audioDir>/full.mp3
 // 用法: node build-tts.cjs <data.cjs> <audioDir> [voice] [rate] [wordVoice]
 const path = require('path');
 const fs = require('fs');
@@ -52,15 +52,10 @@ function duration(file) {
 
 (async () => {
   const full = clean([d.titleEn + '.', ...d.paragraphs].join('\n\n'));
-  const words = d.vocab.map((v) => {
-    const w = clean(v.w).replace(/-/g, ' ');
-    return `${w}, ${w}`;
-  }).join('. ') + '.';
 
   const jobs = [
     { file: path.join(outDir, 'full.mp3'), text: full, rate: RATE },
-    { file: path.join(outDir, 'title.mp3'), text: clean(d.titleEn + '.'), rate: RATE },
-    { file: path.join(outDir, 'words.mp3'), text: words, rate: '-8%', voice: WORD_VOICE }
+    { file: path.join(outDir, 'title.mp3'), text: clean(d.titleEn + '.'), rate: RATE }
   ];
 
   for (const j of jobs) {

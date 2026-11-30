@@ -4,8 +4,8 @@ module.exports = {
   no: 5,
   titleEn: 'Folding Old Paper into New Joy',
   titleZh: '把旧日历折成新礼盒',
-  level: '中职三年级 · 词汇难度按初中一年级筛选',
-  gradeZh: '中职三年级',
+  level: '初一 · 词汇难度按初中一年级筛选',
+  gradeZh: '初一',
   student: 'wenwen',
   studentZh: '文文',
   source: '阅读练习5',
@@ -105,243 +105,561 @@ module.exports = {
   },
 
   vocab: [
-    { w: 'craft', ipa: '/kræft/', pos: 'n.', zh: '手工艺，手艺', core: true,
-      form: [['craft', '古英语 cræft「技艺、力量」，整体记忆']],
-      note: 'a craft class 手工课；复数 crafts；adj. crafty 狡猾的（词义已变）',
-      ex: 'We had a craft class on Friday.', exZh: '我们周五有一节手工课。' },
-
-    { w: 'calendar', ipa: '/ˈkælɪndər/', pos: 'n.', zh: '日历', core: false,
-      form: [['calendar', '拉丁语 kalendarium「账簿、日历」，整体记忆']],
-      note: '复数 calendars；a wall calendar 挂历；a desk calendar 台历',
-      ex: 'She made a box from an old calendar.', exZh: '她用旧日历做了一个盒子。' },
-
-    { w: 'traditional', ipa: '/trəˈdɪʃənl/', pos: 'adj.', zh: '传统的', core: true,
-      form: [['tradition', '传统'], ['-al', '形容词后缀']],
-      infl: '比较级 more traditional；最高级 most traditional',
-      note: 'tradition 传统 → traditional 传统的 → traditionally 传统上',
-      ex: 'Paper folding is a traditional skill.', exZh: '折纸是一门传统手艺。' },
-
-    { w: 'planet', ipa: '/ˈplænɪt/', pos: 'n.', zh: '行星，地球', core: true,
-      form: [['planet', '希腊语 planētēs「游走者」，整体记忆']],
-      note: '指地球时常加 the：help the planet 保护地球；planets 行星',
-      ex: 'Small actions can help our planet.', exZh: '小小的行动也能帮助地球。' },
-
-    { w: 'choose', ipa: '/tʃuːz/', pos: 'v.', zh: '选择，挑选', core: true,
-      form: [['choose', '古英语 cēosan，整体记忆']],
-      infl: '过去式 chose；过去分词 chosen；现在分词 choosing；三单 chooses',
-      note: '名词 choice 选择；choose from 从…中挑选',
-      ex: 'Choose the right paper first.', exZh: '先挑合适的纸。' },
-
-    { w: 'thickness', ipa: '/ˈθɪknəs/', pos: 'n.', zh: '厚度', core: false,
-      form: [['thick', '厚的'], ['-ness', '名词后缀']],
-      note: 'thick 厚的 → thickness 厚度；不可数',
-      ex: 'The thickness of the paper matters.', exZh: '纸的厚度很重要。' },
-
-    { w: 'matter', ipa: '/ˈmætər/', pos: 'v.', zh: '要紧，有关系', gloss: '重要', core: true,
-      form: [['matter', '拉丁语 materia「物质、材料」，整体记忆']],
-      infl: '过去式 mattered；过去分词 mattered；现在分词 mattering；三单 matters',
-      note: 'It doesn\'t matter. 没关系；也可作名词“事情、问题”',
-      ex: 'It matters when you fold the paper.', exZh: '什么时候折纸是有影响的。' },
-
-    { w: 'fold', ipa: '/foʊld/', pos: 'v.', zh: '折叠，对折', core: true,
-      form: [['fold', '古英语 fealdan，整体记忆']],
-      infl: '过去式 folded；过去分词 folded；现在分词 folding；三单 folds',
-      note: 'fold sth into sth 把…折成…；fold up 折叠起来',
-      ex: 'Fold the paper into a small box.', exZh: '把纸折成一个小盒子。' },
-
-    { w: 'colorful', ipa: '/ˈkʌlərfl/', pos: 'adj.', zh: '色彩鲜艳的', core: false,
-      form: [['color', '颜色'], ['-ful', '形容词后缀（充满…）']],
-      infl: '比较级 more colorful；最高级 most colorful',
-      note: '英式拼 colour，形容词 colourful；反义 colorless 无色的',
-      ex: 'They used colorful pages from old calendars.', exZh: '他们用了旧日历上的彩色纸页。' },
-
-    { w: 'flat', ipa: '/flæt/', pos: 'adj.', zh: '平的，平坦的', core: true,
-      form: [['flat', '古诺斯语 flatr，整体记忆']],
-      infl: '比较级 flatter；最高级 flattest',
-      note: 'flat sheets 平整的纸页；英式 flat 还指“公寓”',
-      ex: 'Fold the flat sheets into boxes.', exZh: '把平整的纸页折成盒子。' },
-
-    { w: 'sheet', ipa: '/ʃiːt/', pos: 'n.', zh: '一张（纸）；床单', gloss: '纸页', core: false,
-      form: [['sheet', '古英语 scēte「布片」，整体记忆']],
-      note: 'a sheet of paper 一张纸；复数 sheets',
-      ex: 'Take a sheet of paper, please.', exZh: '请拿一张纸。' },
-
-    { w: 'crease', ipa: '/kriːs/', pos: 'n.', zh: '折痕，折线', core: true,
-      form: [['crease', '中古英语 creste，整体记忆']],
-      note: '折出来的那条线；也可作动词“使起皱”',
-      ex: 'Make each crease sharp and exact.', exZh: '让每条折痕都清楚、准确。' },
-
-    { w: 'sharp', ipa: '/ʃɑːrp/', pos: 'adj.', zh: '清楚的；锋利的', core: true,
-      form: [['sharp', '古英语 scearp，整体记忆']],
-      infl: '比较级 sharper；最高级 sharpest',
-      note: '原文 a sharp crease 指折痕“清楚、挺括”；本义“锋利”',
-      ex: 'A sharp crease keeps the box stable.', exZh: '清楚的折痕能让盒子更稳。' },
-
-    { w: 'exact', ipa: '/ɪɡˈzækt/', pos: 'adj.', zh: '精确的，准确的', core: true,
-      form: [['ex-', '向外'], ['act', '做、驱动（拉丁 agere）']],
-      infl: '比较级 more exact；最高级 most exact',
-      note: '副词 exactly 正好、确切地；to be exact 确切地说',
-      ex: 'The fold lines must be exact.', exZh: '这些折线必须准确。' },
-
-    { w: 'stable', ipa: '/ˈsteɪbl/', pos: 'adj.', zh: '稳固的，稳定的', core: false,
-      form: [['sta', '站（拉丁 stare）'], ['-ble', '能…的']],
-      infl: '比较级 more stable；最高级 most stable',
-      note: '反义 unstable 不稳固的；名词 stability 稳定性',
-      ex: 'A stable box will not fall over.', exZh: '稳固的盒子不会倒。' },
-
-    { w: 'exciting', ipa: '/ɪkˈsaɪtɪŋ/', pos: 'adj.', zh: '令人兴奋的', core: false,
-      form: [['excit(e)', '使兴奋'], ['-ing', '形容词后缀']],
-      infl: '比较级 more exciting；最高级 most exciting',
-      note: 'exciting 修饰物（令人兴奋）；excited 修饰人（感到兴奋）',
-      ex: 'Closing the lid was the most exciting part.', exZh: '合上盖子是最让人兴奋的一步。' },
-
-    { w: 'lid', ipa: '/lɪd/', pos: 'n.', zh: '盖子', core: true,
-      form: [['lid', '古英语 hlid，整体记忆']],
-      note: 'the lid of the box 盒子的盖子；put the lid on 盖上盖子',
-      ex: 'Close the lid without any glue.', exZh: '不用胶水把盖子合上。' },
-
-    { w: 'glue', ipa: '/ɡluː/', pos: 'n.', zh: '胶水', core: true,
-      form: [['glue', '拉丁语 glus「黏胶」，整体记忆']],
-      note: '不可数；动词 glue A to B 把 A 粘到 B 上',
-      ex: 'We do not need glue for this box.', exZh: '这个盒子我们不需要胶水。' },
-
-    { w: 'sticky', ipa: '/ˈstɪki/', pos: 'adj.', zh: '黏的，有黏性的', core: false,
-      form: [['stick', '粘'], ['-y', '形容词后缀']],
-      infl: '比较级 stickier；最高级 stickiest',
-      note: 'sticky tape 胶带；也可形容天气“闷热潮湿”',
-      ex: 'They did not use sticky tape.', exZh: '他们没有用胶带。' },
-
-    { w: 'tape', ipa: '/teɪp/', pos: 'n.', zh: '胶带；磁带', core: false,
-      form: [['tape', '古英语 tæppe「带子」，整体记忆']],
-      note: 'sticky tape 胶带；也可作动词“用胶带粘”',
-      ex: 'Instead of tape, they used a locking design.', exZh: '他们不用胶带，而用了卡扣设计。' },
-
-    { w: 'smart', ipa: '/smɑːrt/', pos: 'adj.', zh: '巧妙的；聪明的', core: false,
-      form: [['smart', '古英语 smeortan「刺痛」，整体记忆']],
-      infl: '比较级 smarter；最高级 smartest',
-      note: 'a smart design 巧妙的设计；也常指“聪明、时髦”',
-      ex: 'That is a smart way to close a box.', exZh: '那是个合上盒子的巧妙办法。' },
-
-    { w: 'lock', ipa: '/lɑːk/', pos: 'v.', zh: '锁上，卡住', core: false,
-      form: [['lock', '古英语 loc，整体记忆']],
-      infl: '过去式 locked；过去分词 locked；现在分词 locking；三单 locks',
-      note: 'locking design 卡扣设计；也可作名词“锁”',
-      ex: 'The two edges lock together.', exZh: '两条边自己卡在一起。' },
-
-    { w: 'design', ipa: '/dɪˈzaɪn/', pos: 'n. / v.', zh: '设计；设计图', core: true,
-      form: [['de-', '下、分出来'], ['sign', '标记（拉丁 signum）']],
-      infl: '过去式 designed；过去分词 designed；现在分词 designing；三单 designs',
-      note: '原文是名词“设计”；动词 design 设计；designer 设计师',
-      ex: 'They used a smart locking design.', exZh: '他们用了巧妙的卡扣设计。' },
-
-    { w: 'edge', ipa: '/edʒ/', pos: 'n.', zh: '边缘，边', core: false,
-      form: [['edge', '古英语 ecg「刀刃」，整体记忆']],
-      note: '复数 edges；the edge of the table 桌子边缘',
-      ex: 'The edges tuck into each other.', exZh: '纸边互相收进去。' },
-
-    { w: 'tuck', ipa: '/tʌk/', pos: 'v.', zh: '塞进，收进', core: false,
-      form: [['tuck', '中古英语 tuken，整体记忆']],
-      infl: '过去式 tucked；过去分词 tucked；现在分词 tucking；三单 tucks',
-      note: 'tuck A into B 把 A 塞进 B；tuck in 塞好被子',
-      ex: 'Tuck the edge into the box.', exZh: '把纸边塞进盒子里。' },
-
-    { w: 'tight', ipa: '/taɪt/', pos: 'adj.', zh: '紧的，不松的', core: false,
-      form: [['tight', '古英语 tīht，整体记忆']],
-      infl: '比较级 tighter；最高级 tightest',
-      note: 'stay tight 保持紧绷、不散开；反义 loose 松的',
-      ex: 'The box stays tight without glue.', exZh: '盒子不用胶水也很紧。' },
-
-    { w: 'cotton', ipa: '/ˈkɑːtn/', pos: 'n.', zh: '棉，棉花', core: false,
-      form: [['cotton', '阿拉伯语 qutn，整体记忆']],
-      note: '不可数；cotton ribbon 棉丝带；cotton shirt 棉衬衫',
-      ex: 'She tied a cotton ribbon around it.', exZh: '她在上面系了一条棉丝带。' },
-
-    { w: 'ribbon', ipa: '/ˈrɪbən/', pos: 'n.', zh: '丝带，缎带', core: true,
-      form: [['ribbon', '古法语 riban，整体记忆']],
-      note: '复数 ribbons；tie a ribbon 系丝带',
-      ex: 'A red ribbon makes the box look nice.', exZh: '一条红丝带让盒子好看。' },
-
-    { w: 'tie', ipa: '/taɪ/', pos: 'v.', zh: '系，绑；打结', core: true,
-      form: [['tie', '古英语 tīgan，整体记忆']],
-      infl: '过去式 tied；过去分词 tied；现在分词 tying；三单 ties',
-      note: '现在分词特殊：去 e 加 -ing → tying；tie A to B 把 A 系在 B 上',
-      ex: 'Tie the ribbon around the box.', exZh: '把丝带系在盒子上。' },
-
-    { w: 'festive', ipa: '/ˈfestɪv/', pos: 'adj.', zh: '节日的，喜庆的', core: true,
-      form: [['fest', '节日（拉丁 festum）'], ['-ive', '形容词后缀']],
-      note: 'festival 节日 → festive 节日的；a festive touch 节日气氛',
-      ex: 'The ribbon added a festive touch.', exZh: '丝带给盒子增添了节日气氛。' },
-
-    { w: 'touch', ipa: '/tʌtʃ/', pos: 'n. / v.', zh: '韵味，格调；触摸', core: false,
-      form: [['touch', '古法语 touchier，整体记忆']],
-      infl: '过去式 touched；过去分词 touched；现在分词 touching；三单 touches',
-      note: 'add a festive touch 增添节日气氛；a touch of 一点点',
-      ex: 'Flowers add a warm touch to the room.', exZh: '花给房间增添了温暖的感觉。' },
-
-    { w: 'wonder', ipa: '/ˈwʌndər/', pos: 'v.', zh: '想知道，纳闷', core: false,
-      form: [['wonder', '古英语 wundor「奇迹」，整体记忆']],
-      infl: '过去式 wondered；过去分词 wondered；现在分词 wondering；三单 wonders',
-      note: 'wonder if / whether 想知道是否…；I wonder why… 我想知道为什么',
-      ex: 'I wonder if this box is strong.', exZh: '我想知道这个盒子结不结实。' },
-
-    { w: 'plastic', ipa: '/ˈplæstɪk/', pos: 'adj. / n.', zh: '塑料的；塑料', core: false,
-      form: [['plast', '塑造（希腊语 plassein）'], ['-ic', '形容词后缀']],
-      note: 'plastic bags 塑料袋；作名词指塑料材料，不可数',
-      ex: 'They chose paper instead of plastic bows.', exZh: '他们选了纸，而不是塑料蝴蝶结。' },
-
-    { w: 'handmade', ipa: '/ˌhændˈmeɪd/', pos: 'adj.', zh: '手工制作的', core: false,
-      form: [['hand', '手'], ['made', '制作']],
-      note: '复合词 hand + made；反义 machine-made 机器做的',
-      ex: 'The handmade box looks warm and special.', exZh: '这个手工盒子看起来温暖又特别。' },
-
-    { w: 'cultural', ipa: '/ˈkʌltʃərəl/', pos: 'adj.', zh: '文化的', core: false,
-      form: [['cultur(e)', '文化'], ['-al', '形容词后缀']],
-      infl: '比较级 more cultural；最高级 most cultural',
-      note: 'culture 文化 → cultural 文化的；cultural warmth 文化上的温度',
-      ex: 'Paper folding has deep cultural meaning.', exZh: '折纸有很深的文化含义。' },
-
-    { w: 'warmth', ipa: '/wɔːrmθ/', pos: 'n.', zh: '温暖，暖意', core: false,
-      form: [['warm', '温暖的'], ['-th', '名词后缀']],
-      note: 'warm 温暖的 → warmth 温暖；不可数，-th 同 length、depth',
-      ex: 'The gift box carried a feeling of warmth.', exZh: '这个礼盒带着一种温暖的感觉。' },
-
-    { w: 'remind', ipa: '/rɪˈmaɪnd/', pos: 'v.', zh: '提醒，使想起', core: true,
-      form: [['re-', '再'], ['mind', '心、注意']],
-      infl: '过去式 reminded；过去分词 reminded；现在分词 reminding；三单 reminds',
-      note: 'remind sb to do sth 提醒某人做某事；remind sb of sth 使某人想起某事',
-      ex: 'The teacher reminded us to reuse the boxes.', exZh: '老师提醒我们重复使用这些盒子。' },
-
-    { w: 'reuse', ipa: '/ˌriːˈjuːz/', pos: 'v.', zh: '重复使用，再利用', core: true,
-      form: [['re-', '再'], ['use', '使用']],
-      infl: '过去式 reused；过去分词 reused；现在分词 reusing；三单 reuses',
-      note: 're- 表“再、重新”：reuse、recycle、rebuild',
-      ex: 'We can reuse these boxes next year.', exZh: '这些盒子明年还能再用。' },
-
-    { w: 'material', ipa: '/məˈtɪriəl/', pos: 'n.', zh: '材料，原料', core: false,
-      form: [['material', '拉丁语 materia「物质」，整体记忆']],
-      note: '复数 materials；raw material 原材料；building materials 建材',
-      ex: 'Old paper is a good material for boxes.', exZh: '旧纸是做盒子的好材料。' },
-
-    { w: 'single-use', ipa: '/ˌsɪŋɡl ˈjuːs/', pos: 'adj.', zh: '一次性使用的', core: true,
-      form: [['single', '单一的'], ['use', '使用']],
-      note: 'single-use wrapping 一次性包装；反义 reusable 可重复使用的',
-      ex: 'Single-use bags are bad for the earth.', exZh: '一次性袋子对地球不好。' },
-
-    { w: 'wrapping', ipa: '/ˈræpɪŋ/', pos: 'n.', zh: '包装材料，包装纸', core: false,
-      form: [['wrap', '包起来'], ['-ing', '名词后缀']],
-      note: 'wrap 包 → wrapping 包装材料（双写 p）；wrapping paper 包装纸',
-      ex: 'They need less wrapping for gifts.', exZh: '他们送礼物需要的包装更少。' },
-
-    { w: 'wisdom', ipa: '/ˈwɪzdəm/', pos: 'n.', zh: '智慧', core: true,
-      form: [['wis(e)', '明智的'], ['-dom', '名词后缀（表状态、领域）']],
-      note: 'wise 明智的 → wisdom 智慧；不可数；-dom 同 freedom 自由',
-      ex: 'Old crafts carry the wisdom of past people.', exZh: '老手艺带着前人的智慧。' },
-
-    { w: 'connect', ipa: '/kəˈnekt/', pos: 'v.', zh: '连接，联系', core: false,
-      form: [['con-', '共同'], ['nect', '绑（拉丁 nectere）']],
-      infl: '过去式 connected；过去分词 connected；现在分词 connecting；三单 connects',
-      note: 'connect A to / with B 把 A 与 B 连起来；名词 connection 联系',
-      ex: 'This craft connects us to the past.', exZh: '这门手艺把我们和过去连在一起。' }
+    {
+      "w": "craft",
+      "ipa": "/kræft/",
+      "pos": "n.",
+      "zh": "手工艺，手艺",
+      "core": true,
+      "form": [
+        [
+          "craft",
+          "古英语 cræft「技艺、力量」，整体记忆"
+        ]
+      ],
+      "note": "a craft class 手工课；复数 crafts；adj. crafty 狡猾的（词义已变）",
+      "ex": "We had a craft class on Friday.",
+      "exZh": "我们周五有一节手工课。"
+    },
+    {
+      "w": "calendar",
+      "ipa": "/ˈkælɪndər/",
+      "pos": "n.",
+      "zh": "日历",
+      "core": false,
+      "form": [
+        [
+          "calendar",
+          "拉丁语 kalendarium「账簿、日历」，整体记忆"
+        ]
+      ],
+      "note": "复数 calendars；a wall calendar 挂历；a desk calendar 台历",
+      "ex": "She made a box from an old calendar.",
+      "exZh": "她用旧日历做了一个盒子。"
+    },
+    {
+      "w": "traditional",
+      "ipa": "/trəˈdɪʃənl/",
+      "pos": "adj.",
+      "zh": "传统的",
+      "core": true,
+      "form": [
+        [
+          "tradition",
+          "传统"
+        ],
+        [
+          "-al",
+          "形容词后缀"
+        ]
+      ],
+      "infl": "比较级 more traditional；最高级 most traditional",
+      "note": "tradition 传统 → traditional 传统的 → traditionally 传统上",
+      "ex": "Paper folding is a traditional skill.",
+      "exZh": "折纸是一门传统手艺。"
+    },
+    {
+      "w": "planet",
+      "ipa": "/ˈplænɪt/",
+      "pos": "n.",
+      "zh": "行星，地球",
+      "core": true,
+      "form": [
+        [
+          "planet",
+          "希腊语 planētēs「游走者」，整体记忆"
+        ]
+      ],
+      "note": "指地球时常加 the：help the planet 保护地球；planets 行星",
+      "ex": "Small actions can help our planet.",
+      "exZh": "小小的行动也能帮助地球。"
+    },
+    {
+      "w": "choose",
+      "ipa": "/tʃuːz/",
+      "pos": "v.",
+      "zh": "选择，挑选",
+      "core": true,
+      "form": [
+        [
+          "choose",
+          "古英语 cēosan，整体记忆"
+        ]
+      ],
+      "infl": "过去式 chose；过去分词 chosen；现在分词 choosing；三单 chooses",
+      "note": "名词 choice 选择；choose from 从…中挑选",
+      "ex": "Choose the right paper first.",
+      "exZh": "先挑合适的纸。"
+    },
+    {
+      "w": "matter",
+      "ipa": "/ˈmætər/",
+      "pos": "v.",
+      "zh": "要紧，有关系",
+      "gloss": "重要",
+      "core": true,
+      "form": [
+        [
+          "matter",
+          "拉丁语 materia「物质、材料」，整体记忆"
+        ]
+      ],
+      "infl": "过去式 mattered；过去分词 mattered；现在分词 mattering；三单 matters",
+      "note": "It doesn't matter. 没关系；也可作名词“事情、问题”",
+      "ex": "It matters when you fold the paper.",
+      "exZh": "什么时候折纸是有影响的。"
+    },
+    {
+      "w": "fold",
+      "ipa": "/foʊld/",
+      "pos": "v.",
+      "zh": "折叠，对折",
+      "core": true,
+      "form": [
+        [
+          "fold",
+          "古英语 fealdan，整体记忆"
+        ]
+      ],
+      "infl": "过去式 folded；过去分词 folded；现在分词 folding；三单 folds",
+      "note": "fold sth into sth 把…折成…；fold up 折叠起来",
+      "ex": "Fold the paper into a small box.",
+      "exZh": "把纸折成一个小盒子。"
+    },
+    {
+      "w": "colorful",
+      "ipa": "/ˈkʌlərfl/",
+      "pos": "adj.",
+      "zh": "色彩鲜艳的",
+      "core": false,
+      "form": [
+        [
+          "color",
+          "颜色"
+        ],
+        [
+          "-ful",
+          "形容词后缀（充满…）"
+        ]
+      ],
+      "infl": "比较级 more colorful；最高级 most colorful",
+      "note": "英式拼 colour，形容词 colourful；反义 colorless 无色的",
+      "ex": "They used colorful pages from old calendars.",
+      "exZh": "他们用了旧日历上的彩色纸页。"
+    },
+    {
+      "w": "flat",
+      "ipa": "/flæt/",
+      "pos": "adj.",
+      "zh": "平的，平坦的",
+      "core": true,
+      "form": [
+        [
+          "flat",
+          "古诺斯语 flatr，整体记忆"
+        ]
+      ],
+      "infl": "比较级 flatter；最高级 flattest",
+      "note": "flat sheets 平整的纸页；英式 flat 还指“公寓”",
+      "ex": "Fold the flat sheets into boxes.",
+      "exZh": "把平整的纸页折成盒子。"
+    },
+    {
+      "w": "sheet",
+      "ipa": "/ʃiːt/",
+      "pos": "n.",
+      "zh": "一张（纸）；床单",
+      "gloss": "纸页",
+      "core": false,
+      "form": [
+        [
+          "sheet",
+          "古英语 scēte「布片」，整体记忆"
+        ]
+      ],
+      "note": "a sheet of paper 一张纸；复数 sheets",
+      "ex": "Take a sheet of paper, please.",
+      "exZh": "请拿一张纸。"
+    },
+    {
+      "w": "sharp",
+      "ipa": "/ʃɑːrp/",
+      "pos": "adj.",
+      "zh": "清楚的；锋利的",
+      "core": true,
+      "form": [
+        [
+          "sharp",
+          "古英语 scearp，整体记忆"
+        ]
+      ],
+      "infl": "比较级 sharper；最高级 sharpest",
+      "note": "原文 a sharp crease 指折痕“清楚、挺括”；本义“锋利”",
+      "ex": "A sharp crease keeps the box stable.",
+      "exZh": "清楚的折痕能让盒子更稳。"
+    },
+    {
+      "w": "lid",
+      "ipa": "/lɪd/",
+      "pos": "n.",
+      "zh": "盖子",
+      "core": true,
+      "form": [
+        [
+          "lid",
+          "古英语 hlid，整体记忆"
+        ]
+      ],
+      "note": "the lid of the box 盒子的盖子；put the lid on 盖上盖子",
+      "ex": "Close the lid without any glue.",
+      "exZh": "不用胶水把盖子合上。"
+    },
+    {
+      "w": "glue",
+      "ipa": "/ɡluː/",
+      "pos": "n.",
+      "zh": "胶水",
+      "core": true,
+      "form": [
+        [
+          "glue",
+          "拉丁语 glus「黏胶」，整体记忆"
+        ]
+      ],
+      "note": "不可数；动词 glue A to B 把 A 粘到 B 上",
+      "ex": "We do not need glue for this box.",
+      "exZh": "这个盒子我们不需要胶水。"
+    },
+    {
+      "w": "sticky",
+      "ipa": "/ˈstɪki/",
+      "pos": "adj.",
+      "zh": "黏的，有黏性的",
+      "core": false,
+      "form": [
+        [
+          "stick",
+          "粘"
+        ],
+        [
+          "-y",
+          "形容词后缀"
+        ]
+      ],
+      "infl": "比较级 stickier；最高级 stickiest",
+      "note": "sticky tape 胶带；也可形容天气“闷热潮湿”",
+      "ex": "They did not use sticky tape.",
+      "exZh": "他们没有用胶带。"
+    },
+    {
+      "w": "tape",
+      "ipa": "/teɪp/",
+      "pos": "n.",
+      "zh": "胶带；磁带",
+      "core": false,
+      "form": [
+        [
+          "tape",
+          "古英语 tæppe「带子」，整体记忆"
+        ]
+      ],
+      "note": "sticky tape 胶带；也可作动词“用胶带粘”",
+      "ex": "Instead of tape, they used a locking design.",
+      "exZh": "他们不用胶带，而用了卡扣设计。"
+    },
+    {
+      "w": "smart",
+      "ipa": "/smɑːrt/",
+      "pos": "adj.",
+      "zh": "巧妙的；聪明的",
+      "core": false,
+      "form": [
+        [
+          "smart",
+          "古英语 smeortan「刺痛」，整体记忆"
+        ]
+      ],
+      "infl": "比较级 smarter；最高级 smartest",
+      "note": "a smart design 巧妙的设计；也常指“聪明、时髦”",
+      "ex": "That is a smart way to close a box.",
+      "exZh": "那是个合上盒子的巧妙办法。"
+    },
+    {
+      "w": "lock",
+      "ipa": "/lɑːk/",
+      "pos": "v.",
+      "zh": "锁上，卡住",
+      "core": false,
+      "form": [
+        [
+          "lock",
+          "古英语 loc，整体记忆"
+        ]
+      ],
+      "infl": "过去式 locked；过去分词 locked；现在分词 locking；三单 locks",
+      "note": "locking design 卡扣设计；也可作名词“锁”",
+      "ex": "The two edges lock together.",
+      "exZh": "两条边自己卡在一起。"
+    },
+    {
+      "w": "design",
+      "ipa": "/dɪˈzaɪn/",
+      "pos": "n. / v.",
+      "zh": "设计；设计图",
+      "core": true,
+      "form": [
+        [
+          "de-",
+          "下、分出来"
+        ],
+        [
+          "sign",
+          "标记（拉丁 signum）"
+        ]
+      ],
+      "infl": "过去式 designed；过去分词 designed；现在分词 designing；三单 designs",
+      "note": "原文是名词“设计”；动词 design 设计；designer 设计师",
+      "ex": "They used a smart locking design.",
+      "exZh": "他们用了巧妙的卡扣设计。"
+    },
+    {
+      "w": "edge",
+      "ipa": "/edʒ/",
+      "pos": "n.",
+      "zh": "边缘，边",
+      "core": false,
+      "form": [
+        [
+          "edge",
+          "古英语 ecg「刀刃」，整体记忆"
+        ]
+      ],
+      "note": "复数 edges；the edge of the table 桌子边缘",
+      "ex": "The edges tuck into each other.",
+      "exZh": "纸边互相收进去。"
+    },
+    {
+      "w": "cotton",
+      "ipa": "/ˈkɑːtn/",
+      "pos": "n.",
+      "zh": "棉，棉花",
+      "core": false,
+      "form": [
+        [
+          "cotton",
+          "阿拉伯语 qutn，整体记忆"
+        ]
+      ],
+      "note": "不可数；cotton ribbon 棉丝带；cotton shirt 棉衬衫",
+      "ex": "She tied a cotton ribbon around it.",
+      "exZh": "她在上面系了一条棉丝带。"
+    },
+    {
+      "w": "ribbon",
+      "ipa": "/ˈrɪbən/",
+      "pos": "n.",
+      "zh": "丝带，缎带",
+      "core": true,
+      "form": [
+        [
+          "ribbon",
+          "古法语 riban，整体记忆"
+        ]
+      ],
+      "note": "复数 ribbons；tie a ribbon 系丝带",
+      "ex": "A red ribbon makes the box look nice.",
+      "exZh": "一条红丝带让盒子好看。"
+    },
+    {
+      "w": "tie",
+      "ipa": "/taɪ/",
+      "pos": "v.",
+      "zh": "系，绑；打结",
+      "core": true,
+      "form": [
+        [
+          "tie",
+          "古英语 tīgan，整体记忆"
+        ]
+      ],
+      "infl": "过去式 tied；过去分词 tied；现在分词 tying；三单 ties",
+      "note": "现在分词特殊：去 e 加 -ing → tying；tie A to B 把 A 系在 B 上",
+      "ex": "Tie the ribbon around the box.",
+      "exZh": "把丝带系在盒子上。"
+    },
+    {
+      "w": "touch",
+      "ipa": "/tʌtʃ/",
+      "pos": "n. / v.",
+      "zh": "韵味，格调；触摸",
+      "core": false,
+      "form": [
+        [
+          "touch",
+          "古法语 touchier，整体记忆"
+        ]
+      ],
+      "infl": "过去式 touched；过去分词 touched；现在分词 touching；三单 touches",
+      "note": "add a festive touch 增添节日气氛；a touch of 一点点",
+      "ex": "Flowers add a warm touch to the room.",
+      "exZh": "花给房间增添了温暖的感觉。"
+    },
+    {
+      "w": "wonder",
+      "ipa": "/ˈwʌndər/",
+      "pos": "v.",
+      "zh": "想知道，纳闷",
+      "core": false,
+      "form": [
+        [
+          "wonder",
+          "古英语 wundor「奇迹」，整体记忆"
+        ]
+      ],
+      "infl": "过去式 wondered；过去分词 wondered；现在分词 wondering；三单 wonders",
+      "note": "wonder if / whether 想知道是否…；I wonder why… 我想知道为什么",
+      "ex": "I wonder if this box is strong.",
+      "exZh": "我想知道这个盒子结不结实。"
+    },
+    {
+      "w": "plastic",
+      "ipa": "/ˈplæstɪk/",
+      "pos": "adj. / n.",
+      "zh": "塑料的；塑料",
+      "core": false,
+      "form": [
+        [
+          "plast",
+          "塑造（希腊语 plassein）"
+        ],
+        [
+          "-ic",
+          "形容词后缀"
+        ]
+      ],
+      "note": "plastic bags 塑料袋；作名词指塑料材料，不可数",
+      "ex": "They chose paper instead of plastic bows.",
+      "exZh": "他们选了纸，而不是塑料蝴蝶结。"
+    },
+    {
+      "w": "handmade",
+      "ipa": "/ˌhændˈmeɪd/",
+      "pos": "adj.",
+      "zh": "手工制作的",
+      "core": false,
+      "form": [
+        [
+          "hand",
+          "手"
+        ],
+        [
+          "made",
+          "制作"
+        ]
+      ],
+      "note": "复合词 hand + made；反义 machine-made 机器做的",
+      "ex": "The handmade box looks warm and special.",
+      "exZh": "这个手工盒子看起来温暖又特别。"
+    },
+    {
+      "w": "remind",
+      "ipa": "/rɪˈmaɪnd/",
+      "pos": "v.",
+      "zh": "提醒，使想起",
+      "core": true,
+      "form": [
+        [
+          "re-",
+          "再"
+        ],
+        [
+          "mind",
+          "心、注意"
+        ]
+      ],
+      "infl": "过去式 reminded；过去分词 reminded；现在分词 reminding；三单 reminds",
+      "note": "remind sb to do sth 提醒某人做某事；remind sb of sth 使某人想起某事",
+      "ex": "The teacher reminded us to reuse the boxes.",
+      "exZh": "老师提醒我们重复使用这些盒子。"
+    },
+    {
+      "w": "reuse",
+      "ipa": "/ˌriːˈjuːz/",
+      "pos": "v.",
+      "zh": "重复使用，再利用",
+      "core": true,
+      "form": [
+        [
+          "re-",
+          "再"
+        ],
+        [
+          "use",
+          "使用"
+        ]
+      ],
+      "infl": "过去式 reused；过去分词 reused；现在分词 reusing；三单 reuses",
+      "note": "re- 表“再、重新”：reuse、recycle、rebuild",
+      "ex": "We can reuse these boxes next year.",
+      "exZh": "这些盒子明年还能再用。"
+    },
+    {
+      "w": "material",
+      "ipa": "/məˈtɪriəl/",
+      "pos": "n.",
+      "zh": "材料，原料",
+      "core": false,
+      "form": [
+        [
+          "material",
+          "拉丁语 materia「物质」，整体记忆"
+        ]
+      ],
+      "note": "复数 materials；raw material 原材料；building materials 建材",
+      "ex": "Old paper is a good material for boxes.",
+      "exZh": "旧纸是做盒子的好材料。"
+    },
+    {
+      "w": "wrapping",
+      "ipa": "/ˈræpɪŋ/",
+      "pos": "n.",
+      "zh": "包装材料，包装纸",
+      "core": false,
+      "form": [
+        [
+          "wrap",
+          "包起来"
+        ],
+        [
+          "-ing",
+          "名词后缀"
+        ]
+      ],
+      "note": "wrap 包 → wrapping 包装材料（双写 p）；wrapping paper 包装纸",
+      "ex": "They need less wrapping for gifts.",
+      "exZh": "他们送礼物需要的包装更少。"
+    },
+    {
+      "w": "connect",
+      "ipa": "/kəˈnekt/",
+      "pos": "v.",
+      "zh": "连接，联系",
+      "core": false,
+      "form": [
+        [
+          "con-",
+          "共同"
+        ],
+        [
+          "nect",
+          "绑（拉丁 nectere）"
+        ]
+      ],
+      "infl": "过去式 connected；过去分词 connected；现在分词 connecting；三单 connects",
+      "note": "connect A to / with B 把 A 与 B 连起来；名词 connection 联系",
+      "ex": "This craft connects us to the past.",
+      "exZh": "这门手艺把我们和过去连在一起。"
+    }
   ],
 
   phraseSurfaces: {

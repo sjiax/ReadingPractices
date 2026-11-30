@@ -73,7 +73,7 @@
     spy();
   })();
   // 每套音频在 assets/audio/<key>/ 下，结构与默认套一致：
-  //   full.mp3、words.mp3、s/NN.mp3、w/NN-word.mp3、p/NN-phrase.mp3
+  //   full.mp3、title.mp3、s/NN.mp3、w/NN-word.mp3、p/NN-phrase.mp3
   // 切换时把页面上所有 [data-play] 和生词卡的音频路径换成新套的前缀，并更新按钮时长与页脚。
   var voiceSets = (DOC && DOC.sets && DOC.sets.length) ? DOC.sets : [];
   var voiceSel = document.getElementById('voiceSel');
@@ -113,8 +113,6 @@
 
     var durFull = document.querySelector('[data-dur="full"] small');
     if (durFull) durFull.textContent = set.durFull + 's';
-    var durWords = document.querySelector('[data-dur="words"] small');
-    if (durWords) durWords.textContent = set.durWords + 's';
     if (voiceLineEl) voiceLineEl.textContent = '朗读：' + set.voiceLine;
     if (voiceSel) voiceSel.value = set.key;
 

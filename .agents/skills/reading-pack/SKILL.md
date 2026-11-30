@@ -22,8 +22,8 @@ whenToUse: 用户给出英语阅读短文/练习卷，要求翻译成中文、�
     index.html                # 单页应用，交互全在这里；引用 ../assets/style.css、../assets/app.js
     assets/practice.json      # 结构化元数据（标题/原文/题目/统计），目录首页据此生成
     assets/audio/<音色>/       # 一套音色一个子目录（如 ava/、andrew/）
+      title.mp3               #   标题朗读
       full.mp3                #   整篇朗读
-      words.mp3               #   生词连读（每个词读两遍）
       s/01..NN.mp3            #   逐句音频
       w/01-xxx.mp3            #   逐词音频
       p/01-xxx.mp3            #   逐短语音频
@@ -105,9 +105,9 @@ node build-catalog.cjs      "<站点根>"      # 重新生成目录首页
 node check-links.cjs        "<站点根>"      # 链接完整性
 ```
 
-1. `build-tts` 出这一套的 `title.mp3` / `full.mp3` / `words.mp3`；
+1. `build-tts` 出这一套的 `title.mp3` / `full.mp3`；
 2. `build-audio-assets` 出这一套的 `s/`、`w/`、`p/` 三组小音频（已存在则跳过，失败自动重试，可反复重跑续传）；
-3. `build-html` 生成 `index.html`，并把 `style.css`、`app.js` 从模板（`<工具目录>/assets/`）复制到**站点根 `assets/`**（全站共用一份），最后校验所有资源引用；**只有 `full.mp3` 和 `words.mp3` 都齐的音色套才会出现在下拉里**，没生成完的套会被跳过（会打印警告）；
+3. `build-html` 生成 `index.html`，并把 `style.css`、`app.js` 从模板（`<工具目录>/assets/`）复制到**站点根 `assets/`**（全站共用一份），最后校验所有资源引用；**只有 `full.mp3` 和全部 `s/w/p` 都齐的音色套才会出现在下拉里**，没生成完的套会被跳过（会打印警告）；
 4. `build-catalog` 扫描 `<站点根>/*/index.html`，抽取标题、中文名与统计，重写 `<站点根>/index.html`——**加新篇后一定要重跑**；如果站点是多个学生共用，它会按数据里的 `student` / `studentZh` / `gradeZh` 分组（站点约定，见工作区 AGENTS）；
 5. `check-links` 逐个 html 校验相对链接，输出 `缺失 0` 才算完。
 
@@ -116,7 +116,7 @@ node check-links.cjs        "<站点根>"      # 链接完整性
 | 用途 | 音色 | 语速 | 说明 |
 |---|---|---|---|
 | 自动逐句 / 逐句 | `en-US-AvaMultilingualNeural`（女声） | `-6%` | 默认音色；`build-html` 会把 `ava` 排在音色列表第一位 |
-| 单个单词、生词连读 | `en-US-AndrewNeural` | `-8%` | 女声 Multilingual 读孤立单词会走音，单词固定用 Andrew |
+| 单个单词 | `en-US-AndrewNeural` | `-8%` | 女声 Multilingual 读孤立单词会走音，单词固定用 Andrew |
 | 短语 | `en-US-AvaMultilingualNeural` | `-8%` | **整条连读**，不逐词断开（旧方案「逗号分隔」已废弃） |
 
 - 短语文本在 `build-audio-assets.cjs` 的 `phraseSpeech()` 里处理：只把 `sb/sth/adj./n./…` 换成 somebody/something/adjective/noun，`+` 直接去掉不读；**整条从左到右连读**，不要插逗号（插逗号会把短语读成机器人逐词念，学生听不出语调）。
@@ -140,7 +140,7 @@ node check-links.cjs        "<站点根>"      # 链接完整性
 
 1. `node --check <站点根>/assets/app.js` 通过（共享一份，不在篇目录里）。
 2. `build-html` 输出 `缺失 0`，且逐句拼接校验没报错。
-3. 音频数量对得上：**每一套** `s` = 句数，`w` = 生词数，`p` = 短语数，外加 `title.mp3`、`full.mp3`、`words.mp3`；每个 mp3 > 3 KB 且首字节 `0xFF`。
+3. 音频数量对得上：**每一套** `s` = 句数，`w` = 生词数，`p` = 短语数，外加 `title.mp3`、`full.mp3`；每个 mp3 > 3 KB 且首字节 `0xFF`。
 4. 跑一次冒泡回归：`node <技能目录>\scripts\test-bubble.cjs <篇目录>`，生成的临时页用无头浏览器打开并把标题读出来，期望
    `点句子正文 => none`、`点句子的▶ => s/xx.mp3`、`点注解文字 => 不变`、`点短语▶ => p/xx.mp3`、`点句子里的生词 => card=on`、`点单行开关 => row=hide`、`关总开关 => body=hide`、`开总开关 => row/body 都 show`；测完删掉 `_test_bubble.html`。
 5. `build-catalog` 输出篇数要与目录实际篇数一致；点开首页卡片能进到对应篇目，篇目顶部 `← 所有篇目` 能回到首页（本地按 `file://` 与大屏都要试）。

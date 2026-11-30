@@ -33,7 +33,7 @@ Stream closed before the synthesis completed (no turn.end received).
 
 前缀是两位序号（`01-`、`02-`）。改规则必须两处同时改，否则页面里 404 但页面看起来不坏。
 
-`full.mp3` / `words.mp3` 由 `build-tts.cjs` 直接写进 `assets/audio/`，固定文件名，不要改名。
+`title.mp3` / `full.mp3` 由 `build-tts.cjs` 直接写进 `assets/audio/`，固定文件名，不要改名。
 
 ## 4. 无头 Chrome 截图的假象（不是页面的 bug）
 
