@@ -587,7 +587,7 @@ h2 small {
 
 .tx-flowp .gl .gz {
   font-family: "Microsoft YaHei", "微软雅黑", "PingFang SC", "Hiragino Sans GB", sans-serif;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 400;
   line-height: 1.15;
   color: #6d5518;
@@ -604,11 +604,11 @@ h2 small {
 
 .tx-flowp .gl .gi {
   font-family: "Microsoft YaHei", "微软雅黑", "PingFang SC", "Hiragino Sans GB", sans-serif;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 400;
   line-height: 1.15;
   color: #8a7440;
-  margin-top: 1px;
+  margin-top: -1px;
   width: max-content;
   max-width: 100%;
   margin-left: auto;
@@ -647,7 +647,7 @@ h2 small {
 
 .tx-flowp .pnh .pz {
   font-family: "KaiTi", "STKaiti", "Kaiti SC", "PingFang SC", serif;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 400;
   line-height: 1.25;
   color: #14603f;
@@ -655,11 +655,11 @@ h2 small {
 
 .tx-flowp .pnh .pe {
   font-family: var(--f-en);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 400;
   line-height: 1.25;
   color: #3f7f66;
-  margin-top: 1px;
+  margin-top: -1px;
 }
 
 .tx-flowp .gl, .tx-flowp .pnh { -webkit-user-select: none; user-select: none; }
@@ -1293,10 +1293,10 @@ footer {
   body.print-text .tx-flowp .tx-para:last-child { margin-bottom: 0; }
   body.print-text .tx-flowp .ph { border-bottom: .6pt dotted #1c6047; }
   body.print-text .tx-flowp .w.wp { border-bottom-color: #1c6047; }
-  body.print-text .tx-flowp .gl .gz { font-size: 8.5pt; line-height: 1.15; }
-  body.print-text .tx-flowp .gl .gi { font-size: 7.5pt; line-height: 1.15; }
-  body.print-text .tx-flowp .pnh .pz { font-size: 9pt; line-height: 1.25; }
-  body.print-text .tx-flowp .pnh .pe { font-size: 8pt; line-height: 1.25; }
+  body.print-text .tx-flowp .gl .gz { font-size: 9pt; line-height: 1.15; }
+  body.print-text .tx-flowp .gl .gi { font-size: 8pt; line-height: 1.15; margin-top: -1px; }
+  body.print-text .tx-flowp .pnh .pz { font-size: 9.5pt; line-height: 1.25; }
+  body.print-text .tx-flowp .pnh .pe { font-size: 8.5pt; line-height: 1.25; margin-top: -1px; }
   body.print-text .tx-row { padding: 3.5mm 0 1.5mm; break-inside: avoid; }
   body.print-text .tx-row.pnrow { padding-top: 3.5mm; }
   body.print-text .tx-row.liftrow { padding-top: 11mm; }

@@ -125,7 +125,7 @@ module.exports = {
     { p: 'from A to B', at: 7, m: 'from the bus stop to', zh: '从 A 到 B', ex: 'The path goes from the shop to the gate.', exZh: '这条小路从商店通到大门。' },
     { p: 'cross a road', at: 9, m: 'cross a busy road', zh: '过马路', ex: 'Stop and look before you cross a road.', exZh: '过马路前要停下来看一看。' },
     { p: 'wait time', at: 10, m: 'wait time', zh: '等待时间', ex: 'The wait time here is only one minute.', exZh: '这里的等待时间只有一分钟。' },
-    { p: 'on the way', at: 12, m: 'on the way', shift: 22, zh: '在路上，途中', ex: 'We saw a dog on the way to school.', exZh: '我们在上学路上看到一只狗。' },
+    { p: 'on the way', at: 12, m: 'on the way', shift: 28, zh: '在路上，途中', ex: 'We saw a dog on the way to school.', exZh: '我们在上学路上看到一只狗。' },
     { p: 'in real life', at: 15, m: 'in real life', zh: '在现实生活中', ex: 'In real life, the road is much longer.', exZh: '在现实中，这条路要长得多。' },
     { p: 'for example', at: 16, m: 'For example', zh: '例如', ex: 'Some people need help, for example old people.', exZh: '有些人需要帮助，例如老人。' },
     { p: 'without help', at: 16, m: 'without help', zh: '在没有帮助的情况下', ex: 'He cannot finish it without help.', exZh: '没有帮助他完成不了。' },

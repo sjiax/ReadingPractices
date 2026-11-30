@@ -146,7 +146,7 @@ module.exports = {
     { p: 'all kinds of', at: 17, m: 'all kinds of', zh: '各种各样的', ex: 'The shop sells all kinds of tickets.', exZh: '这家店卖各种各样的票。' },
     { p: 'have to do sth', at: 18, m: 'have to take', zh: '不得不做某事', ex: 'You have to show your ticket here.', exZh: '你必须在这里出示车票。' },
     { p: 'one last time', at: 20, m: 'one last time', zh: '最后再……一次', ex: 'Check your bag one last time.', exZh: '最后再检查一次你的包。' },
-    { p: 'make sure', at: 21, m: 'Make sure', shift: 6, zh: '确保，核实', ex: 'Make sure the door is closed.', exZh: '确认门关好了。' },
+    { p: 'make sure', at: 21, m: 'Make sure', shift: 10, zh: '确保，核实', ex: 'Make sure the door is closed.', exZh: '确认门关好了。' },
     { p: 'daily travel', at: 22, m: 'daily travel', zh: '日常出行', ex: 'The new line makes daily travel easier.', exZh: '这条新线路让日常出行更方便。' }
   ],
 
