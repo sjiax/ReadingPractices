@@ -133,11 +133,29 @@ ${g.items.map(cardHtml).join('\n')}
     </div>
   </section>`).join('\n');
 
-const tabsMarkup = `
+const tabsOnly = `
   <div class="tabs" role="tablist" aria-label="选择学生">
 ${tabsHtml}
-  </div>
-${panelsHtml}`;
+  </div>`;
+
+// Tab 下面那一行：单元筛选 + 排序 + 播放提示
+const filtersHtml = `
+  <div class="filters">
+    <label class="sort">单元
+      <select id="unitFilter">
+        <option value="">全部单元</option>
+      </select>
+    </label>
+    <label class="sort">排序
+      <select id="sortMode">
+        <option value="unit">按单元</option>
+        <option value="no">按编号</option>
+      </select>
+    </label>
+    <span class="fhint">点卡片右侧的 ＋ 加入循环播放（古诗文连原句、词条、译文一起播）</span>
+  </div>`;
+
+const tabsMarkup = tabsOnly + filtersHtml + panelsHtml;
 
 const page = `<!doctype html>
 <html lang="zh-CN">
@@ -186,6 +204,9 @@ const page = `<!doctype html>
     font-family: var(--f-ui); font-size: 13.5px; padding: 4px 8px;
     border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink-2); cursor: pointer;
   }
+  .filters { display: flex; align-items: center; gap: 10px 20px; flex-wrap: wrap; margin: 0 0 16px; }
+  .fhint { margin-left: auto; font-family: var(--f-ui); font-size: 12.5px; color: #7d8794; }
+  @media (max-width: 720px) { .fhint { margin-left: 0; } }
   .tabs {
     display: flex; gap: 4px; margin: 26px 0 20px;
     border-bottom: 2px solid var(--line);
@@ -312,20 +333,6 @@ const page = `<!doctype html>
     <h1>Reading Practices</h1>
     <p class="sub">阅读精读与古诗文朗读学习包</p>
     <p class="lead">英语阅读每篇先看整段原文和 5 道选择题，再逐句对照、点词看音标与构词；古诗文每篇一句一行，原文下面跟译文，行内三色词条，点一下听“原句 → 词条解析 → 译文”。所有音频都是本地文件，断网也能用。</p>
-    <div class="metaRow">
-      <p class="stats">共 ${items.length} 篇 · ${groups.map((g) => `${g.name} ${g.items.length} 篇`).join(' · ')} · 约 ${totalWords} 词原文 · ${totalQuestions} 道题<br>点卡片右侧的 ＋ 加入循环播放（按加入顺序；古诗文连原句、词条、译文一起播）</p>
-      <label class="sort">单元
-        <select id="unitFilter">
-          <option value="">全部单元</option>
-        </select>
-      </label>
-      <label class="sort">排序
-        <select id="sortMode">
-          <option value="unit">按单元</option>
-          <option value="no">按编号</option>
-        </select>
-      </label>
-    </div>
   </header>
 
 ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 wenwenNN / anqiNN 文件夹放进站点根后重新生成目录。</p>'}
