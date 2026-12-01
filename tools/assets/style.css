@@ -538,9 +538,9 @@ h2 small {
 
 .tx-flowp .sent { display: inline; }
 
-/* 双击播放时整句 span 显示粉底（和生词的黄底区分），上下留 2px */
+/* 双击/逐句播放时整句 span 显示金底（和生词的黄底同一色系），上下留 2px */
 .tx-flowp .sent.playing {
-  background: #ffd6e6;
+  background: #fff8e0;
   padding: 2px 0;
   border-radius: 5px;
   -webkit-box-decoration-break: clone;

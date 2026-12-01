@@ -172,7 +172,7 @@ if (!TPL) console.warn('警告：找不到 assets/style.css 模板');
 
 - 原文要能选中：`.tx-para` 默认可选；`.gl/.pnh` 必须 `user-select:none`，否则拖动选英文会带出中文和音标。
 - 双击 `.sent` 播放时不要 `preventDefault()`，否则浏览器不会选中词；已经选中文本时点击不要弹卡（`hasTextSelection()` 判断）。
-- 播放高亮用粉色 `#ffd6e6`，不要和生词的金色下划线混；`padding` 只加纵向（`2px 0`），加横向会让文字在播放时横向跳动。
+- 播放高亮用金色 `#fff8e0`，不要和生词的金色下划线混；`padding` 只加纵向（`2px 0`），加横向会让文字在播放时横向跳动。
 
 ## 17. 音色菜单出现男声 / 不是 Ava
 
