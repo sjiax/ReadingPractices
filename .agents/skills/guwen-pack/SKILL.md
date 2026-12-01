@@ -86,6 +86,9 @@ node build-guwen.cjs .\data\guwenNN.cjs ..\guwenNN
 输出 `index.html`、`assets/practice.json`，并把 `style.css`、`guwen.js` 刷新到站点根 `assets/`；
 结尾打印 `引用 N 个 | 缺失 0`，有缺失就是音频没生成完。
 
+`practice.json` 里除了统计信息，还写了一个 `clips` 数组：**标题 → 每句原句 → 该句词条 → 译文** 的完整音频顺序。
+站点目录首页的「循环播放」直接读它，所以古诗文篇在列表里播放时会把词条和译文一起读完（只重新生成页面不用动音频）。
+
 ## 步骤 5 · 排注（重要，别省）
 
 行间注是绝对定位的，同一行 4–6 条时很容易互相压、或者被屏幕边缘裁掉。

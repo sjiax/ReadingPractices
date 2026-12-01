@@ -100,6 +100,7 @@ function cardHtml(it) {
       <div class="cardwrap">
       <a class="card" href="./${encodeURIComponent(it.dir)}/index.html"
         data-dir="${esc(it.dir)}" data-audio="${esc(it.audio || '')}"
+        data-clips="${esc(JSON.stringify(it.clips || (it.audio ? [it.audio] : [])))}"
         data-no="${Number(it.no) || 0}" data-unit="${Number(it.unit) || 0}" data-part="${Number(it.part) || 0}">
         <span class="no">${no}</span>
         <span class="body">
@@ -309,7 +310,7 @@ const page = `<!doctype html>
     <p class="sub">阅读精读与古诗文朗读学习包</p>
     <p class="lead">英语阅读每篇先看整段原文和 5 道选择题，再逐句对照、点词看音标与构词；古诗文每篇一句一行，原文下面跟译文，行内三色词条，点一下听“原句 → 词条解析 → 译文”。所有音频都是本地文件，断网也能用。</p>
     <div class="metaRow">
-      <p class="stats">共 ${items.length} 篇 · ${groups.map((g) => `${g.name} ${g.items.length} 篇`).join(' · ')} · 约 ${totalWords} 词原文 · ${totalQuestions} 道题<br>点卡片右侧的 ＋ 加入循环播放（按加入顺序，只放整篇音频）</p>
+      <p class="stats">共 ${items.length} 篇 · ${groups.map((g) => `${g.name} ${g.items.length} 篇`).join(' · ')} · 约 ${totalWords} 词原文 · ${totalQuestions} 道题<br>点卡片右侧的 ＋ 加入循环播放（按加入顺序；古诗文连原句、词条、译文一起播）</p>
       <label class="sort">排序
         <select id="sortMode">
           <option value="unit">按单元</option>
@@ -403,6 +404,7 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
   var plMap = {};
   var plItems = [];
   var plIdx = 0;
+  var plClip = 0;
   var plAudio = document.getElementById('plAudio');
   var plBar = document.getElementById('pl');
   var plTitleEl = document.getElementById('plTitle');
@@ -414,7 +416,10 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
     var dir = c.getAttribute('data-dir');
     if (!dir) return;
     var zh = c.querySelector('.zh');
-    plMap[dir] = { audio: c.getAttribute('data-audio') || '', title: zh ? zh.textContent : dir };
+    var clips = [];
+    try { clips = JSON.parse(c.getAttribute('data-clips') || '[]'); } catch (e) { clips = []; }
+    if (!clips.length && c.getAttribute('data-audio')) clips = [c.getAttribute('data-audio')];
+    plMap[dir] = { clips: clips, title: zh ? zh.textContent : dir };
   });
 
   function plSave() {
@@ -424,7 +429,7 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
     try {
       var o = JSON.parse(localStorage.getItem(PL_KEY) || '{}');
       if (!o || !Array.isArray(o.items)) return;
-      plItems = o.items.filter(function (d) { return plMap[d] && plMap[d].audio; });
+      plItems = o.items.filter(function (d) { return plMap[d] && plMap[d].clips.length; });
       plIdx = Math.max(0, Math.min(Number(o.idx) || 0, Math.max(0, plItems.length - 1)));
     } catch (e) { /* ignore */ }
   }
@@ -440,15 +445,22 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
     if (!has) return;
     var cur = plMap[plItems[plIdx]] || {};
     plTitleEl.textContent = cur.title || '';
-    plMetaEl.textContent = (plIdx + 1) + ' / ' + plItems.length + ' · 循环播放';
+    var total = cur.clips ? cur.clips.length : 0;
+    plMetaEl.textContent = (plIdx + 1) + ' / ' + plItems.length + ' 篇 · ' + (Math.min(plClip + 1, total)) + '/' + total + ' 段';
     plIconEl.textContent = plAudio.paused ? '▶' : '❚❚';
   }
   function plPlay(i) {
     if (!plItems.length) return;
     plIdx = ((i % plItems.length) + plItems.length) % plItems.length;
+    plClip = 0;
+    plPlayClip();
+  }
+  function plPlayClip() {
+    if (!plItems.length) return;
     var it = plMap[plItems[plIdx]];
-    if (!it || !it.audio) return;
-    plAudio.src = it.audio;
+    if (!it || !it.clips.length) return;
+    if (plClip >= it.clips.length) { plPlay(plIdx + 1); return; }
+    plAudio.src = it.clips[plClip];
     plAudio.play().catch(function () { /* 用户手势之外可能被拦，忽略 */ });
     plSave();
     plRender();
@@ -472,7 +484,7 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
   });
   document.getElementById('plToggle').addEventListener('click', function () {
     if (!plItems.length) return;
-    if (!plAudio.src) { plPlay(plIdx); return; }
+    if (!plAudio.src) { plPlayClip(); return; }
     if (plAudio.paused) plAudio.play().catch(function () { /* ignore */ });
     else plAudio.pause();
     plRender();
@@ -482,12 +494,18 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
   document.getElementById('plClear').addEventListener('click', function () {
     plItems = [];
     plIdx = 0;
+    plClip = 0;
     plAudio.pause();
     plAudio.removeAttribute('src');
     plSave();
     plRender();
   });
-  plAudio.addEventListener('ended', function () { plPlay(plIdx + 1); });
+  plAudio.addEventListener('ended', function () {
+    var it = plMap[plItems[plIdx]];
+    plClip += 1;
+    if (!it || plClip >= it.clips.length) { plPlay(plIdx + 1); return; }
+    plPlayClip();
+  });
   plAudio.addEventListener('play', plRender);
   plAudio.addEventListener('pause', plRender);
   plLoad();

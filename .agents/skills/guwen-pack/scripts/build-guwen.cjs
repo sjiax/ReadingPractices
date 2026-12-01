@@ -179,6 +179,16 @@ fs.mkdirSync(webDir, { recursive: true });
 fs.writeFileSync(path.join(webDir, 'index.html'), H.join('\n'), 'utf8');
 
 // 目录首页用的元数据
+// clips：目录页“循环播放”的完整顺序——标题 → 每句（原句 → 该句词条… → 译文）
+const dirName = path.basename(path.resolve(webDir));
+const clipPrefix = './' + encodeURIComponent(dirName) + '/' + A;
+const clips = [clipPrefix + 'title.mp3'];
+d.lines.forEach((l, li) => {
+  clips.push(clipPrefix + 's/' + pad2(li + 1) + '.mp3');
+  notesOf(li).forEach((x, k) => clips.push(clipPrefix + 'c/' + pad2(li + 1) + '-' + (k + 1) + '.mp3'));
+  clips.push(clipPrefix + 'z/' + pad2(li + 1) + '.mp3');
+});
+
 const meta = {
   no: d.no,
   titleEn: `［${d.dynasty}］${d.author}` + (d.book && !String(d.author).includes('《') ? ' · ' + d.book : '') + (d.chapter ? ' · ' + d.chapter : ''),
@@ -192,7 +202,8 @@ const meta = {
   part: d.no || 0,
   sectionLabel: d.sectionLabel || '',
   chips: [`${d.paragraphs.length} 段 · ${d.lines.length} 句`, `${d.notes.length} 条词注`, `朗读 ${VOICE_LABEL}`],
-  stats: { words: totalChars, paragraphs: d.paragraphs.length, sentences: d.lines.length, vocab: d.notes.length, phrases: 0, questions: 0 }
+  stats: { words: totalChars, paragraphs: d.paragraphs.length, sentences: d.lines.length, vocab: d.notes.length, phrases: 0, questions: 0 },
+  clips
 };
 fs.mkdirSync(path.join(webDir, 'assets'), { recursive: true });
 fs.writeFileSync(path.join(webDir, 'assets', 'practice.json'), JSON.stringify(meta, null, 1), 'utf8');
