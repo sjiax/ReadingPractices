@@ -99,5 +99,9 @@ module.exports = {
       "gloss": "沙洲水鸟",
       "read": "沙禽，沙洲上的水鸟。"
     }
-  ]
+  ],
+  "unit": 6,
+  "unitName": "第六单元",
+  "lesson": "第26课后",
+  "lessonOrder": 26.5
 };

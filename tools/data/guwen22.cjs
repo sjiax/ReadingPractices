@@ -93,5 +93,9 @@ module.exports = {
       "use": "当时是抗金前线",
       "read": "扬州，地名，当时是抗金前线。"
     }
-  ]
+  ],
+  "unit": 6,
+  "unitName": "第六单元",
+  "lesson": "第26课后",
+  "lessonOrder": 26.5
 };

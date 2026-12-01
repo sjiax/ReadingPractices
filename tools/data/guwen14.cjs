@@ -117,5 +117,9 @@ module.exports = {
       "read": "宇，房屋。",
       "nudge": 5
     }
-  ]
+  ],
+  "unit": 3,
+  "unitName": "第三单元",
+  "lesson": "第14课后",
+  "lessonOrder": 14.5
 };

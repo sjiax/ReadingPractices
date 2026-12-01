@@ -1,4 +1,4 @@
-// 古诗文朗读 · 第 05 篇（统编版八年级上册 第六单元）
+// 古诗文朗读 · 第 05 篇 · 周亚夫军细柳
 // 音色：男声 云健（正常语速）；古今异义只读古义，通假/活用/词义带类型。
 module.exports = {
   "kind": "guwen",
@@ -523,5 +523,9 @@ module.exports = {
       "align": "left",
       "nudge": 0
     }
-  ]
+  ],
+  "unit": 6,
+  "unitName": "第六单元",
+  "lesson": "第25课",
+  "lessonOrder": 25
 };

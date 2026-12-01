@@ -109,5 +109,9 @@ module.exports = {
       "use": "用伯夷、叔齐采薇而食的典故",
       "read": "采薇，指隐居生活。"
     }
-  ]
+  ],
+  "unit": 3,
+  "unitName": "第三单元",
+  "lesson": "第14课",
+  "lessonOrder": 14
 };

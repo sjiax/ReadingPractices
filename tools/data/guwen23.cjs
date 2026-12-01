@@ -92,5 +92,9 @@ module.exports = {
       "gloss": "水鸟",
       "read": "鸥鹭，鸥鸟和鹭鸶。"
     }
-  ]
+  ],
+  "unit": 6,
+  "unitName": "第六单元",
+  "lesson": "第26课后",
+  "lessonOrder": 26.5
 };

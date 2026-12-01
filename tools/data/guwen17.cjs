@@ -109,5 +109,9 @@ module.exports = {
       "gloss": "宝剑",
       "read": "玉龙，指宝剑。"
     }
-  ]
+  ],
+  "unit": 6,
+  "unitName": "第六单元",
+  "lesson": "第26课",
+  "lessonOrder": 26
 };

@@ -106,5 +106,9 @@ module.exports = {
       "gloss": "严寒",
       "read": "凝寒，严寒。"
     }
-  ]
+  ],
+  "unit": 3,
+  "unitName": "第三单元",
+  "lesson": "第14课后",
+  "lessonOrder": 14.5
 };

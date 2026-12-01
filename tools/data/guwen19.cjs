@@ -124,5 +124,9 @@ module.exports = {
       "gloss": "海上仙山",
       "read": "三山，传说中海上的三座仙山。"
     }
-  ]
+  ],
+  "unit": 6,
+  "unitName": "第六单元",
+  "lesson": "第26课",
+  "lessonOrder": 26
 };

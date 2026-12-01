@@ -83,5 +83,9 @@ module.exports = {
       "use": "“仍怜”是“仍然喜爱”，不是可怜",
       "read": "怜，喜爱。"
     }
-  ]
+  ],
+  "unit": 3,
+  "unitName": "第三单元",
+  "lesson": "第14课",
+  "lessonOrder": 14
 };

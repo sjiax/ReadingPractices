@@ -110,5 +110,9 @@ module.exports = {
       "read": "簪，簪子。",
       "nudge": 8
     }
-  ]
+  ],
+  "unit": 6,
+  "unitName": "第六单元",
+  "lesson": "第26课",
+  "lessonOrder": 26
 };

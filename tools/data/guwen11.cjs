@@ -116,5 +116,9 @@ module.exports = {
       "gloss": "经历很久",
       "read": "经时，经历很长时间。"
     }
-  ]
+  ],
+  "unit": 3,
+  "unitName": "第三单元",
+  "lesson": "第14课后",
+  "lessonOrder": 14.5
 };

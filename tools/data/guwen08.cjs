@@ -102,5 +102,9 @@ module.exports = {
       "use": "代指前线",
       "read": "燕然，山名，这里代指前线。"
     }
-  ]
+  ],
+  "unit": 3,
+  "unitName": "第三单元",
+  "lesson": "第14课",
+  "lessonOrder": 14
 };

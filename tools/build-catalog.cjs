@@ -101,6 +101,8 @@ function cardHtml(it) {
       <a class="card" href="./${encodeURIComponent(it.dir)}/index.html"
         data-dir="${esc(it.dir)}" data-audio="${esc(it.audio || '')}"
         data-clips="${esc(JSON.stringify(it.clips || (it.audio ? [it.audio] : [])))}"
+        data-unitname="${esc(it.unitLabel || '')}"
+        data-lesson="${Number(it.lessonOrder) || 0}"
         data-no="${Number(it.no) || 0}" data-unit="${Number(it.unit) || 0}" data-part="${Number(it.part) || 0}">
         <span class="no">${no}</span>
         <span class="body">
@@ -312,6 +314,11 @@ const page = `<!doctype html>
     <p class="lead">英语阅读每篇先看整段原文和 5 道选择题，再逐句对照、点词看音标与构词；古诗文每篇一句一行，原文下面跟译文，行内三色词条，点一下听“原句 → 词条解析 → 译文”。所有音频都是本地文件，断网也能用。</p>
     <div class="metaRow">
       <p class="stats">共 ${items.length} 篇 · ${groups.map((g) => `${g.name} ${g.items.length} 篇`).join(' · ')} · 约 ${totalWords} 词原文 · ${totalQuestions} 道题<br>点卡片右侧的 ＋ 加入循环播放（按加入顺序；古诗文连原句、词条、译文一起播）</p>
+      <label class="sort">单元
+        <select id="unitFilter">
+          <option value="">全部单元</option>
+        </select>
+      </label>
       <label class="sort">排序
         <select id="sortMode">
           <option value="unit">按单元</option>
@@ -342,6 +349,48 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
 (function () {
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
   var panels = Array.prototype.slice.call(document.querySelectorAll('.panel'));
+  var unitSel = document.getElementById('unitFilter');
+  function activePanel() {
+    var on = tabs.filter(function (t) { return t.classList.contains('on'); })[0];
+    return on ? document.getElementById('panel-' + on.getAttribute('data-key')) : null;
+  }
+  // 单元筛选：选项按当前 Tab 的篇目动态生成（英文篇没有单元信息，只有“全部单元”）
+  function rebuildUnitFilter() {
+    if (!unitSel) return;
+    var panel = activePanel();
+    if (!panel) return;
+    var keep = unitSel.value;
+    var seen = {}, list = [];
+    Array.prototype.forEach.call(panel.querySelectorAll('.card'), function (c) {
+      var u = c.getAttribute('data-unit');
+      if (!u || u === '0' || seen[u]) return;
+      seen[u] = 1;
+      list.push({ v: u, label: c.getAttribute('data-unitname') || ('第 ' + u + ' 单元') });
+    });
+    list.sort(function (a, b) { return Number(a.v) - Number(b.v); });
+    unitSel.innerHTML = '';
+    var all = document.createElement('option');
+    all.value = '';
+    all.textContent = '全部单元';
+    unitSel.appendChild(all);
+    list.forEach(function (u) {
+      var o = document.createElement('option');
+      o.value = u.v;
+      o.textContent = u.label;
+      unitSel.appendChild(o);
+    });
+    unitSel.value = seen[keep] ? keep : '';
+  }
+  function applyUnitFilter() {
+    var v = unitSel ? unitSel.value : '';
+    Array.prototype.forEach.call(document.querySelectorAll('.panel'), function (p) {
+      Array.prototype.forEach.call(p.querySelectorAll('.cardwrap'), function (w) {
+        var c = w.querySelector('.card');
+        var u = c ? c.getAttribute('data-unit') : '';
+        w.style.display = (!v || u === v) ? '' : 'none';
+      });
+    });
+  }
   function show(key) {
     tabs.forEach(function (t) {
       var on = t.getAttribute('data-key') === key;
@@ -352,6 +401,8 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
       p.hidden = p.id !== 'panel-' + key;
     });
     if (history.replaceState) history.replaceState(null, '', '#' + key);
+    rebuildUnitFilter();
+    applyUnitFilter();
   }
   tabs.forEach(function (t) {
     t.addEventListener('click', function () { show(t.getAttribute('data-key')); });
@@ -379,6 +430,9 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
           var ua = Number(a.getAttribute('data-unit')) || 9999;
           var ub = Number(b.getAttribute('data-unit')) || 9999;
           if (ua !== ub) return ua - ub;
+          var la = Number(a.getAttribute('data-lesson')) || 0;
+          var lb = Number(b.getAttribute('data-lesson')) || 0;
+          if (la !== lb) return la - lb;
           var pa = Number(a.getAttribute('data-part')) || 999;
           var pb = Number(b.getAttribute('data-part')) || 999;
           if (pa !== pb) return pa - pb;
@@ -399,6 +453,10 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
       try { localStorage.setItem('rp.catalogSort', sortSel.value); } catch (err) { /* ignore */ }
     });
   }
+
+  if (unitSel) unitSel.addEventListener('change', applyUnitFilter);
+  rebuildUnitFilter();
+  applyUnitFilter();
 
   // ---------- 循环播放（只放整篇音频，不显示原文） ----------
   var PL_KEY = 'rp.playlist.v1';

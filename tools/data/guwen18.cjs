@@ -89,5 +89,9 @@ module.exports = {
       "use": "孙策、周瑜的妻子",
       "read": "二乔，大乔和小乔。"
     }
-  ]
+  ],
+  "unit": 6,
+  "unitName": "第六单元",
+  "lesson": "第26课",
+  "lessonOrder": 26
 };

@@ -99,5 +99,9 @@ module.exports = {
       "gloss": "故乡",
       "read": "乡关，故乡。"
     }
-  ]
+  ],
+  "unit": 3,
+  "unitName": "第三单元",
+  "lesson": "第14课",
+  "lessonOrder": 14
 };

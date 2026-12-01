@@ -91,5 +91,9 @@ module.exports = {
       "gloss": "来回地走",
       "read": "徘徊，来回地走。"
     }
-  ]
+  ],
+  "unit": 6,
+  "unitName": "第六单元",
+  "lesson": "第26课后",
+  "lessonOrder": 26.5
 };

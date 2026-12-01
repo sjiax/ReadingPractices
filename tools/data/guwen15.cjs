@@ -137,5 +137,9 @@ module.exports = {
       "use": "课本作“辨”，不写“辩”",
       "read": "辨，分辨。"
     }
-  ]
+  ],
+  "unit": 6,
+  "unitName": "第六单元",
+  "lesson": "第26课",
+  "lessonOrder": 26
 };

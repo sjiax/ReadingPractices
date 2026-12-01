@@ -92,5 +92,9 @@ module.exports = {
       "gloss": "游赏不够",
       "read": "行不足，游赏不够。"
     }
-  ]
+  ],
+  "unit": 3,
+  "unitName": "第三单元",
+  "lesson": "第14课",
+  "lessonOrder": 14
 };
