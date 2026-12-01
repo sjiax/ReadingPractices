@@ -1,0 +1,41 @@
+{
+ "no": 23,
+ "titleEn": "［宋］李清照 · 课外古诗词诵读",
+ "titleZh": "如梦令（常记溪亭日暮）",
+ "lead": "李清照早年小令。溪亭日暮、沉醉忘归、误入藕花深处，争渡惊起鸥鹭，画面轻快活泼。",
+ "student": "guwen",
+ "studentZh": "古诗文",
+ "gradeZh": "八年级",
+ "unit": 0,
+ "unitLabel": "第26课后",
+ "part": 23,
+ "sectionLabel": "",
+ "chips": [
+  "1 段 · 3 句",
+  "6 条词注",
+  "朗读 男声 云健"
+ ],
+ "stats": {
+  "words": 33,
+  "paragraphs": 1,
+  "sentences": 3,
+  "vocab": 6,
+  "phrases": 0,
+  "questions": 0
+ },
+ "clips": [
+  "./guwen23/assets/audio/yunjian/title.mp3",
+  "./guwen23/assets/audio/yunjian/s/01.mp3",
+  "./guwen23/assets/audio/yunjian/c/01-1.mp3",
+  "./guwen23/assets/audio/yunjian/c/01-2.mp3",
+  "./guwen23/assets/audio/yunjian/z/01.mp3",
+  "./guwen23/assets/audio/yunjian/s/02.mp3",
+  "./guwen23/assets/audio/yunjian/c/02-1.mp3",
+  "./guwen23/assets/audio/yunjian/c/02-2.mp3",
+  "./guwen23/assets/audio/yunjian/z/02.mp3",
+  "./guwen23/assets/audio/yunjian/s/03.mp3",
+  "./guwen23/assets/audio/yunjian/c/03-1.mp3",
+  "./guwen23/assets/audio/yunjian/c/03-2.mp3",
+  "./guwen23/assets/audio/yunjian/z/03.mp3"
+ ]
+}

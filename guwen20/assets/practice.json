@@ -1,0 +1,42 @@
+{
+ "no": 20,
+ "titleEn": "［宋］晏殊 · 课外古诗词诵读",
+ "titleZh": "浣溪沙（一曲新词酒一杯）",
+ "lead": "伤春怀旧的小令。“无可奈何花落去，似曾相识燕归来”对仗工整，是千古名句。",
+ "student": "guwen",
+ "studentZh": "古诗文",
+ "gradeZh": "八年级",
+ "unit": 0,
+ "unitLabel": "第26课后",
+ "part": 20,
+ "sectionLabel": "",
+ "chips": [
+  "2 段 · 4 句",
+  "5 条词注",
+  "朗读 男声 云健"
+ ],
+ "stats": {
+  "words": 42,
+  "paragraphs": 2,
+  "sentences": 4,
+  "vocab": 5,
+  "phrases": 0,
+  "questions": 0
+ },
+ "clips": [
+  "./guwen20/assets/audio/yunjian/title.mp3",
+  "./guwen20/assets/audio/yunjian/s/01.mp3",
+  "./guwen20/assets/audio/yunjian/c/01-1.mp3",
+  "./guwen20/assets/audio/yunjian/z/01.mp3",
+  "./guwen20/assets/audio/yunjian/s/02.mp3",
+  "./guwen20/assets/audio/yunjian/z/02.mp3",
+  "./guwen20/assets/audio/yunjian/s/03.mp3",
+  "./guwen20/assets/audio/yunjian/c/03-1.mp3",
+  "./guwen20/assets/audio/yunjian/c/03-2.mp3",
+  "./guwen20/assets/audio/yunjian/z/03.mp3",
+  "./guwen20/assets/audio/yunjian/s/04.mp3",
+  "./guwen20/assets/audio/yunjian/c/04-1.mp3",
+  "./guwen20/assets/audio/yunjian/c/04-2.mp3",
+  "./guwen20/assets/audio/yunjian/z/04.mp3"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "no": 12,
+ "titleEn": "［东汉末］曹操 · 课外古诗词诵读",
+ "titleZh": "龟虽寿",
+ "lead": "曹操《步出夏门行》的末章。以神龟、腾蛇起笔，转到“老骥伏枥，志在千里”，写出了老当益壮的豪情。",
+ "student": "guwen",
+ "studentZh": "古诗文",
+ "gradeZh": "八年级",
+ "unit": 0,
+ "unitLabel": "第14课后",
+ "part": 12,
+ "sectionLabel": "",
+ "chips": [
+  "1 段 · 7 句",
+  "8 条词注",
+  "朗读 男声 云健"
+ ],
+ "stats": {
+  "words": 56,
+  "paragraphs": 1,
+  "sentences": 7,
+  "vocab": 8,
+  "phrases": 0,
+  "questions": 0
+ },
+ "clips": [
+  "./guwen12/assets/audio/yunjian/title.mp3",
+  "./guwen12/assets/audio/yunjian/s/01.mp3",
+  "./guwen12/assets/audio/yunjian/c/01-1.mp3",
+  "./guwen12/assets/audio/yunjian/z/01.mp3",
+  "./guwen12/assets/audio/yunjian/s/02.mp3",
+  "./guwen12/assets/audio/yunjian/c/02-1.mp3",
+  "./guwen12/assets/audio/yunjian/z/02.mp3",
+  "./guwen12/assets/audio/yunjian/s/03.mp3",
+  "./guwen12/assets/audio/yunjian/c/03-1.mp3",
+  "./guwen12/assets/audio/yunjian/c/03-2.mp3",
+  "./guwen12/assets/audio/yunjian/z/03.mp3",
+  "./guwen12/assets/audio/yunjian/s/04.mp3",
+  "./guwen12/assets/audio/yunjian/c/04-1.mp3",
+  "./guwen12/assets/audio/yunjian/z/04.mp3",
+  "./guwen12/assets/audio/yunjian/s/05.mp3",
+  "./guwen12/assets/audio/yunjian/c/05-1.mp3",
+  "./guwen12/assets/audio/yunjian/z/05.mp3",
+  "./guwen12/assets/audio/yunjian/s/06.mp3",
+  "./guwen12/assets/audio/yunjian/c/06-1.mp3",
+  "./guwen12/assets/audio/yunjian/c/06-2.mp3",
+  "./guwen12/assets/audio/yunjian/z/06.mp3",
+  "./guwen12/assets/audio/yunjian/s/07.mp3",
+  "./guwen12/assets/audio/yunjian/z/07.mp3"
+ ]
+}

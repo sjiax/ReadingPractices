@@ -6,8 +6,8 @@
   --line-soft: #e8ecf2;
   --paper: #ffffff;
   --card: #ffffff;
-  --navy: #123c60;
-  --navy-soft: #e6eef7;
+  --navy: #1667d2;
+  --navy-soft: #e9f2ff;
   --gold: #8a5600;
   --gold-soft: #fff0c2;
   --green: #1c6047;
@@ -1340,7 +1340,7 @@ footer {
 /* 屏幕上不再重复大标题（页头已有），打印时仍用它做卷首标题 */
 /* 正文里也放一份标题（居中），打印时同一份 */
 .gwpage .txtitle { display: block; margin-top: 4px; }
-.gwpage .txtitle h3 { color: #123c60; }
+.gwpage .txtitle h3 { color: #1667d2; }
 .gwpage .txtitle.playing { background: #fff8e0; border-color: #e8d7a8; }
 
 /* 一句一段：原文 + 译文排在同一行，太长自动折行（译文楷体、小一号灰字区分）。
@@ -1358,10 +1358,10 @@ footer {
 .gw-sent {
   font-family: "Songti SC", "STSong", "SimSun", "Source Han Serif SC", "Noto Serif SC", serif;
   font-weight: 800;
-  color: #123c60;
+  color: #1667d2;
   letter-spacing: .01em;
   line-height: 2.35;
-  text-shadow: 0 0 .35px #123c60;
+  text-shadow: 0 0 .35px #1667d2;
 }
 
 /* 正在读的这句：原文和译文套在同一个 span 里，一起加金底，跨行连续 */
@@ -1413,12 +1413,14 @@ footer {
 }
 
 .gw-w.tong { border-bottom-color: #1c6047; }
+.gw-w.ci { border-bottom-color: #0d7a8c; }
 .gw-w.huo { border-bottom-color: #1f4f8f; }
 
 /* 注的字体颜色统一用短语注那套；三类靠下划线颜色区分 */
 .gw-w:hover, .gw-w:focus, .gw-w.on { border-bottom-style: solid; outline: none; }
 
 .txhint b.b { color: #1f4f8f; }
+.txhint b.c { color: #0d7a8c; }
 
 /* 未开译文时只留原文 */
 body.no-zh .gw-zh { display: none; }
@@ -1466,6 +1468,7 @@ body.no-zh .gw-line { padding-bottom: 4px; }
 }
 .tag-gu { background: #fdf1d8; color: #8a5a00; }
 .tag-tong { background: #e3f2ea; color: #12624a; }
+.tag-ci { background: #e2f4f6; color: #0d6b7a; }
 .tag-huo { background: #e7eefa; color: #1f4f8f; }
 
 @media (max-width: 1024px) {
@@ -1495,6 +1498,7 @@ body.print-text .gw-zh { font-size: 9pt; line-height: 1.45; color: #222; }
 body.print-text .gw-line.playing .gw-sent { background: none; }
 body.print-text .gw-w { border-bottom: .7pt dotted #9c6a10; }
 body.print-text .gw-w.tong { border-bottom-color: #1c6047; }
+ body.print-text .gw-w.ci { border-bottom-color: #0d7a8c; }
 body.print-text .gw-w.huo { border-bottom-color: #1f4f8f; }
 body.print-text .gw .gl .gz { font-size: 8pt; line-height: 1.05; }
 body.print-text .gw .gl .gi { font-size: 7pt; line-height: 1.05; }

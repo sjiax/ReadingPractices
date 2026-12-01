@@ -1,0 +1,49 @@
+{
+ "no": 15,
+ "titleEn": "［东晋］陶渊明 · 《诗词五首》 · 一",
+ "titleZh": "饮酒（其五）",
+ "lead": "陶渊明归隐后的名作。“结庐在人境，而无车马喧”写心远自偏，“采菊东篱下，悠然见南山”是千古名句，末句“欲辨已忘言”点出真意难言。",
+ "student": "guwen",
+ "studentZh": "古诗文",
+ "gradeZh": "八年级",
+ "unit": 0,
+ "unitLabel": "第26课",
+ "part": 15,
+ "sectionLabel": "",
+ "chips": [
+  "1 段 · 5 句",
+  "10 条词注",
+  "朗读 男声 云健"
+ ],
+ "stats": {
+  "words": 50,
+  "paragraphs": 1,
+  "sentences": 5,
+  "vocab": 10,
+  "phrases": 0,
+  "questions": 0
+ },
+ "clips": [
+  "./guwen15/assets/audio/yunjian/title.mp3",
+  "./guwen15/assets/audio/yunjian/s/01.mp3",
+  "./guwen15/assets/audio/yunjian/c/01-1.mp3",
+  "./guwen15/assets/audio/yunjian/c/01-2.mp3",
+  "./guwen15/assets/audio/yunjian/z/01.mp3",
+  "./guwen15/assets/audio/yunjian/s/02.mp3",
+  "./guwen15/assets/audio/yunjian/c/02-1.mp3",
+  "./guwen15/assets/audio/yunjian/c/02-2.mp3",
+  "./guwen15/assets/audio/yunjian/z/02.mp3",
+  "./guwen15/assets/audio/yunjian/s/03.mp3",
+  "./guwen15/assets/audio/yunjian/c/03-1.mp3",
+  "./guwen15/assets/audio/yunjian/z/03.mp3",
+  "./guwen15/assets/audio/yunjian/s/04.mp3",
+  "./guwen15/assets/audio/yunjian/c/04-1.mp3",
+  "./guwen15/assets/audio/yunjian/c/04-2.mp3",
+  "./guwen15/assets/audio/yunjian/c/04-3.mp3",
+  "./guwen15/assets/audio/yunjian/z/04.mp3",
+  "./guwen15/assets/audio/yunjian/s/05.mp3",
+  "./guwen15/assets/audio/yunjian/c/05-1.mp3",
+  "./guwen15/assets/audio/yunjian/c/05-2.mp3",
+  "./guwen15/assets/audio/yunjian/z/05.mp3"
+ ]
+}

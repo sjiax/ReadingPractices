@@ -1,0 +1,44 @@
+{
+ "no": 16,
+ "titleEn": "［唐］杜甫 · 《诗词五首》 · 二",
+ "titleZh": "春望",
+ "lead": "安史之乱中杜甫困居长安所作。国破、城春、花溅泪、鸟惊心，家书抵万金，白头搔更短，句句沉痛。",
+ "student": "guwen",
+ "studentZh": "古诗文",
+ "gradeZh": "八年级",
+ "unit": 0,
+ "unitLabel": "第26课",
+ "part": 16,
+ "sectionLabel": "",
+ "chips": [
+  "1 段 · 4 句",
+  "7 条词注",
+  "朗读 男声 云健"
+ ],
+ "stats": {
+  "words": 40,
+  "paragraphs": 1,
+  "sentences": 4,
+  "vocab": 7,
+  "phrases": 0,
+  "questions": 0
+ },
+ "clips": [
+  "./guwen16/assets/audio/yunjian/title.mp3",
+  "./guwen16/assets/audio/yunjian/s/01.mp3",
+  "./guwen16/assets/audio/yunjian/c/01-1.mp3",
+  "./guwen16/assets/audio/yunjian/z/01.mp3",
+  "./guwen16/assets/audio/yunjian/s/02.mp3",
+  "./guwen16/assets/audio/yunjian/z/02.mp3",
+  "./guwen16/assets/audio/yunjian/s/03.mp3",
+  "./guwen16/assets/audio/yunjian/c/03-1.mp3",
+  "./guwen16/assets/audio/yunjian/c/03-2.mp3",
+  "./guwen16/assets/audio/yunjian/z/03.mp3",
+  "./guwen16/assets/audio/yunjian/s/04.mp3",
+  "./guwen16/assets/audio/yunjian/c/04-1.mp3",
+  "./guwen16/assets/audio/yunjian/c/04-2.mp3",
+  "./guwen16/assets/audio/yunjian/c/04-3.mp3",
+  "./guwen16/assets/audio/yunjian/c/04-4.mp3",
+  "./guwen16/assets/audio/yunjian/z/04.mp3"
+ ]
+}

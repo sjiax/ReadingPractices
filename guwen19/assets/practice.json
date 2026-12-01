@@ -1,0 +1,46 @@
+{
+ "no": 19,
+ "titleEn": "［宋］李清照 · 《诗词五首》 · 五",
+ "titleZh": "渔家傲（天接云涛连晓雾）",
+ "lead": "李清照少见的豪放词。梦魂回到天帝居所，天帝问归处，她答“路长嗟日暮”，最后愿乘长风到三山。",
+ "student": "guwen",
+ "studentZh": "古诗文",
+ "gradeZh": "八年级",
+ "unit": 0,
+ "unitLabel": "第26课",
+ "part": 19,
+ "sectionLabel": "",
+ "chips": [
+  "2 段 · 4 句",
+  "9 条词注",
+  "朗读 男声 云健"
+ ],
+ "stats": {
+  "words": 62,
+  "paragraphs": 2,
+  "sentences": 4,
+  "vocab": 9,
+  "phrases": 0,
+  "questions": 0
+ },
+ "clips": [
+  "./guwen19/assets/audio/yunjian/title.mp3",
+  "./guwen19/assets/audio/yunjian/s/01.mp3",
+  "./guwen19/assets/audio/yunjian/c/01-1.mp3",
+  "./guwen19/assets/audio/yunjian/z/01.mp3",
+  "./guwen19/assets/audio/yunjian/s/02.mp3",
+  "./guwen19/assets/audio/yunjian/c/02-1.mp3",
+  "./guwen19/assets/audio/yunjian/c/02-2.mp3",
+  "./guwen19/assets/audio/yunjian/z/02.mp3",
+  "./guwen19/assets/audio/yunjian/s/03.mp3",
+  "./guwen19/assets/audio/yunjian/c/03-1.mp3",
+  "./guwen19/assets/audio/yunjian/c/03-2.mp3",
+  "./guwen19/assets/audio/yunjian/c/03-3.mp3",
+  "./guwen19/assets/audio/yunjian/z/03.mp3",
+  "./guwen19/assets/audio/yunjian/s/04.mp3",
+  "./guwen19/assets/audio/yunjian/c/04-1.mp3",
+  "./guwen19/assets/audio/yunjian/c/04-2.mp3",
+  "./guwen19/assets/audio/yunjian/c/04-3.mp3",
+  "./guwen19/assets/audio/yunjian/z/04.mp3"
+ ]
+}

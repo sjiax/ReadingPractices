@@ -56,7 +56,7 @@ function renderLine(text, li) {
   ns.forEach(({ n, i, at }) => {
     if (at < pos) return; // 与上一个词条重叠，跳过
     out += esc(text.slice(pos, at));
-    const cls = 'gw-w' + (n.type === 'tong' ? ' tong' : n.type === 'huo' ? ' huo' : '');
+    const cls = 'gw-w' + (n.type === 'tong' ? ' tong' : n.type === 'huo' ? ' huo' : n.type === 'ci' ? ' ci' : '');
     const nudge = n.nudge ? ` style="--nudge:${n.nudge}px"` : '';
     const align = n.align ? ' ' + n.align : '';
     out += `<span class="${cls}" data-n="${i}" tabindex="0">`
@@ -127,8 +127,15 @@ H.push('</div>');
 // 一、原文解析
 H.push('<section id="text">');
 H.push('<h2><span class="no">一</span>原文解析<small>点句子听这一句；自动朗读按“原句 → 词条解析 → 译文”往下走</small></h2>');
+const usedTypes = new Set(d.notes.map((n) => n.type));
+const legend = [];
+if (usedTypes.has('gu')) legend.push('<b>金色下划线</b> = 古今异义');
+if (usedTypes.has('tong')) legend.push('<b class="p">绿色下划线</b> = 通假字');
+if (usedTypes.has('huo')) legend.push('<b class="b">蓝色下划线</b> = 词类活用');
+if (usedTypes.has('ci')) legend.push('<b class="c">青色下划线</b> = 词义');
+legend.push('点词看释义');
 H.push('<div class="txbar">'
-  + '<span class="txhint"><b>金色下划线</b> = 古今异义 · <b class="p">绿色下划线</b> = 通假字 · <b class="b">蓝色下划线</b> = 词类活用 · 点词看古义</span>'
+  + '<span class="txhint">' + legend.join(' · ') + '</span>'
   + '<button class="printbtn" type="button" id="printText" title="只打印这一节">打印原文</button>'
   + '</div>');
 H.push(`<div class="txtitle"><h3><span class="titletext" data-say="${A}title.mp3">${esc(d.title)}</span></h3><p>［${esc(d.dynasty)}］${esc(d.author)}</p></div>`);

@@ -1,0 +1,44 @@
+{
+ "no": 6,
+ "titleEn": "［唐］王绩 · 《唐诗五首》 · 一",
+ "titleZh": "野望",
+ "lead": "王绩辞职归隐后所作。傍晚远望，秋色满山，牧人猎马各自归家，诗人却无人相识，只能长歌怀想古代隐士。四联八句。",
+ "student": "guwen",
+ "studentZh": "古诗文",
+ "gradeZh": "八年级",
+ "unit": 0,
+ "unitLabel": "第14课",
+ "part": 6,
+ "sectionLabel": "",
+ "chips": [
+  "1 段 · 4 句",
+  "7 条词注",
+  "朗读 男声 云健"
+ ],
+ "stats": {
+  "words": 40,
+  "paragraphs": 1,
+  "sentences": 4,
+  "vocab": 7,
+  "phrases": 0,
+  "questions": 0
+ },
+ "clips": [
+  "./guwen06/assets/audio/yunjian/title.mp3",
+  "./guwen06/assets/audio/yunjian/s/01.mp3",
+  "./guwen06/assets/audio/yunjian/c/01-1.mp3",
+  "./guwen06/assets/audio/yunjian/c/01-2.mp3",
+  "./guwen06/assets/audio/yunjian/c/01-3.mp3",
+  "./guwen06/assets/audio/yunjian/z/01.mp3",
+  "./guwen06/assets/audio/yunjian/s/02.mp3",
+  "./guwen06/assets/audio/yunjian/c/02-1.mp3",
+  "./guwen06/assets/audio/yunjian/z/02.mp3",
+  "./guwen06/assets/audio/yunjian/s/03.mp3",
+  "./guwen06/assets/audio/yunjian/c/03-1.mp3",
+  "./guwen06/assets/audio/yunjian/c/03-2.mp3",
+  "./guwen06/assets/audio/yunjian/z/03.mp3",
+  "./guwen06/assets/audio/yunjian/s/04.mp3",
+  "./guwen06/assets/audio/yunjian/c/04-1.mp3",
+  "./guwen06/assets/audio/yunjian/z/04.mp3"
+ ]
+}

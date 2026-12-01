@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>赤壁 · 古诗文朗读</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="gwpage">
+<div class="wrap">
+<a class="back" href="../index.html">← 所有篇目</a>
+<header class="top">
+<p class="kicker">古诗文 · 八年级 · 第26课 · 《诗词五首》 四</p>
+<h1>赤壁</h1>
+<p class="sub">［唐］杜牧</p>
+<p class="chips">
+<span class="chip">1 段 · 2 句</span>
+<span class="chip">6 条词注</span>
+<span class="chip">原文 28 字</span>
+<span class="chip">朗读 男声 云健</span>
+</p>
+<p class="lead">咏史诗。由一支折戟引出前朝旧事，后两句以“东风”与“二乔”翻出新意，感慨周瑜的成功也有偶然。</p>
+</header>
+<nav class="pagenav" id="pagenav" aria-label="本页导航">
+<button class="pn-toggle" type="button" aria-expanded="false" aria-controls="pn-list"><span class="pn-bars" aria-hidden="true">≡</span>目录</button>
+<ul class="pn-list" id="pn-list">
+<li class="pn-edge pn-edge-top"><a class="pn-back" href="../index.html">← 所有篇目</a></li>
+<li><a href="#text" data-sec="text">原文解析</a></li>
+<li class="pn-edge pn-edge-bottom"><button class="pn-top" id="pnTop" type="button">↑ 返回顶部</button></li>
+</ul>
+</nav>
+<div class="bar">
+<div class="bar-row">
+<button class="btn" id="autoRead" type="button" title="按“原句 → 词条 → 译文”逐句朗读；空格暂停 / 继续"><span class="alabel">▶ 自动朗读</span></button>
+<button class="btn ghost readstep" id="readPrev" type="button" title="上一句（←）">◀ 上一句</button>
+<button class="btn ghost readstep" id="readNext" type="button" title="下一句（→）">下一句 ▶</button>
+<div class="rate"><span>语速</span>
+<button type="button" data-rate="0.8">0.8×</button>
+<button type="button" data-rate="0.9">0.9×</button>
+<button type="button" data-rate="1" class="on">1×</button>
+</div>
+<label class="switch"><input type="checkbox" id="showZh" checked> 显示译文</label>
+<label class="switch"><input type="checkbox" id="plainMode"> 只读原文</label>
+<span class="gwstat" id="gwstat">第 1 / 2 句</span>
+</div>
+<audio id="main" controls preload="none"></audio>
+</div>
+<section id="text">
+<h2><span class="no">一</span>原文解析<small>点句子听这一句；自动朗读按“原句 → 词条解析 → 译文”往下走</small></h2>
+<div class="txbar"><span class="txhint"><b class="c">青色下划线</b> = 词义 · 点词看释义</span><button class="printbtn" type="button" id="printText" title="只打印这一节">打印原文</button></div>
+<div class="txtitle"><h3><span class="titletext" data-say="assets/audio/yunjian/title.mp3">赤壁</span></h3><p>［唐］杜牧</p></div>
+<div class="tx tx-flowp gw" id="gw">
+<p class="gw-line has-note" data-li="0">
+<span class="gw-body"><span class="gw-sent" data-say="assets/audio/yunjian/s/01.mp3">折<span class="gw-w ci" data-n="0" tabindex="0"><span class="gl"><span class="gz">兵器</span><span class="gi">戟</span></span>戟</span>沉沙铁未<span class="gw-w ci" data-n="1" tabindex="0"><span class="gl"><span class="gz">锈蚀</span><span class="gi">销</span></span>销</span>，自<span class="gw-w ci" data-n="2" tabindex="0"><span class="gl"><span class="gz">拿来</span><span class="gi">将</span></span>将</span>磨洗认前朝。</span>
+<span class="gw-zh">折断的铁戟沉埋在沙里还没有锈蚀，我自己拿来磨洗，认出是前朝的遗物。</span></span>
+</p>
+<p class="gw-line has-note" data-li="1">
+<span class="gw-body"><span class="gw-sent" data-say="assets/audio/yunjian/s/02.mp3">东风不与<span class="gw-w ci" data-n="3" tabindex="0"><span class="gl"><span class="gz">周瑜</span><span class="gi">周郎</span></span>周郎</span>便，<span class="gw-w ci" data-n="4" tabindex="0"><span class="gl"><span class="gz">铜雀台</span><span class="gi">铜雀</span></span>铜雀</span>春深锁<span class="gw-w ci" data-n="5" tabindex="0"><span class="gl"><span class="gz">大乔小乔</span><span class="gi">二乔</span></span>二乔</span>。</span>
+<span class="gw-zh">如果东风不给周瑜方便，铜雀台深处恐怕就要锁住二乔了。</span></span>
+</p>
+</div>
+</section>
+<footer>
+<span>原文来源：统编版八年级上册 × 古诗文（第26课）</span>
+<span>朗读：男声 云健</span>
+<span>本页可直接打印 / 存为 PDF</span>
+<span class="build">更新于 2026-12-01 20:10</span>
+</footer>
+</div>
+<div class="gwc" id="gwc" role="dialog" aria-live="polite" aria-hidden="true">
+<button class="x" type="button" id="gwcClose" aria-label="关闭">×</button>
+<div id="gwcBody"></div>
+</div>
+<script>window.GWDOC = {"title":"assets/audio/yunjian/title.mp3","lines":[{"s":"assets/audio/yunjian/s/01.mp3","z":"assets/audio/yunjian/z/01.mp3","c":["assets/audio/yunjian/c/01-1.mp3","assets/audio/yunjian/c/01-2.mp3","assets/audio/yunjian/c/01-3.mp3"]},{"s":"assets/audio/yunjian/s/02.mp3","z":"assets/audio/yunjian/z/02.mp3","c":["assets/audio/yunjian/c/02-1.mp3","assets/audio/yunjian/c/02-2.mp3","assets/audio/yunjian/c/02-3.mp3"]}],"notes":[{"w":"戟","pinyin":"jǐ","type":"ci","gloss":"兵器","use":"","read":"戟，古代的一种兵器。","audio":"assets/audio/yunjian/c/01-1.mp3"},{"w":"销","pinyin":"xiāo","type":"ci","gloss":"锈蚀","use":"","read":"销，锈蚀。","audio":"assets/audio/yunjian/c/01-2.mp3"},{"w":"将","pinyin":"jiāng","type":"ci","gloss":"拿来","use":"","read":"将，拿来。","audio":"assets/audio/yunjian/c/01-3.mp3"},{"w":"周郎","pinyin":"zhōu láng","type":"ci","gloss":"周瑜","use":"","read":"周郎，指周瑜。","audio":"assets/audio/yunjian/c/02-1.mp3"},{"w":"铜雀","pinyin":"tóng què","type":"ci","gloss":"铜雀台","use":"曹操所建的台","read":"铜雀，铜雀台，曹操所建。","audio":"assets/audio/yunjian/c/02-2.mp3"},{"w":"二乔","pinyin":"èr qiáo","type":"ci","gloss":"大乔小乔","use":"孙策、周瑜的妻子","read":"二乔，大乔和小乔。","audio":"assets/audio/yunjian/c/02-3.mp3"}],"gap":0.45};</script>
+<script src="../assets/guwen.js"></script>
+</body>
+</html>

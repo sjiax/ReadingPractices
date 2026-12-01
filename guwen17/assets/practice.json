@@ -1,0 +1,44 @@
+{
+ "no": 17,
+ "titleEn": "［唐］李贺 · 《诗词五首》 · 三",
+ "titleZh": "雁门太守行",
+ "lead": "写边塞战争的名篇。黑云、甲光、角声、燕脂，色彩浓烈；末句“提携玉龙为君死”写将士报国之心。",
+ "student": "guwen",
+ "studentZh": "古诗文",
+ "gradeZh": "八年级",
+ "unit": 0,
+ "unitLabel": "第26课",
+ "part": 17,
+ "sectionLabel": "",
+ "chips": [
+  "1 段 · 4 句",
+  "7 条词注",
+  "朗读 男声 云健"
+ ],
+ "stats": {
+  "words": 56,
+  "paragraphs": 1,
+  "sentences": 4,
+  "vocab": 7,
+  "phrases": 0,
+  "questions": 0
+ },
+ "clips": [
+  "./guwen17/assets/audio/yunjian/title.mp3",
+  "./guwen17/assets/audio/yunjian/s/01.mp3",
+  "./guwen17/assets/audio/yunjian/c/01-1.mp3",
+  "./guwen17/assets/audio/yunjian/c/01-2.mp3",
+  "./guwen17/assets/audio/yunjian/z/01.mp3",
+  "./guwen17/assets/audio/yunjian/s/02.mp3",
+  "./guwen17/assets/audio/yunjian/c/02-1.mp3",
+  "./guwen17/assets/audio/yunjian/z/02.mp3",
+  "./guwen17/assets/audio/yunjian/s/03.mp3",
+  "./guwen17/assets/audio/yunjian/c/03-1.mp3",
+  "./guwen17/assets/audio/yunjian/c/03-2.mp3",
+  "./guwen17/assets/audio/yunjian/z/03.mp3",
+  "./guwen17/assets/audio/yunjian/s/04.mp3",
+  "./guwen17/assets/audio/yunjian/c/04-1.mp3",
+  "./guwen17/assets/audio/yunjian/c/04-2.mp3",
+  "./guwen17/assets/audio/yunjian/z/04.mp3"
+ ]
+}

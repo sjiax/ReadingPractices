@@ -1,0 +1,43 @@
+{
+ "no": 7,
+ "titleEn": "［唐］崔颢 · 《唐诗五首》 · 二",
+ "titleZh": "黄鹤楼",
+ "lead": "登楼吊古、望江思乡的名篇。前四句写仙人黄鹤的传说，后四句写登楼所见与日暮乡愁。",
+ "student": "guwen",
+ "studentZh": "古诗文",
+ "gradeZh": "八年级",
+ "unit": 0,
+ "unitLabel": "第14课",
+ "part": 7,
+ "sectionLabel": "",
+ "chips": [
+  "1 段 · 4 句",
+  "6 条词注",
+  "朗读 男声 云健"
+ ],
+ "stats": {
+  "words": 56,
+  "paragraphs": 1,
+  "sentences": 4,
+  "vocab": 6,
+  "phrases": 0,
+  "questions": 0
+ },
+ "clips": [
+  "./guwen07/assets/audio/yunjian/title.mp3",
+  "./guwen07/assets/audio/yunjian/s/01.mp3",
+  "./guwen07/assets/audio/yunjian/c/01-1.mp3",
+  "./guwen07/assets/audio/yunjian/z/01.mp3",
+  "./guwen07/assets/audio/yunjian/s/02.mp3",
+  "./guwen07/assets/audio/yunjian/c/02-1.mp3",
+  "./guwen07/assets/audio/yunjian/z/02.mp3",
+  "./guwen07/assets/audio/yunjian/s/03.mp3",
+  "./guwen07/assets/audio/yunjian/c/03-1.mp3",
+  "./guwen07/assets/audio/yunjian/c/03-2.mp3",
+  "./guwen07/assets/audio/yunjian/c/03-3.mp3",
+  "./guwen07/assets/audio/yunjian/z/03.mp3",
+  "./guwen07/assets/audio/yunjian/s/04.mp3",
+  "./guwen07/assets/audio/yunjian/c/04-1.mp3",
+  "./guwen07/assets/audio/yunjian/z/04.mp3"
+ ]
+}

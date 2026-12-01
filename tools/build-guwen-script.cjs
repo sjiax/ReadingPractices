@@ -36,7 +36,7 @@ d.notes.forEach((n, i) => {
   ['w', 'pinyin', 'type', 'gloss', 'read'].forEach((f) => {
     if (!n[f]) errors.push(`词条「${n.w || i}」缺少 ${f}`);
   });
-  if (!['gu', 'tong', 'huo'].includes(n.type)) errors.push(`词条「${n.w}」type 非法：${n.type}`);
+  if (!['gu', 'tong', 'huo', 'ci'].includes(n.type)) errors.push(`词条「${n.w}」type 非法：${n.type}`);
 });
 if (errors.length) {
   console.error('数据校验失败：\n' + errors.join('\n'));
@@ -44,7 +44,7 @@ if (errors.length) {
 }
 
 // ---------- 统计 ----------
-const TYPE = { gu: '古今异义', tong: '通假字', huo: '词类活用' };
+const TYPE = { gu: '古今异义', tong: '通假字', huo: '词类活用', ci: '词义' };
 const hanzi = (s) => (String(s).match(/[\u4e00-\u9fff]/g) || []).length;
 const spoken = [];
 const titleText = `${d.title}。${d.dynasty}，${d.author}。`;

@@ -211,8 +211,8 @@
   });
 
   // ---------- 词条卡 ----------
-  var TYPE_LABEL = { gu: '古今异义', tong: '通假字', huo: '词类活用' };
-  var TYPE_CLASS = { gu: 'tag-gu', tong: 'tag-tong', huo: 'tag-huo' };
+  var TYPE_LABEL = { gu: '古今异义', tong: '通假字', huo: '词类活用', ci: '词义' };
+  var TYPE_CLASS = { gu: 'tag-gu', tong: 'tag-tong', huo: 'tag-huo', ci: 'tag-ci' };
   var activeWord = null;
 
   function showCard(idx, el) {

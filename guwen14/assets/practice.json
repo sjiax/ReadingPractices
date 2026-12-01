@@ -1,0 +1,45 @@
+{
+ "no": 14,
+ "titleEn": "［三国魏］曹植 · 课外古诗词诵读",
+ "titleZh": "梁甫行",
+ "lead": "写边海百姓的苦难。八方气候不同，海边百姓寄身草野，妻子儿女如禽兽，狐兔在屋中穿行，读来沉痛。",
+ "student": "guwen",
+ "studentZh": "古诗文",
+ "gradeZh": "八年级",
+ "unit": 0,
+ "unitLabel": "第14课后",
+ "part": 14,
+ "sectionLabel": "",
+ "chips": [
+  "1 段 · 4 句",
+  "8 条词注",
+  "朗读 男声 云健"
+ ],
+ "stats": {
+  "words": 40,
+  "paragraphs": 1,
+  "sentences": 4,
+  "vocab": 8,
+  "phrases": 0,
+  "questions": 0
+ },
+ "clips": [
+  "./guwen14/assets/audio/yunjian/title.mp3",
+  "./guwen14/assets/audio/yunjian/s/01.mp3",
+  "./guwen14/assets/audio/yunjian/c/01-1.mp3",
+  "./guwen14/assets/audio/yunjian/z/01.mp3",
+  "./guwen14/assets/audio/yunjian/s/02.mp3",
+  "./guwen14/assets/audio/yunjian/c/02-1.mp3",
+  "./guwen14/assets/audio/yunjian/c/02-2.mp3",
+  "./guwen14/assets/audio/yunjian/z/02.mp3",
+  "./guwen14/assets/audio/yunjian/s/03.mp3",
+  "./guwen14/assets/audio/yunjian/c/03-1.mp3",
+  "./guwen14/assets/audio/yunjian/c/03-2.mp3",
+  "./guwen14/assets/audio/yunjian/c/03-3.mp3",
+  "./guwen14/assets/audio/yunjian/z/03.mp3",
+  "./guwen14/assets/audio/yunjian/s/04.mp3",
+  "./guwen14/assets/audio/yunjian/c/04-1.mp3",
+  "./guwen14/assets/audio/yunjian/c/04-2.mp3",
+  "./guwen14/assets/audio/yunjian/z/04.mp3"
+ ]
+}

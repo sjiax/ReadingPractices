@@ -1,0 +1,39 @@
+{
+ "no": 18,
+ "titleEn": "［唐］杜牧 · 《诗词五首》 · 四",
+ "titleZh": "赤壁",
+ "lead": "咏史诗。由一支折戟引出前朝旧事，后两句以“东风”与“二乔”翻出新意，感慨周瑜的成功也有偶然。",
+ "student": "guwen",
+ "studentZh": "古诗文",
+ "gradeZh": "八年级",
+ "unit": 0,
+ "unitLabel": "第26课",
+ "part": 18,
+ "sectionLabel": "",
+ "chips": [
+  "1 段 · 2 句",
+  "6 条词注",
+  "朗读 男声 云健"
+ ],
+ "stats": {
+  "words": 28,
+  "paragraphs": 1,
+  "sentences": 2,
+  "vocab": 6,
+  "phrases": 0,
+  "questions": 0
+ },
+ "clips": [
+  "./guwen18/assets/audio/yunjian/title.mp3",
+  "./guwen18/assets/audio/yunjian/s/01.mp3",
+  "./guwen18/assets/audio/yunjian/c/01-1.mp3",
+  "./guwen18/assets/audio/yunjian/c/01-2.mp3",
+  "./guwen18/assets/audio/yunjian/c/01-3.mp3",
+  "./guwen18/assets/audio/yunjian/z/01.mp3",
+  "./guwen18/assets/audio/yunjian/s/02.mp3",
+  "./guwen18/assets/audio/yunjian/c/02-1.mp3",
+  "./guwen18/assets/audio/yunjian/c/02-2.mp3",
+  "./guwen18/assets/audio/yunjian/c/02-3.mp3",
+  "./guwen18/assets/audio/yunjian/z/02.mp3"
+ ]
+}

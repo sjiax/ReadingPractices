@@ -1,0 +1,44 @@
+{
+ "no": 13,
+ "titleEn": "［东汉末］刘桢 · 课外古诗词诵读",
+ "titleZh": "赠从弟（其二）",
+ "lead": "借松柏喻人。狂风、冰霜都压不倒山上的松树，最后一句点明“松柏有本性”，是勉励堂弟的话。",
+ "student": "guwen",
+ "studentZh": "古诗文",
+ "gradeZh": "八年级",
+ "unit": 0,
+ "unitLabel": "第14课后",
+ "part": 13,
+ "sectionLabel": "",
+ "chips": [
+  "1 段 · 4 句",
+  "7 条词注",
+  "朗读 男声 云健"
+ ],
+ "stats": {
+  "words": 40,
+  "paragraphs": 1,
+  "sentences": 4,
+  "vocab": 7,
+  "phrases": 0,
+  "questions": 0
+ },
+ "clips": [
+  "./guwen13/assets/audio/yunjian/title.mp3",
+  "./guwen13/assets/audio/yunjian/s/01.mp3",
+  "./guwen13/assets/audio/yunjian/c/01-1.mp3",
+  "./guwen13/assets/audio/yunjian/c/01-2.mp3",
+  "./guwen13/assets/audio/yunjian/z/01.mp3",
+  "./guwen13/assets/audio/yunjian/s/02.mp3",
+  "./guwen13/assets/audio/yunjian/c/02-1.mp3",
+  "./guwen13/assets/audio/yunjian/c/02-2.mp3",
+  "./guwen13/assets/audio/yunjian/z/02.mp3",
+  "./guwen13/assets/audio/yunjian/s/03.mp3",
+  "./guwen13/assets/audio/yunjian/c/03-1.mp3",
+  "./guwen13/assets/audio/yunjian/z/03.mp3",
+  "./guwen13/assets/audio/yunjian/s/04.mp3",
+  "./guwen13/assets/audio/yunjian/c/04-1.mp3",
+  "./guwen13/assets/audio/yunjian/c/04-2.mp3",
+  "./guwen13/assets/audio/yunjian/z/04.mp3"
+ ]
+}
