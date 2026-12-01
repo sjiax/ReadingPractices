@@ -1,5 +1,5 @@
-// 古诗文朗读 · 第 14 篇（统编版八年级上册 第六单元）
-// 音色：晓晓（zh-CN-XiaoxiaoNeural）低沉化（pitch -12%）；古今异义只读古义，通假/活用带类型。
+// 古诗文朗读 · 第 14 篇 · 梁甫行
+// 音色：男声 云健（正常语速）；古今异义只读古义，通假/活用/词义带类型。
 module.exports = {
   "kind": "guwen",
   "no": 14,
@@ -13,7 +13,7 @@ module.exports = {
   "student": "guwen",
   "studentZh": "古诗文",
   "gradeZh": "八年级",
-  "source": "统编版八年级上册 × 古诗文（第14课后）",
+  "source": "统编版八年级上册 第三单元 课外古诗词诵读",
   "audios": [
     {
       "key": "yunjian",

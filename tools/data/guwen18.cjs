@@ -13,7 +13,7 @@ module.exports = {
   "student": "guwen",
   "studentZh": "古诗文",
   "gradeZh": "八年级",
-  "source": "统编版八年级上册 × 古诗文（第26课）",
+  "source": "统编版八年级上册 第六单元 第26课《诗词五首》",
   "audios": [
     {
       "key": "yunjian",
