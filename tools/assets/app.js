@@ -20,7 +20,7 @@
     var nav = document.getElementById('pagenav');
     if (!nav) return;
     var toggle = nav.querySelector('.pn-toggle');
-    var links = Array.prototype.slice.call(nav.querySelectorAll('.pn-list a'));
+    var links = Array.prototype.slice.call(nav.querySelectorAll('.pn-list a[data-sec]'));
     var secs = links.map(function (a) { return document.getElementById(a.getAttribute('data-sec')); }).filter(Boolean);
 
     function setOpen(open) {
@@ -52,6 +52,15 @@
         try { history.replaceState(null, '', a.getAttribute('href')); } catch (err) { /* ignore */ }
       });
     });
+
+    var topBtn = nav.querySelector('.pn-top');
+    if (topBtn) {
+      topBtn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        setOpen(false);
+        try { history.replaceState(null, '', location.pathname + location.search); } catch (err) { /* ignore */ }
+      });
+    }
 
     // 滚动时高亮“当前所在区块”
     function spy() {

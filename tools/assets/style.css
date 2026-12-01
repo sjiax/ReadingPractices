@@ -262,6 +262,24 @@ footer .build::before { content: "· "; }
 .pn-list a:hover { background: var(--navy-soft); color: var(--navy); }
 .pn-list a.on { background: var(--navy-soft); color: var(--navy); font-weight: 700; }
 
+.pn-list .pn-edge-top { border-bottom: 1px solid var(--line); margin-bottom: 5px; padding-bottom: 5px; }
+.pn-list .pn-edge-bottom { border-top: 1px solid var(--line); margin-top: 5px; padding-top: 5px; }
+.pn-list .pn-back { color: var(--navy); font-weight: 600; }
+.pn-list .pn-top {
+  display: block;
+  width: 100%;
+  padding: 9px 15px;
+  border: 0;
+  background: none;
+  color: var(--navy);
+  font: inherit;
+  font-size: 14.5px;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.pn-list .pn-top:hover { background: var(--navy-soft); }
+
 /* 锚点跳转时给吸顶播放条留位置（宽??zoom 下同比例放大，配??scrollIntoView 用） */
 section { scroll-margin-top: 112px; }
 
@@ -464,7 +482,7 @@ h2 small {
   font-family: var(--f-zh);
   font-size: 12.5px;
   line-height: 1.15;
-  color: #6d5518;
+  color: #945c00;
   border-bottom: 1.5px solid #d8b45e;
   padding-bottom: 1px;
 }
@@ -473,7 +491,7 @@ h2 small {
   font-family: var(--f-en);
   font-size: 11px;
   line-height: 1.15;
-  color: #8a7440;
+  color: #9c6c00;
   margin-top: 1px;
 }
 
@@ -492,14 +510,14 @@ h2 small {
   font-family: "KaiTi", "STKaiti", "Kaiti SC", "PingFang SC", serif;
   font-size: 13.5px;
   line-height: 1.25;
-  color: #14603f;
+  color: #0a7a4d;
 }
 
 .tx-row .pnh .pe {
   font-family: var(--f-en);
   font-size: 11px;
   line-height: 1.25;
-  color: #3f7f66;
+  color: #137a50;
 }
 
 /* 有短语注的行，上方留出注的高度（和只有生词注的行一样高） */
@@ -540,7 +558,7 @@ h2 small {
 
 /* 双击/逐句播放时整句 span 显示金底（和生词的黄底同一色系），上下留 2px */
 .tx-flowp .sent.playing {
-  background: #fff8e0;
+  background: #ffe19a;
   padding: 2px 0;
   border-radius: 5px;
   -webkit-box-decoration-break: clone;
@@ -590,7 +608,7 @@ h2 small {
   font-size: 14px;
   font-weight: 400;
   line-height: 1.15;
-  color: #6d5518;
+  color: #945c00;
   width: max-content;
   max-width: 100%;
   margin-left: auto;
@@ -602,7 +620,7 @@ h2 small {
   font-size: 12px;
   font-weight: 400;
   line-height: 1.15;
-  color: #8a7440;
+  color: #9c6c00;
   margin-top: -1px;
   width: max-content;
   max-width: 100%;
@@ -645,7 +663,7 @@ h2 small {
   font-size: 15px;
   font-weight: 400;
   line-height: 1.25;
-  color: #14603f;
+  color: #0a7a4d;
 }
 
 .tx-flowp .pnh .pe {
@@ -653,7 +671,7 @@ h2 small {
   font-size: 12px;
   font-weight: 400;
   line-height: 1.25;
-  color: #3f7f66;
+  color: #137a50;
   margin-top: -1px;
 }
 
@@ -1223,7 +1241,7 @@ footer {
   header.top { padding: 30px 0 18px; }
   .pn-toggle { padding: 10px 7px 10px 9px; font-size: 13px; }
   .pn-list { min-width: 124px; }
-  .pn-list a { padding: 8px 12px; font-size: 14px; }
+  .pn-list a, .pn-list .pn-top { padding: 8px 12px; font-size: 14px; }
   section { scroll-margin-top: 96px; }
   .s { grid-template-columns: 30px 1fr auto; column-gap: 8px; padding-right: 4px; }
   .s .play { width: 30px; height: 30px; }
