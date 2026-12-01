@@ -16,6 +16,22 @@ const esc = (s) => String(s == null ? '' : s)
 
 const strip = (s) => String(s).replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
 
+// 找这一篇的整篇朗读音频：英文篇在 assets/audio/ava/full.mp3，古文篇在 assets/audio/yunjian/full.mp3
+function findFullAudio(dir) {
+  const base = path.join(dir, 'assets', 'audio');
+  if (!fs.existsSync(base)) return '';
+  const keys = fs.readdirSync(base, { withFileTypes: true })
+    .filter((e) => e.isDirectory()).map((e) => e.name);
+  const rank = (k) => (k === 'ava' ? 0 : k === 'yunjian' ? 1 : 9);
+  keys.sort((a, b) => rank(a) - rank(b));
+  for (const k of keys) {
+    if (fs.existsSync(path.join(base, k, 'full.mp3'))) {
+      return './' + encodeURIComponent(path.basename(dir)) + '/assets/audio/' + k + '/full.mp3';
+    }
+  }
+  return '';
+}
+
 // 构建时间戳（固定按北京时间），写在页脚，方便判断线上是不是最新一版
 function stamp() {
   const t = new Date(Date.now() + 8 * 3600 * 1000);
@@ -46,6 +62,7 @@ function loadPractice(dir) {
     };
   }
   meta.dir = path.basename(dir);
+  meta.audio = findFullAudio(dir);
   return meta;
 }
 
@@ -80,7 +97,9 @@ function cardHtml(it) {
     : '';
   const chips = (it.chips || []).map((c) => `<span class="tag">${esc(c)}</span>`).join('');
   return `
+      <div class="cardwrap">
       <a class="card" href="./${encodeURIComponent(it.dir)}/index.html"
+        data-dir="${esc(it.dir)}" data-audio="${esc(it.audio || '')}"
         data-no="${Number(it.no) || 0}" data-unit="${Number(it.unit) || 0}" data-part="${Number(it.part) || 0}">
         <span class="no">${no}</span>
         <span class="body">
@@ -89,7 +108,10 @@ function cardHtml(it) {
           <span class="metas">${unit}${chips}</span>
         </span>
         <span class="go" aria-hidden="true">开始学习 →</span>
-      </a>`;
+      </a>
+      <button class="pick" type="button" data-dir="${esc(it.dir)}" aria-pressed="false"
+        aria-label="加入循环播放：${esc(it.titleZh || it.titleEn)}" title="加入循环播放"><span class="pick-ico">＋</span></button>
+      </div>`;
 }
 
 const tabId = (g) => 'tab-' + g.key;
@@ -214,6 +236,40 @@ const page = `<!doctype html>
   }
   .go { font-family: var(--f-ui); font-size: 14.5px; font-weight: 600; color: var(--navy); white-space: nowrap; }
   .card:hover .go { text-decoration: underline; }
+  /* 卡片右上角：加入循环播放 */
+  .cardwrap { position: relative; }
+  .card { padding-right: 66px; }
+  .pick {
+    position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
+    width: 38px; height: 38px; padding: 0; border-radius: 50%;
+    border: 1.5px solid #c9d4e2; background: #fff; color: var(--navy);
+    font-family: var(--f-ui); font-size: 15px; font-weight: 700; line-height: 1;
+    display: grid; place-items: center; cursor: pointer;
+    transition: background .15s, color .15s, border-color .15s;
+  }
+  .pick:hover { border-color: var(--navy); background: #f2f7fc; }
+  .pick[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+  /* 底部循环播放条 */
+  .pl {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 80;
+    display: flex; align-items: center; gap: 10px;
+    max-width: 940px; margin: 0 auto; padding: 10px 14px;
+    background: rgba(255, 255, 255, .98); border: 1px solid var(--line); border-bottom: 0;
+    border-radius: 14px 14px 0 0; box-shadow: 0 -8px 28px rgba(20, 38, 58, .14);
+    font-family: var(--f-ui);
+  }
+  .pl[hidden] { display: none; }
+  .pl-btn {
+    width: 40px; height: 40px; padding: 0; border-radius: 50%;
+    border: 1px solid var(--line); background: #fff; color: var(--navy);
+    font-size: 15px; cursor: pointer; display: grid; place-items: center; flex: none;
+  }
+  .pl-btn:hover { background: #f2f7fc; }
+  .pl-main { width: 46px; height: 46px; background: var(--navy); border-color: var(--navy); color: #fff; font-size: 16px; }
+  .pl-info { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3; }
+  .pl-info b { font-size: 15px; color: #10151b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pl-info span { font-size: 12.5px; color: var(--muted); }
+  body.pl-open { padding-bottom: 96px; }
   footer {
     margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
     font-family: var(--f-ui); font-size: 13.5px; color: #5c6875; display: flex; flex-wrap: wrap; gap: 6px 16px;
@@ -221,8 +277,16 @@ const page = `<!doctype html>
   .empty { padding: 28px; text-align: center; color: var(--muted); font-family: var(--f-ui); }
   @media (max-width: 720px) {
     body { padding: 0 14px 56px; font-size: 19px; }
-    .card { grid-template-columns: 44px 1fr; gap: 12px; padding: 15px; }
+    .tabs { flex-wrap: wrap; }
+    .tab { font-size: 16px; padding: 8px 9px 10px; gap: 5px; }
+    .tab small { display: none; }
+    .card { grid-template-columns: 44px 1fr; gap: 12px; padding: 15px 56px 15px 15px; }
     .go { grid-column: 2; }
+    .pick { right: 12px; width: 34px; height: 34px; font-size: 14px; }
+    .pl { gap: 8px; padding: 8px 10px; border-radius: 12px 12px 0 0; }
+    .pl-btn { width: 36px; height: 36px; }
+    .pl-main { width: 42px; height: 42px; }
+    body.pl-open { padding-bottom: 88px; }
     h1 { font-size: 31px; }
   }
   /* 宽屏：与篇目页一致，整页放大 1.75 倍（等于把“缩放 175%”固化） */
@@ -245,7 +309,7 @@ const page = `<!doctype html>
     <p class="sub">阅读精读与古诗文朗读学习包</p>
     <p class="lead">英语阅读每篇先看整段原文和 5 道选择题，再逐句对照、点词看音标与构词；古诗文每篇一句一行，原文下面跟译文，行内三色词条，点一下听“原句 → 词条解析 → 译文”。所有音频都是本地文件，断网也能用。</p>
     <div class="metaRow">
-      <p class="stats">共 ${items.length} 篇 · ${groups.map((g) => `${g.name} ${g.items.length} 篇`).join(' · ')} · 约 ${totalWords} 词原文 · ${totalQuestions} 道题</p>
+      <p class="stats">共 ${items.length} 篇 · ${groups.map((g) => `${g.name} ${g.items.length} 篇`).join(' · ')} · 约 ${totalWords} 词原文 · ${totalQuestions} 道题<br>点卡片右侧的 ＋ 加入循环播放（按加入顺序，只放整篇音频）</p>
       <label class="sort">排序
         <select id="sortMode">
           <option value="unit">按单元</option>
@@ -264,6 +328,14 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
     <span style="color:#7d8794">更新于 ${stamp()}</span>
   </footer>
 </div>
+<div class="pl" id="pl" hidden>
+  <button class="pl-btn" id="plPrev" type="button" aria-label="上一首">⏮</button>
+  <button class="pl-btn pl-main" id="plToggle" type="button" aria-label="播放 / 暂停"><span id="plIcon">▶</span></button>
+  <button class="pl-btn" id="plNext" type="button" aria-label="下一首">⏭</button>
+  <div class="pl-info"><b id="plTitle">—</b><span id="plMeta"></span></div>
+  <button class="pl-btn" id="plClear" type="button" aria-label="清空播放列表">✕</button>
+</div>
+<audio id="plAudio" preload="none"></audio>
 <script>
 (function () {
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
@@ -297,8 +369,10 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
   var sortSel = document.getElementById('sortMode');
   function sortCards(mode) {
     document.querySelectorAll('.panel .list').forEach(function (list) {
-      var cards = Array.prototype.slice.call(list.querySelectorAll('.card'));
-      cards.sort(function (a, b) {
+      var wraps = Array.prototype.slice.call(list.querySelectorAll('.cardwrap'));
+      function cardOf(w) { return w.querySelector('.card'); }
+      wraps.sort(function (wa, wb) {
+        var a = cardOf(wa), b = cardOf(wb);
         if (mode === 'unit') {
           var ua = Number(a.getAttribute('data-unit')) || 9999;
           var ub = Number(b.getAttribute('data-unit')) || 9999;
@@ -309,7 +383,7 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
         }
         return (Number(a.getAttribute('data-no')) || 0) - (Number(b.getAttribute('data-no')) || 0);
       });
-      cards.forEach(function (c) { list.appendChild(c); });
+      wraps.forEach(function (w) { list.appendChild(w); });
     });
   }
   if (sortSel) {
@@ -323,6 +397,101 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
       try { localStorage.setItem('rp.catalogSort', sortSel.value); } catch (err) { /* ignore */ }
     });
   }
+
+  // ---------- 循环播放（只放整篇音频，不显示原文） ----------
+  var PL_KEY = 'rp.playlist.v1';
+  var plMap = {};
+  var plItems = [];
+  var plIdx = 0;
+  var plAudio = document.getElementById('plAudio');
+  var plBar = document.getElementById('pl');
+  var plTitleEl = document.getElementById('plTitle');
+  var plMetaEl = document.getElementById('plMeta');
+  var plIconEl = document.getElementById('plIcon');
+  var pickBtns = Array.prototype.slice.call(document.querySelectorAll('.pick'));
+
+  Array.prototype.forEach.call(document.querySelectorAll('.card'), function (c) {
+    var dir = c.getAttribute('data-dir');
+    if (!dir) return;
+    var zh = c.querySelector('.zh');
+    plMap[dir] = { audio: c.getAttribute('data-audio') || '', title: zh ? zh.textContent : dir };
+  });
+
+  function plSave() {
+    try { localStorage.setItem(PL_KEY, JSON.stringify({ items: plItems, idx: plIdx })); } catch (e) { /* ignore */ }
+  }
+  function plLoad() {
+    try {
+      var o = JSON.parse(localStorage.getItem(PL_KEY) || '{}');
+      if (!o || !Array.isArray(o.items)) return;
+      plItems = o.items.filter(function (d) { return plMap[d] && plMap[d].audio; });
+      plIdx = Math.max(0, Math.min(Number(o.idx) || 0, Math.max(0, plItems.length - 1)));
+    } catch (e) { /* ignore */ }
+  }
+  function plRender() {
+    pickBtns.forEach(function (b) {
+      var i = plItems.indexOf(b.getAttribute('data-dir'));
+      b.setAttribute('aria-pressed', i >= 0 ? 'true' : 'false');
+      b.querySelector('.pick-ico').textContent = i >= 0 ? String(i + 1) : '＋';
+    });
+    var has = plItems.length > 0;
+    plBar.hidden = !has;
+    document.body.classList.toggle('pl-open', has);
+    if (!has) return;
+    var cur = plMap[plItems[plIdx]] || {};
+    plTitleEl.textContent = cur.title || '';
+    plMetaEl.textContent = (plIdx + 1) + ' / ' + plItems.length + ' · 循环播放';
+    plIconEl.textContent = plAudio.paused ? '▶' : '❚❚';
+  }
+  function plPlay(i) {
+    if (!plItems.length) return;
+    plIdx = ((i % plItems.length) + plItems.length) % plItems.length;
+    var it = plMap[plItems[plIdx]];
+    if (!it || !it.audio) return;
+    plAudio.src = it.audio;
+    plAudio.play().catch(function () { /* 用户手势之外可能被拦，忽略 */ });
+    plSave();
+    plRender();
+  }
+  pickBtns.forEach(function (b) {
+    b.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      var dir = b.getAttribute('data-dir');
+      var i = plItems.indexOf(dir);
+      if (i >= 0) {
+        plItems.splice(i, 1);
+        if (plIdx > i) plIdx -= 1;
+        if (plIdx >= plItems.length) plIdx = 0;
+      } else {
+        plItems.push(dir);
+      }
+      plSave();
+      plRender();
+    });
+  });
+  document.getElementById('plToggle').addEventListener('click', function () {
+    if (!plItems.length) return;
+    if (!plAudio.src) { plPlay(plIdx); return; }
+    if (plAudio.paused) plAudio.play().catch(function () { /* ignore */ });
+    else plAudio.pause();
+    plRender();
+  });
+  document.getElementById('plPrev').addEventListener('click', function () { plPlay(plIdx - 1); });
+  document.getElementById('plNext').addEventListener('click', function () { plPlay(plIdx + 1); });
+  document.getElementById('plClear').addEventListener('click', function () {
+    plItems = [];
+    plIdx = 0;
+    plAudio.pause();
+    plAudio.removeAttribute('src');
+    plSave();
+    plRender();
+  });
+  plAudio.addEventListener('ended', function () { plPlay(plIdx + 1); });
+  plAudio.addEventListener('play', plRender);
+  plAudio.addEventListener('pause', plRender);
+  plLoad();
+  plRender();
 })();
 </script>
 </body>
