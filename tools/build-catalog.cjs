@@ -248,28 +248,29 @@ const page = `<!doctype html>
     display: grid; place-items: center; cursor: pointer;
     transition: background .15s, color .15s, border-color .15s;
   }
-  .pick:hover { border-color: var(--navy); background: #f2f7fc; }
-  .pick[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
-  /* 底部循环播放条 */
+  .pick:hover { border-color: #e2522c; background: #fff2ec; }
+  .pick[aria-pressed="true"] { background: #e2522c; border-color: #e2522c; color: #fff; }
+  /* 底部循环播放条（橙色系，内容居中） */
   .pl {
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 80;
-    display: flex; align-items: center; gap: 10px;
+    display: flex; align-items: center; justify-content: center; gap: 10px;
     max-width: 940px; margin: 0 auto; padding: 10px 14px;
-    background: rgba(255, 255, 255, .98); border: 1px solid var(--line); border-bottom: 0;
-    border-radius: 14px 14px 0 0; box-shadow: 0 -8px 28px rgba(20, 38, 58, .14);
+    background: #fff8f4; border: 1px solid #f0c9b8; border-bottom: 0;
+    border-radius: 14px 14px 0 0; box-shadow: 0 -8px 28px rgba(190, 70, 30, .16);
     font-family: var(--f-ui);
   }
   .pl[hidden] { display: none; }
   .pl-btn {
     width: 40px; height: 40px; padding: 0; border-radius: 50%;
-    border: 1px solid var(--line); background: #fff; color: var(--navy);
+    border: 1px solid #f0c9b8; background: #fff; color: #c4471f;
     font-size: 15px; cursor: pointer; display: grid; place-items: center; flex: none;
   }
-  .pl-btn:hover { background: #f2f7fc; }
-  .pl-main { width: 46px; height: 46px; background: var(--navy); border-color: var(--navy); color: #fff; font-size: 16px; }
-  .pl-info { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3; }
-  .pl-info b { font-size: 15px; color: #10151b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .pl-info span { font-size: 12.5px; color: var(--muted); }
+  .pl-btn:hover { background: #ffece3; border-color: #e2a48c; }
+  .pl-main { width: 46px; height: 46px; background: #e2522c; border-color: #e2522c; color: #fff; font-size: 16px; }
+  .pl-main:hover { background: #c9451f; border-color: #c9451f; }
+  .pl-info { flex: 0 1 auto; min-width: 0; max-width: 60%; display: flex; flex-direction: column; line-height: 1.3; text-align: center; }
+  .pl-info b { font-size: 15px; color: #5a2410; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pl-info span { font-size: 12.5px; color: #a2604a; }
   body.pl-open { padding-bottom: 96px; }
   footer {
     margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
