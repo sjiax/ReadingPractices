@@ -148,7 +148,7 @@ const page = `<!doctype html>
   :root {
     --ink: #15191f; --ink-2: #26303b; --muted: #4f5b68;
     --line: #d9dee6; --line-soft: #e8ecf2;
-    --navy: #123c60; --gold: #8a5600;
+    --navy: #1667d2; --gold: #8a5600;
     --f-en: Georgia, "Iowan Old Style", "Times New Roman", serif;
     --f-zh: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans SC", system-ui, sans-serif;
     --f-ui: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", "Microsoft YaHei", sans-serif;
