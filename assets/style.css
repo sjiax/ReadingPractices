@@ -955,8 +955,20 @@ summary {
 }
 
 summary::-webkit-details-marker { display: none; }
-summary::before { content: "??"; }
-details[open] summary::before { content: "??"; }
+/* 用 CSS 画三角，不依赖字形（原来是两个字符，早前被 PowerShell 存坏成了 ??） */
+summary::before {
+  content: "";
+  display: inline-block;
+  width: 0;
+  height: 0;
+  border-left: 5px solid currentColor;
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+  margin-right: 7px;
+  vertical-align: 2px;
+  transition: transform .15s;
+}
+details[open] summary::before { transform: rotate(90deg); }
 
 .ans { font-family: var(--f-ui); font-weight: 700; color: var(--green); margin: 10px 0 6px; font-size: 17px; }
 .ev { font-size: 18px; color: #1a2029; background: var(--green-soft); padding: 11px 13px; border-radius: 8px; margin: 0 0 8px; }

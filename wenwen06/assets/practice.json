@@ -1,0 +1,182 @@
+{
+ "no": 6,
+ "titleEn": "Mixed Age Classrooms",
+ "titleZh": "混龄课堂：按能力，不按年龄",
+ "lead": "讲一位五年级数学老师 Jenny 遇到的难题：同一个班里，学生水平从二年级到八年级都有。她改用「混龄课堂」——年龄不同但按能力分组，各人按自己的节奏学。全文 16 句、5 段，说明文，按「问题 → 历史 → 做法 → 好处 → 挑战」推进，适合练「找段落主旨、按题干定位」。原文里的中文夹注（方法、代数）已移到生词卡。原卷未给答案，本页答案为依据原文推断，仅供参考。",
+ "student": "wenwen",
+ "studentZh": "文文",
+ "gradeZh": "中职三年级",
+ "unit": 0,
+ "unitLabel": "",
+ "part": 0,
+ "sectionLabel": "",
+ "chips": [
+  "原文 304 词",
+  "5 段 · 16 句",
+  "42 个生词",
+  "17 个短语",
+  "5 道题"
+ ],
+ "stats": {
+  "words": 304,
+  "paragraphs": 5,
+  "sentences": 16,
+  "vocab": 42,
+  "phrases": 17,
+  "questions": 5
+ },
+ "paragraphs": [
+  "As a fifth grade math teacher, Jenny met a problem in teaching. She noticed that some students entered her classroom at the second grade level, some were already at the eighth grade level, and then there were others in between. That is why Jenny began to take a more individualized teaching approach—mixed age classrooms.",
+  "Often found in non-traditional schools, mixed age classrooms were popular until the mid-19th century, when they were replaced by an age-centered, single-grade system. However, many schools turned to mixed age education again in the 1990s, arguing that it was more child-centered and suited students' development.",
+  "In mixed age classrooms, students of different ages may be in a single class together, but they are grouped by ability in different subjects. In this way, students receive education based on what they know and what they're ready to learn next. Every child moves forward at their own pace and is not limited by their age. For example, 9- to 11-year-old children who are very good at math are given the chance to learn algebra, a subject which is not taught until the eighth grade, when students are 12 or 13.",
+  "Studies have shown that mixed age classrooms are as effective as single-grade schooling in terms of learning achievements but better in terms of social skills. That is because students are learning how to work and play with others of different ages. Older children often take on a leadership role and help guide their classmates. That can be beneficial to their social skills.",
+  "However, mixed age education also brings some challenges, especially to teachers. Teaching can be more difficult because mixed age classes tend to be larger and teachers are required to make sure that students are in the right groups. Applying such an approach to standardized learning can be difficult, though not impossible."
+ ],
+ "questions": [
+  {
+   "q": "Jenny's problem in teaching was that her students ______.",
+   "qZh": "Jenny 在教学上的难题是，她的学生 ______。",
+   "options": [
+    {
+     "k": "A",
+     "t": "came from different grades",
+     "tZh": "来自不同的年级。"
+    },
+    {
+     "k": "B",
+     "t": "were at different learning levels",
+     "tZh": "处在不同的学习水平。"
+    },
+    {
+     "k": "C",
+     "t": "often went to wrong classrooms",
+     "tZh": "常常走错教室。"
+    },
+    {
+     "k": "D",
+     "t": "preferred to be in the eighth grade",
+     "tZh": "更喜欢待在八年级。"
+    }
+   ],
+   "answer": "B",
+   "evidence": "She noticed that some students entered her classroom at the second grade level, some were already at the eighth grade level, and then there were others in between.",
+   "evidenceZh": "细节题：原句说的是“有的学生以二年级的水平进她的教室，有的已经是八年级水平，还有人在两者之间”——是学习水平不同，不是来自不同年级（A）；C、D 原文完全没有。"
+  },
+  {
+   "q": "In the 1990s, many schools returned to mixed age education to ______.",
+   "qZh": "20 世纪 90 年代，许多学校重新采用混龄教育是为了 ______。",
+   "options": [
+    {
+     "k": "A",
+     "t": "gain popularity among students",
+     "tZh": "在学生中赢得人气。"
+    },
+    {
+     "k": "B",
+     "t": "follow education policies",
+     "tZh": "遵照教育政策。"
+    },
+    {
+     "k": "C",
+     "t": "meet students' development needs",
+     "tZh": "满足学生发展的需要。"
+    },
+    {
+     "k": "D",
+     "t": "include more students in a class",
+     "tZh": "让更多学生进一个班。"
+    }
+   ],
+   "answer": "C",
+   "evidence": "However, many schools turned to mixed age education again in the 1990s, arguing that it was more child-centered and suited students' development.",
+   "evidenceZh": "细节题：原句给出理由 arguing that it was more child-centered and suited students' development（更以儿童为中心、更适合学生的发展），正是 C；A、B、D 原文都没有依据。"
+  },
+  {
+   "q": "Students in mixed age classrooms are divided according to their ______.",
+   "qZh": "混龄课堂里的学生是按他们的 ______ 来划分的。",
+   "options": [
+    {
+     "k": "A",
+     "t": "interest",
+     "tZh": "兴趣"
+    },
+    {
+     "k": "B",
+     "t": "age",
+     "tZh": "年龄"
+    },
+    {
+     "k": "C",
+     "t": "subjects",
+     "tZh": "科目"
+    },
+    {
+     "k": "D",
+     "t": "abilities",
+     "tZh": "能力"
+    }
+   ],
+   "answer": "D",
+   "evidence": "In mixed age classrooms, students of different ages may be in a single class together, but they are grouped by ability in different subjects.",
+   "evidenceZh": "细节题：原句是 they are grouped by ability（按能力分组），所以选 D。注意 B 是干扰项——混龄班恰恰是按能力、不按年龄分；科目是分组发生的地方，不是分组的依据。"
+  },
+  {
+   "q": "Paragraph 4 mainly tells us that children in mixed age classrooms ______.",
+   "qZh": "第四段主要告诉我们，混龄课堂里的孩子在 ______。",
+   "options": [
+    {
+     "k": "A",
+     "t": "acquire social skills better",
+     "tZh": "社交能力发展得更好。"
+    },
+    {
+     "k": "B",
+     "t": "achieve better learning results",
+     "tZh": "取得更好的学习成绩。"
+    },
+    {
+     "k": "C",
+     "t": "spend more time studying",
+     "tZh": "花更多时间学习。"
+    },
+    {
+     "k": "D",
+     "t": "receive more mental guidance",
+     "tZh": "得到更多心理上的指导。"
+    }
+   ],
+   "answer": "A",
+   "evidence": "Studies have shown that mixed age classrooms are as effective as single-grade schooling in terms of learning achievements but better in terms of social skills.",
+   "evidenceZh": "段落主旨题：第四段第一句就点明“学习成绩一样有效，但社交能力更好”，后面几句都在解释为什么社交能力更好，所以选 A。B 错在“更好”——原文说学习成绩是 as effective as（一样），不是更好；C、D 原文没提。"
+  },
+  {
+   "q": "What is discussed about mixed age education in the last paragraph?",
+   "qZh": "最后一段讨论了混龄教育的什么？",
+   "options": [
+    {
+     "k": "A",
+     "t": "Its future.",
+     "tZh": "它的未来。"
+    },
+    {
+     "k": "B",
+     "t": "Its history.",
+     "tZh": "它的历史。"
+    },
+    {
+     "k": "C",
+     "t": "Its difficulties.",
+     "tZh": "它的困难。"
+    },
+    {
+     "k": "D",
+     "t": "Its standards.",
+     "tZh": "它的标准。"
+    }
+   ],
+   "answer": "C",
+   "evidence": "However, mixed age education also brings some challenges, especially to teachers.",
+   "evidenceZh": "段落主旨题：末段第一句就是 brings some challenges（带来挑战），接着讲班更大、分组更难、难以标准化，都属于 difficulties；历史在第二段（B 错位），A、D 原文没展开。"
+  }
+ ]
+}
