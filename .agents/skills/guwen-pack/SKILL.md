@@ -1,0 +1,121 @@
+---
+name: guwen-pack
+description: 把中学古诗文（文言文、古诗词）做成可直接用的朗读精读网页：一句一行「原文＋译文」、行内三色词条注（古今异义 / 通假字 / 词类活用，注的字体颜色同英文页「重点短语」）、点词弹卡、按「原句 → 词条解析 → 译文」逐句朗读（晓晓低沉女声），整页只保留「原文解析」一个区块，可打印。
+whenToUse: 用户给出古诗文/文言文/古诗词原文，要求做朗读、注释、译文、逐句讲解的网页学习材料时；或要往「中学生古诗文」这个类别里加新篇目时。
+---
+
+# 古诗文朗读学习包（guwen-pack）
+
+一次输出 **一篇一个目录**：`index.html` + `assets/practice.json` + `assets/audio/<音色>/{title,full,s,z,c}/*.mp3`。
+页面只有一个内容区块「原文解析」，其他一律不做（没有选择题、没有逐句对照、没有生词表、没有学习顺序）。
+
+站点层面的约定（目录名、首页 Tab、部署）不写在本技能里，见工作区的 `AGENTS.md`。
+
+## 交付物
+
+```
+<站点根>/
+  assets/style.css            # 全站共用；古文样式由 assets/guwen.css 追加进去（一次即可）
+  assets/guwen.js             # 古文页交互（全站共用一份）
+  guwenNN/                    # 一篇一个目录，NN 是该类别的序号
+    index.html
+    assets/practice.json      # 目录首页用
+    assets/audio/yunjian/
+      title.mp3  full.mp3
+      s/01.mp3 …              # 每句原文
+      z/01.mp3 …              # 每句译文
+      c/01-1.mp3 …            # 每句的词条解析
+```
+
+## 步骤 0 · 安装（每台机器一次）
+
+```powershell
+$tool = "<工具目录>"          # 本项目：<站点根>\tools
+$skill = "<技能目录>"         # 本文件所在目录
+New-Item -ItemType Directory -Force -Path "$tool\data" | Out-Null
+Copy-Item "$skill\scripts\*.cjs" $tool -Force
+Copy-Item "$skill\assets\guwen.js" "<站点根>\assets\" -Force
+Copy-Item "$skill\assets\guwen.css" "$tool\assets\" -Force
+Set-Location $tool; npm install msedge-tts --no-audit --no-fund
+node "$skill\scripts\install-style.cjs" "<站点根>"   # 把 guwen.css 追加到 style.css（已有则跳过）
+```
+
+## 步骤 1 · 写数据 `<工具目录>/data/guwenNN.cjs`
+
+字段与口径见 `references/data-schema.md`，样例见 `examples/guwen-sample.cjs`。要点：
+
+- **切句**：只按 `。？！；` 断，分号另起一行，逗号留在句内；`lines[].text` 拼起来必须等于 `paragraphs[]`（两个构建脚本都会校验）。
+- **译文** `lines[].zh`：教参式直译，一句一译；`lines[].say` 只给 TTS 用（多音字换同音字），页面上永远显示 `text`。
+- **词条** `notes[]`：`type` 三选一 —— `gu` 古今异义（金）/ `tong` 通假字（绿）/ `huo` 词类活用（蓝）。
+  - 只收“古今用法不同”的词；同一词在不同句出现，可以再解释一次。
+  - 每句 0–4 条，一行超过 5 条基本排不开。
+  - `gloss` 是行间注第一行，**越短越好（2–5 字）**；长了解释会压到旁边的注。
+  - `now` 只给词条卡看，**不要写进 `read`**。
+- **词条朗读文本 `read`**（决定音频内容）：
+  - 古今异义：`池，护城河。`（只读古义，不读今义）
+  - 通假字：`畔，通假字，畔通叛，背叛。`
+  - 词类活用：`箕畚，词类活用，名词作状语，用箕畚装。`
+- **音色** `audios[]`：默认 `{ key: 'yunjian', label: '男声 云健', voice: 'zh-CN-YunjianNeural', rate: '0%' }`（正常语速，实测比 -12% 更合适）。要换音色先用 `make-voice-test.cjs` 出一页对比给用户听。
+
+## 步骤 2 · 先出朗读脚本给用户审（**必做**）
+
+```powershell
+node build-guwen-script.cjs .\data\guwenNN.cjs ..\source\古诗文朗读脚本-篇名.md
+```
+
+这个脚本**不产生音频**，只输出每句要读的三段文本（原句 / 词条 / 译文）、全文连读文本和词条总表。
+用户常见的修改意见：词条该收没收、词条太多、译文措辞、多音字读音。**审过再生成音频**，否则重录成本很高。
+
+## 步骤 3 · 生成音频
+
+```powershell
+node build-guwen-audio.cjs .\data\guwenNN.cjs ..\guwenNN
+```
+
+- 每请求新实例、失败重试 10 次、已存在且 >2KB 就跳过，可反复重跑续传。
+- `title.mp3` 读「篇名。朝代，作者。」（例：`得道多助，失道寡助。战国，孟子。`），`full.mp3` 在它后面接着读全文原文。
+- 改了 `read` 或换了音色，**必须删掉对应的 `c/`（或整个 `assets/audio/`）再重跑**，否则旧文件会被跳过。
+- 生成后核对：`s/` 数量 = 句数、`z/` = 句数、`c/` = 词条数，另有 `title.mp3`、`full.mp3`；每个文件 >3KB。
+
+## 步骤 4 · 生成页面
+
+```powershell
+node build-guwen.cjs .\data\guwenNN.cjs ..\guwenNN
+```
+
+输出 `index.html`、`assets/practice.json`，并把 `style.css`、`guwen.js` 刷新到站点根 `assets/`；
+结尾打印 `引用 N 个 | 缺失 0`，有缺失就是音频没生成完。
+
+## 步骤 5 · 排注（重要，别省）
+
+行间注是绝对定位的，同一行 4–6 条时很容易互相压、或者被屏幕边缘裁掉。
+
+```powershell
+node measure-guwen.cjs ..\guwenNN      # 生成 _measure.html，用无头浏览器读 title 里的 JSON
+node auto-nudge.cjs 6                  # 自动量 820/1280 两个宽度，来回微调到 0 重叠
+```
+
+- `auto-nudge.cjs` 会直接改数据里的 `nudge` 并把页面重建成最终状态；跑完再抽查一遍。
+- 行首的词（“天时”“入”“成礼”……）给 `align: 'left'`，行尾给 `align: 'right'`，避免出界。
+- 实在排不开时：缩短 `gloss`、把该句次要的词条删掉、或把一行的注控制在 4 条以内。
+- 判据：`overlaps`、`hitZh`、`hitsPrev`、`off` 四个数组都为空。
+
+## 步骤 6 · 自检
+
+1. `node --check <站点根>/assets/guwen.js`（共享文件，不在篇目录里）。
+2. 两个构建脚本都输出 `缺失 0`；目录里 `assets/practice.json` 已更新。
+3. 无头 Chrome 截图：820×1180（iPad）与 1280×1100 各一张，看注是否压字、译文是否折行正常。
+4. 打印：点「打印原文」或给 body 加 `print-text`，导 PDF 检查页首注不被裁、不含按钮/图例、通常 1–2 页 A4。
+5. 交互：点句子能播「原句→词条→译文」；「只读原文」只剩 s；点词弹卡并自动播该词条解析；空格暂停；点正文标题播「标题＋朝代＋作者」。可选跑 `node test-guwen.cjs ..\guwenNN`（生成 `_test_gw.html`，无头浏览器打开读 title）。
+6. 首页：重跑 `build-catalog.cjs`，新篇出现在「古诗文」Tab，卡片能进、页内「← 所有篇目」能回。
+
+## 关键约定（改前先确认）
+
+- **一句一行**：原文在上、译文紧跟在同一行（同一个 `.gw-body` span 内），排不下自动折行；译文楷体 17px、灰 `#4a5560`；原文用蓝色 `#123c60`（正文里的标题同色）。
+- **正在朗读的那句**：原文和译文一起加金色底 `#ffe19a`（`.gw-line.playing .gw-body`，`box-decoration-break: clone`，跨行连续）；标题朗读时标题块加浅金底。
+- **原文粗体**：宋体 + `font-weight:800` + 0.35px 描边（Windows 宋体没有真粗体，靠这两条出效果），颜色用蓝 `#123c60`；打印时统一黑色。
+- **行间注**：字体颜色同英文页「重点短语」——楷体、`#0a7a4d`；第二行只显示词（不带拼音，拼音在卡片里）。
+- **三类下划线**：金 `#9c6a10` 古今异义 / 绿 `#1c6047` 通假字 / 蓝 `#1f4f8f` 词类活用。
+- **播放**：自动朗读从「标题 + 朝代 + 作者」（`title.mp3`）开始，再按 原句 → 该句词条逐个 → 译文 往下走；点正文里那个标题只播标题，点句子只播这一句；「只读原文」跳过词条和译文。
+- **字号**：原文 22px（/21/20 响应式）、译文 17px（/16/15.5）、注 14.5/11.5。
+- **打印**：应用 `body.print-text`，只留原文 + 注 + 译文，隐藏播放条、图例、卡片、按钮。

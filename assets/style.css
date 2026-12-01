@@ -1331,4 +1331,174 @@ footer {
   * { transition: none !important; }
 }
 
+/* ============================================================
+   古文页（古诗文朗读）· 2026-12
+   一句一行：原文 + 译文同排一行（译文折行紧跟），行内词条沿用 .tx-flowp .gl 两行小注
+   ============================================================ */
+.gw { padding-top: 30px; }
+
+/* 屏幕上不再重复大标题（页头已有），打印时仍用它做卷首标题 */
+/* 正文里也放一份标题（居中），打印时同一份 */
+.gwpage .txtitle { display: block; margin-top: 4px; }
+.gwpage .txtitle h3 { color: #123c60; }
+.gwpage .txtitle.playing { background: #fff8e0; border-color: #e8d7a8; }
+
+/* 一句一段：原文 + 译文排在同一行，太长自动折行（译文楷体、小一号灰字区分）。
+   行高分开设：带原文的行要高一点（上面留行间注），只有译文折下来的行收紧。 */
+.gw-line {
+  margin: 0 0 2px;
+  padding: 6px 0 4px;
+  font-size: 22px;
+  line-height: 1.15;
+}
+
+/* 有行间注的句子，上方要多留出两行小注的高度 */
+.gw-line.has-note { padding-top: 20px; }
+
+.gw-sent {
+  font-family: "Songti SC", "STSong", "SimSun", "Source Han Serif SC", "Noto Serif SC", serif;
+  font-weight: 800;
+  color: #123c60;
+  letter-spacing: .01em;
+  line-height: 2.35;
+  text-shadow: 0 0 .35px #123c60;
+}
+
+/* 正在读的这句：原文和译文套在同一个 span 里，一起加金底，跨行连续 */
+.gw-line.playing .gw-body {
+  background: #ffe19a;
+  padding: 2px 0;
+  border-radius: 5px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background .15s;
+}
+
+.gw-zh {
+  margin-left: 0;
+  padding-left: .55em;
+  font-family: "KaiTi", "STKaiti", "Kaiti SC", "Songti SC", serif;
+  font-size: 17px;
+  line-height: 1.37;
+  color: #4a5560;
+  letter-spacing: 0;
+}
+
+/* 古文页的行间注：字体与颜色跟英文页“重点短语”的中文解释一致（楷体 + 绿） */
+.gw .gl .gz {
+  font-family: "KaiTi", "STKaiti", "Kaiti SC", "PingFang SC", serif;
+  font-size: 14.5px;
+  font-weight: 400;
+  color: #0a7a4d;
+}
+.gw .gl .gi {
+  font-family: "KaiTi", "STKaiti", "Kaiti SC", "PingFang SC", serif;
+  font-size: 11.5px;
+  font-weight: 400;
+  color: #137a50;
+}
+
+/* 行首/行尾的词：注贴边对齐，避免被屏幕裁掉 */
+.tx-flowp .gl.left { left: 0; transform: none; }
+.tx-flowp .gl.right { left: auto; right: 0; transform: none; }
+
+/* 词条下划线：金 古今异义 / 绿 通假字 / 蓝 词类活用 */
+.gw-w {
+  position: relative;
+  padding: 0 1px;
+  border-radius: 2px;
+  border-bottom: 2px dotted #9c6a10;
+  cursor: pointer;
+  transition: border-color .12s;
+}
+
+.gw-w.tong { border-bottom-color: #1c6047; }
+.gw-w.huo { border-bottom-color: #1f4f8f; }
+
+/* 注的字体颜色统一用短语注那套；三类靠下划线颜色区分 */
+.gw-w:hover, .gw-w:focus, .gw-w.on { border-bottom-style: solid; outline: none; }
+
+.txhint b.b { color: #1f4f8f; }
+
+/* 未开译文时只留原文 */
+body.no-zh .gw-zh { display: none; }
+body.no-zh .gw-line { padding-bottom: 4px; }
+
+/* 播放条右侧的句序 */
+.gwstat { margin-left: auto; font-family: var(--f-ui); font-size: 14px; color: var(--muted); }
+
+/* 词条卡：底部上滑的小面板（比定位气泡稳，iPad 和宽屏都不用算坐标） */
+.gwc {
+  position: fixed;
+  left: 0; right: 0; bottom: 14px;
+  margin: 0 auto;
+  width: min(680px, calc(100% - 24px));
+  background: #fff;
+  border: 1px solid #d9dee6;
+  border-radius: 14px;
+  box-shadow: 0 14px 44px rgba(16, 21, 27, .18);
+  padding: 14px 18px 12px;
+  z-index: 95;
+  font-family: var(--f-ui);
+  transform: translateY(calc(100% + 30px));
+  visibility: hidden;
+  transition: transform .22s ease, visibility .22s;
+}
+
+.gwc.on { transform: none; visibility: visible; }
+
+.gwc .x {
+  position: absolute; top: 8px; right: 10px;
+  border: 0; background: none; font-size: 22px; line-height: 1;
+  color: #74818e; cursor: pointer; padding: 4px 6px;
+}
+
+.gwc h4 { margin: 0 0 1px; font-size: 21px; color: var(--navy); display: flex; align-items: center; gap: 8px; }
+.gwc .py { font-family: var(--f-ui); font-size: 13px; color: #74818e; }
+.gwc .bd { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 9px 0 2px; font-size: 15px; color: #26303b; }
+.gwc .bd b { color: #8a6a1f; font-weight: 600; }
+.gwc .use { font-size: 14px; color: #4f5b68; line-height: 1.6; margin: 6px 0 0; }
+.gwc .src { font-size: 12.5px; color: #74818e; margin-top: 7px; }
+.gwc .play { margin-top: 8px; }
+
+.tag-gu, .tag-tong, .tag-huo {
+  font-size: 12px; font-weight: 400; padding: 1px 8px; border-radius: 999px;
+}
+.tag-gu { background: #fdf1d8; color: #8a5a00; }
+.tag-tong { background: #e3f2ea; color: #12624a; }
+.tag-huo { background: #e7eefa; color: #1f4f8f; }
+
+@media (max-width: 1024px) {
+  .gw-line { font-size: 21px; }
+  .gw-sent { line-height: 2.25; }
+  .gw-zh { font-size: 16px; }
+  .gwstat { display: none; }
+}
+
+@media (max-width: 620px) {
+  .gw-line { font-size: 20px; }
+  .gw-sent { line-height: 2.2; }
+  .gw-zh { font-size: 15.5px; }
+  .gwstat { display: none; }
+}
+
+/* 打印模式：body.print-text 只在点「打印原文」或导出 PDF 时由脚本加上。
+   这些规则不放进 @media print，导出 PDF 和屏幕上预览都是同一套。 */
+body.print-text .gw { padding-top: 0; }
+body.print-text.gwpage .txtitle { display: block; }
+body.print-text .gw-line { margin: 0 0 1.2mm; padding: 0 0 1mm; font-size: 12pt; line-height: 1.2; color: #000; }
+body.print-text .gw-line.has-note { padding-top: 4mm; }
+body.print-text .gw-sent { line-height: 2.4; color: #000; }
+body.print-text .gw-body { background: none !important; }
+body.print-text .gwpage .txtitle.playing { background: none; }
+body.print-text .gw-zh { font-size: 9pt; line-height: 1.45; color: #222; }
+body.print-text .gw-line.playing .gw-sent { background: none; }
+body.print-text .gw-w { border-bottom: .7pt dotted #9c6a10; }
+body.print-text .gw-w.tong { border-bottom-color: #1c6047; }
+body.print-text .gw-w.huo { border-bottom-color: #1f4f8f; }
+body.print-text .gw .gl .gz { font-size: 8pt; line-height: 1.05; }
+body.print-text .gw .gl .gi { font-size: 7pt; line-height: 1.05; }
+body.print-text .gwc { display: none !important; }
+body.print-text .gwstat { display: none !important; }
+
 

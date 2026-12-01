@@ -119,8 +119,8 @@ const page = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>英语阅读精读 · 学习包</title>
-<meta name="description" content="两个人的英语阅读精读学习包：原文、选择题、逐句对照、生词构词拆解与朗读音频。">
+<title>阅读精读 · 古诗文朗读</title>
+<meta name="description" content="文文和安琪的学习包：英语阅读（原文、选择题、逐句对照、生词构词）与八年级古诗文朗读（原文、译文、三色词条、逐句讲解音频）。">
 <style>
   :root {
     --ink: #15191f; --ink-2: #26303b; --muted: #4f5b68;
@@ -240,10 +240,10 @@ const page = `<!doctype html>
 <body>
 <div class="wrap">
   <header>
-    <p class="kicker">两个人的英语阅读课</p>
+    <p class="kicker">阅读精读 · 古诗文朗读</p>
     <h1>Reading Practices</h1>
-    <p class="sub">英语阅读精读学习包</p>
-    <p class="lead">每篇进去先看到整段原文和 5 道选择题；再往下是逐句中英对照、点词看音标与构词、重点短语注解，以及全文和逐句朗读音频。所有音频都是本地文件，断网也能用。</p>
+    <p class="sub">阅读精读与古诗文朗读学习包</p>
+    <p class="lead">英语阅读每篇先看整段原文和 5 道选择题，再逐句对照、点词看音标与构词；古诗文每篇一句一行，原文下面跟译文，行内三色词条，点一下听“原句 → 词条解析 → 译文”。所有音频都是本地文件，断网也能用。</p>
     <div class="metaRow">
       <p class="stats">共 ${items.length} 篇 · ${groups.map((g) => `${g.name} ${g.items.length} 篇`).join(' · ')} · 约 ${totalWords} 词原文 · ${totalQuestions} 道题</p>
       <label class="sort">排序
@@ -259,7 +259,7 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
 
   <footer>
     <span>共 ${items.length} 篇</span>
-    <span>朗读：每篇页顶可切换女声 Ava / 男声 Andrew（句子 −6%，单词/短语 −8%）</span>
+    <span>朗读：英语篇用女声 Ava；古诗文篇用女声晓晓（句子 −10%，词条 −10%）</span>
     <span>纯静态页面，无外部依赖</span>
     <span style="color:#7d8794">更新于 ${stamp()}</span>
   </footer>
