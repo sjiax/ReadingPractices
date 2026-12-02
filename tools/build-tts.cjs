@@ -9,12 +9,13 @@ const dataPath = process.argv[2];
 const outDir = process.argv[3];
 // 默认女声 Ava；新篇不再生成男声版本。
 const VOICE = process.argv[4] || 'en-US-AvaMultilingualNeural';
-const RATE = process.argv[5] || '-6%';
 if (!dataPath || !outDir) {
   console.error('usage: node build-tts.cjs <data.cjs> <audioDir> [voice] [rate]');
   process.exit(1);
 }
 const d = require(path.resolve(dataPath));
+// 语速：命令行 > 数据里的 rate.sent > 默认 -6%（单篇想放慢时在数据里写 rate 即可）
+const RATE = process.argv[5] || (d.rate && d.rate.sent) || '-6%';
 fs.mkdirSync(outDir, { recursive: true });
 
 const FMT = OUTPUT_FORMAT.AUDIO_24KHZ_48KBITRATE_MONO_MP3;

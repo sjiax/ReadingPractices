@@ -14,19 +14,20 @@ const { MsEdgeTTS, OUTPUT_FORMAT } = require('msedge-tts');
 const dataPath = process.argv[2];
 const webDir = process.argv[3];
 const SENT_VOICE = process.argv[4] || 'en-US-AvaMultilingualNeural';
-const SENT_RATE = process.argv[5] || '-6%';
 
 const WORD_VOICE = process.argv[6] || 'en-US-AvaMultilingualNeural';
 const PHRASE_VOICE = process.argv[7] || 'en-US-AvaMultilingualNeural';
-const WORD_RATE = '-8%';
-const PHRASE_RATE = '-8%';
 
 if (!dataPath || !webDir) {
-  console.error('usage: node build-audio-assets.cjs <data.cjs> <webDir> [voice] [rate] [wordVoice] [phraseVoice] [audioSet]');
+  console.error('usage: node build-audio-assets.cjs <data.cjs> <webDir> [voice] [rate] [wordVoice] [phraseVoice] [audioSet] [wordRate] [phraseRate]');
   console.error('  audioSet: 音色套目录名，写到 <webDir>/assets/audio/<audioSet>/{s,w,p}；不传则写到 assets/audio/');
   process.exit(1);
 }
 const d = require(path.resolve(dataPath));
+// 语速：命令行 > 数据里的 rate.* > 默认（句子 -6%，单词/短语 -8%）。单篇要更慢时在数据里写 rate。
+const SENT_RATE = process.argv[5] || (d.rate && d.rate.sent) || '-6%';
+const WORD_RATE = process.argv[9] || (d.rate && d.rate.word) || '-8%';
+const PHRASE_RATE = process.argv[10] || (d.rate && d.rate.phrase) || '-8%';
 // 音色套目录：第 8 个参数（默认 ava），与数据里的 audios[].key 对应；现在只做 ava 一套。
 const AUDIO_SET = process.argv[8] || '';
 const A = path.join(webDir, 'assets', 'audio', AUDIO_SET);

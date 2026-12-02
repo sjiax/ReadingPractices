@@ -9,6 +9,8 @@ module.exports = {
   student: 'wenwen',
   studentZh: '文文',
   source: '阅读练习6',
+  // 用户指定：这两篇朗读偏快，整篇 / 逐句 / 单词 / 短语统一放慢到 -26%
+  rate: { sent: '-26%', word: '-26%', phrase: '-26%' },
   audios: [
     { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'Ava Multilingual', phrase: 'Ava Multilingual' },
   ],

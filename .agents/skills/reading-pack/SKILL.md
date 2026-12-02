@@ -118,6 +118,8 @@ node check-links.cjs        "<站点根>"      # 链接完整性
 - 短语文本在 `build-audio-assets.cjs` 的 `phraseSpeech()` 里处理：只把 `sb/sth/adj./n./…` 换成 somebody/something/adjective/noun，`+` 直接去掉不读；**整条从左到右连读**，不要插逗号（插逗号会把短语读成机器人逐词念，学生听不出语调）。
 - **短语写法**：`…` 用省略号字符（会被念成停顿），不要写三个英文句点；占位符只写单个 `sb` 或 `sth`，不要写 `sb/sth`（斜杠会被念成 slash）。
 - 试听对比过的结论：`-18%` 与 `0%` 对错读没有影响（是模型问题不是语速问题）；逐词拼接（每词单独合成再拼）虽清楚但太机械，不要用。
+- **单篇语速覆盖**：数据里写 `rate: { sent, word, phrase }`（如全篇 `-26%`）即可，`build-tts` / `build-audio-assets` 依次取「命令行参数 → 数据里的 rate → 默认 -6% / -8%」。放慢幅度大时句子、单词、短语一起放慢，否则句间听感不统一。
+- **语速对比样音**：`tools/make-rate-compare.cjs <data.cjs> <段落号> <输出目录> [-6% -14% ...]` 一次生成多档语速的同一段音频并附对比页，给学生/家长挑语速时用。
 - **只做一套 Ava**：数据里 `audios` 只登记 `{ key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'Ava Multilingual', phrase: 'Ava Multilingual' }`；页脚和播放条都显示这一个女声。
 - 头部「音色」菜单**保留**，但只有「女声 Ava」一个选项；没有男声或其他音色。`andrew/` 目录已删除。
 - 生成命令（句子/单词/短语同一个 Ava）：

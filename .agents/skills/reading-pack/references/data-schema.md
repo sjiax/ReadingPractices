@@ -102,6 +102,7 @@ module.exports = {
 | `audios` | 音色声明，`[{ key, label, sent, word, phrase }]`：`key` 对应 `assets/audio/<key>/`；**只登记 ava 一套**（句子/单词/短语同为 Ava），菜单只显示 Ava；`andrew/` 已删除 | 否 |
 | `defaultVoice` | 保留字段；只有一套 Ava 时可省略 | 否 |
 | `readGap` | 自动逐句朗读每句之后的额外延迟秒数（缺省 `0.05`；句子音频自带头尾静音，实际间隔接近全文朗读） | 否 |
+| `rate` | 单篇语速覆盖 `{ sent, word, phrase }`，如全篇 `'-26%'`；不写就是句子 `-6%`、单词/短语 `-8%`。命令行参数优先于它 | 否 |
 | `voices` | 旧字段（单套音色文案），`audios` 出现后不再需要；老数据仍兼容 | 否 |
 | `translation` | 作者自检（原文不再显示整句译文） | 否 |
 
