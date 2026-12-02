@@ -38,6 +38,7 @@ Practices/                     # 仓库根 + 站点根
 - 历史目录名 `practice01…practice05` 已改为 `wenwen01–03`、`anqi01–02`；站点根的 `_redirects` 给旧地址做了 301，别删。
 - `tools/` 会被静态发布成 `/tools/…`。这是**有意为之**（开源仓库，没什么可藏的）。`.agents/` 以点开头，通常不会被发布。
 - `tools/node_modules`、`tools/shots`、`*.bak`、`_test_*.html` 不进仓库，也不会被发布。
+- **临时文件 / 导出物**：安琪相关的（英语、古诗文都算）统一放 `D:\_文文安琪\安琪`，不要丢在 `%TEMP%`；导出文件用自解释的名字（如 `第六单元-第23课-《孟子》三章 一.mp3`）。
 - **样式和交互全站只有一份**：`assets/style.css`、`assets/app.js` 是基础版式/交互；安琪 03 起另加共享的 `assets/anqi.css`、`assets/anqi.js`（只覆盖注释版页面）。各篇页面用 `../assets/…` 引用；每篇的 `assets/` 只留本篇的 `practice.json` 和音频。改基础版式/交互只改 `tools/assets/`（同步技能 `assets/`）；改注释版只改 `anqi-reading/assets/`，不要动旧页面。
 
 ## 2. 首页与单篇的结构
