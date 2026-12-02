@@ -4,6 +4,7 @@
 // 输出：<webDir>/assets/audio/<key>/
 //   title.mp3        篇名 + 作者
 //   full.mp3         全文原文连读
+//   single.mp3       整篇连续版：标题 →（每句原句 → 该句词条 → 译文），一次合成，供目录下载/循环播放
 //   s/NN.mp3         每句原文
 //   z/NN.mp3         每句译文
 //   c/NN-K.mp3       每句的第 K 条词条解析
@@ -77,7 +78,21 @@ async function synth(text, file, rate) {
   try { bytes += await synth(titleText, path.join(A, 'title.mp3'), RATE); } catch (e) { fails.push('title ' + e.message); }
   const fullText = [titleText].concat(d.lines.map((l) => l.say || l.text)).join('\n');
   try { bytes += await synth(fullText, path.join(A, 'full.mp3'), RATE); } catch (e) { fails.push('full ' + e.message); }
-  process.stdout.write('title/full ');
+
+  // 整篇连续版：把「标题 → 原句 → 词条 → 译文」拼成一整段文本，一次合成（不是拼接已有 mp3）
+  const singleParts = [titleText];
+  d.lines.forEach((l, i) => {
+    singleParts.push(l.say || l.text);
+    d.notes.filter((x) => x.at === i).forEach((x) => singleParts.push(x.say || x.read));
+    if (l.zh) singleParts.push(l.zh);
+  });
+  let singleKB = 0;
+  try {
+    const sz = await synth(singleParts.join(''), path.join(A, 'single.mp3'), RATE);
+    bytes += sz;
+    singleKB = Math.round(sz / 1024);
+  } catch (e) { fails.push('single ' + e.message); }
+  process.stdout.write('title/full ' + (singleKB ? `single(${singleKB}KB) ` : 'single '));
 
   let sd = 0;
   for (let i = 0; i < d.lines.length; i++) {

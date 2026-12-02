@@ -21,7 +21,7 @@ whenToUse: 用户给出古诗文/文言文/古诗词原文，要求做朗读、�
     index.html
     assets/practice.json      # 目录首页用
     assets/audio/yunjian/
-      title.mp3  full.mp3
+      title.mp3  full.mp3  single.mp3   # single.mp3 = 整篇一次合成（含词条和译文）
       s/01.mp3 …              # 每句原文
       z/01.mp3 …              # 每句译文
       c/01-1.mp3 …            # 每句的词条解析
@@ -75,7 +75,8 @@ node build-guwen-audio.cjs .\data\guwenNN.cjs ..\guwenNN
 - 每请求新实例、失败重试 10 次、已存在且 >2KB 就跳过，可反复重跑续传。
 - `title.mp3` 读「篇名。朝代，作者。」（例：`得道多助，失道寡助。战国，孟子。`），`full.mp3` 在它后面接着读全文原文。
 - 改了 `read` 或换了音色，**必须删掉对应的 `c/`（或整个 `assets/audio/`）再重跑**，否则旧文件会被跳过。
-- 生成后核对：`s/` 数量 = 句数、`z/` = 句数、`c/` = 词条数，另有 `title.mp3`、`full.mp3`；每个文件 >3KB。
+- 生成后核对：`s/` 数量 = 句数、`z/` = 句数、`c/` = 词条数，另有 `title.mp3`、`full.mp3`、`single.mp3`；每个文件 >3KB。
+- `single.mp3` 是整篇连续版：把「标题 → 每句原句 → 该句词条 → 译文」拼成一段文本**一次合成**，不做 mp3 拼接。目录首页的「⬇ 音频」下载它、循环播放也播它。
 
 ## 步骤 4 · 生成页面
 

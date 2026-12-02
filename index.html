@@ -101,6 +101,13 @@
   }
   .go { font-family: var(--f-ui); font-size: 14.5px; font-weight: 600; color: var(--navy); white-space: nowrap; }
   .card:hover .go { text-decoration: underline; }
+  .acts { display: flex; align-items: center; gap: 12px; }
+  .dl {
+    font-family: var(--f-ui); font-size: 13px; font-weight: 600; color: #c4471f;
+    background: #fff8f4; border: 1px solid #f0c9b8; border-radius: 999px; padding: 3px 10px;
+    white-space: nowrap; cursor: pointer;
+  }
+  .dl:hover { background: #ffece3; border-color: #e2a48c; }
   /* 卡片右上角：加入循环播放 */
   .cardwrap { position: relative; }
   .card { padding-right: 66px; }
@@ -147,7 +154,7 @@
     .tab { font-size: 16px; padding: 8px 9px 10px; gap: 5px; }
     .tab small { display: none; }
     .card { grid-template-columns: 44px 1fr; gap: 12px; padding: 15px 56px 15px 15px; }
-    .go { grid-column: 2; }
+    .acts { grid-column: 2; }
     .pick { right: 12px; width: 34px; height: 34px; font-size: 14px; }
     .pl { gap: 8px; padding: 8px 10px; border-radius: 12px 12px 0 0; }
     .pl-btn { width: 36px; height: 36px; }
@@ -212,6 +219,7 @@
       <div class="cardwrap">
       <a class="card" href="./wenwen01/index.html"
         data-dir="wenwen01" data-audio="./wenwen01/assets/audio/ava/full.mp3"
+        data-single=""
         data-clips="[&quot;./wenwen01/assets/audio/ava/full.mp3&quot;]"
         data-unitname=""
         data-lesson="0"
@@ -222,7 +230,7 @@
           <span class="en">A Letter of Thanks on Labor Thanksgiving Day</span>
           <span class="metas"><span class="tag">原文 225 词</span><span class="tag">4 段 · 20 句</span><span class="tag">51 个生词</span><span class="tag">17 个短语</span><span class="tag">5 道题</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="wenwen01" aria-pressed="false"
         aria-label="加入循环播放：劳动感谢日的一封感谢信" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -231,6 +239,7 @@
       <div class="cardwrap">
       <a class="card" href="./wenwen02/index.html"
         data-dir="wenwen02" data-audio="./wenwen02/assets/audio/ava/full.mp3"
+        data-single=""
         data-clips="[&quot;./wenwen02/assets/audio/ava/full.mp3&quot;]"
         data-unitname=""
         data-lesson="0"
@@ -241,7 +250,7 @@
           <span class="en">The Secret of a Shorter Subway Transfer</span>
           <span class="metas"><span class="tag">原文 264 词</span><span class="tag">5 段 · 23 句</span><span class="tag">49 个生词</span><span class="tag">17 个短语</span><span class="tag">5 道题</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="wenwen02" aria-pressed="false"
         aria-label="加入循环播放：地铁换乘怎么少走路" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -250,6 +259,7 @@
       <div class="cardwrap">
       <a class="card" href="./wenwen03/index.html"
         data-dir="wenwen03" data-audio="./wenwen03/assets/audio/ava/full.mp3"
+        data-single=""
         data-clips="[&quot;./wenwen03/assets/audio/ava/full.mp3&quot;]"
         data-unitname=""
         data-lesson="0"
@@ -260,7 +270,7 @@
           <span class="en">Safe Steps to School: The Last Walk</span>
           <span class="metas"><span class="tag">原文 220 词</span><span class="tag">3 段 · 21 句</span><span class="tag">46 个生词</span><span class="tag">17 个短语</span><span class="tag">5 道题</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="wenwen03" aria-pressed="false"
         aria-label="加入循环播放：让上学最后一程更安全" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -269,6 +279,7 @@
       <div class="cardwrap">
       <a class="card" href="./wenwen04/index.html"
         data-dir="wenwen04" data-audio="./wenwen04/assets/audio/ava/full.mp3"
+        data-single=""
         data-clips="[&quot;./wenwen04/assets/audio/ava/full.mp3&quot;]"
         data-unitname=""
         data-lesson="0"
@@ -279,7 +290,7 @@
           <span class="en">The Secret Colors of Wild Turkey Feathers</span>
           <span class="metas"><span class="tag">原文 279 词</span><span class="tag">4 段 · 25 句</span><span class="tag">51 个生词</span><span class="tag">17 个短语</span><span class="tag">5 道题</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="wenwen04" aria-pressed="false"
         aria-label="加入循环播放：野火鸡羽毛的颜色秘密" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -288,6 +299,7 @@
       <div class="cardwrap">
       <a class="card" href="./wenwen05/index.html"
         data-dir="wenwen05" data-audio="./wenwen05/assets/audio/ava/full.mp3"
+        data-single=""
         data-clips="[&quot;./wenwen05/assets/audio/ava/full.mp3&quot;]"
         data-unitname=""
         data-lesson="0"
@@ -298,7 +310,7 @@
           <span class="en">Folding Old Paper into New Joy</span>
           <span class="metas"><span class="tag">原文 199 词</span><span class="tag">5 段 · 18 句</span><span class="tag">49 个生词</span><span class="tag">16 个短语</span><span class="tag">5 道题</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="wenwen05" aria-pressed="false"
         aria-label="加入循环播放：把旧日历折成新礼盒" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -307,6 +319,7 @@
       <div class="cardwrap">
       <a class="card" href="./wenwen06/index.html"
         data-dir="wenwen06" data-audio="./wenwen06/assets/audio/ava/full.mp3"
+        data-single=""
         data-clips="[&quot;./wenwen06/assets/audio/ava/full.mp3&quot;]"
         data-unitname=""
         data-lesson="0"
@@ -317,7 +330,7 @@
           <span class="en">Mixed Age Classrooms</span>
           <span class="metas"><span class="tag">原文 304 词</span><span class="tag">5 段 · 16 句</span><span class="tag">42 个生词</span><span class="tag">17 个短语</span><span class="tag">5 道题</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="wenwen06" aria-pressed="false"
         aria-label="加入循环播放：混龄课堂：按能力，不按年龄" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -326,6 +339,7 @@
       <div class="cardwrap">
       <a class="card" href="./wenwen07/index.html"
         data-dir="wenwen07" data-audio="./wenwen07/assets/audio/ava/full.mp3"
+        data-single=""
         data-clips="[&quot;./wenwen07/assets/audio/ava/full.mp3&quot;]"
         data-unitname=""
         data-lesson="0"
@@ -336,7 +350,7 @@
           <span class="en">The Astrologer in the Pond</span>
           <span class="metas"><span class="tag">原文 270 词</span><span class="tag">6 段 · 21 句</span><span class="tag">39 个生词</span><span class="tag">17 个短语</span><span class="tag">5 道题</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="wenwen07" aria-pressed="false"
         aria-label="加入循环播放：掉进池塘的占星师" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -350,6 +364,7 @@
       <div class="cardwrap">
       <a class="card" href="./anqi01/index.html"
         data-dir="anqi01" data-audio="./anqi01/assets/audio/ava/full.mp3"
+        data-single=""
         data-clips="[&quot;./anqi01/assets/audio/ava/full.mp3&quot;]"
         data-unitname="Unit 6"
         data-lesson="0"
@@ -360,7 +375,7 @@
           <span class="en">Making Resolutions</span>
           <span class="metas"><span class="unit">Unit 6 · Section B 1b</span><span class="tag">原文 247 词</span><span class="tag">4 段 · 25 句</span><span class="tag">31 个生词</span><span class="tag">17 个短语</span><span class="tag">5 道题</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="anqi01" aria-pressed="false"
         aria-label="加入循环播放：把决心坚持下去" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -369,6 +384,7 @@
       <div class="cardwrap">
       <a class="card" href="./anqi02/index.html"
         data-dir="anqi02" data-audio="./anqi02/assets/audio/ava/full.mp3"
+        data-single=""
         data-clips="[&quot;./anqi02/assets/audio/ava/full.mp3&quot;]"
         data-unitname="Unit 6"
         data-lesson="0"
@@ -379,7 +395,7 @@
           <span class="en">New Year, New Me</span>
           <span class="metas"><span class="unit">Unit 6 · Section B 3a</span><span class="tag">原文 176 词</span><span class="tag">4 段 · 13 句</span><span class="tag">31 个生词</span><span class="tag">17 个短语</span><span class="tag">5 道题</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="anqi02" aria-pressed="false"
         aria-label="加入循环播放：新年新我的三个决心" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -388,6 +404,7 @@
       <div class="cardwrap">
       <a class="card" href="./anqi03/index.html"
         data-dir="anqi03" data-audio="./anqi03/assets/audio/full.mp3?v=6pct-gb"
+        data-single=""
         data-clips="[&quot;./anqi03/assets/audio/full.mp3?v=6pct-gb&quot;]"
         data-unitname="Unit 7"
         data-lesson="0"
@@ -398,7 +415,7 @@
           <span class="en">Ready for Tomorrow?</span>
           <span class="metas"><span class="unit">Unit 7 · Section B 1b</span><span class="tag">原文 257 词</span><span class="tag">15 轮对话 · 33 句</span><span class="tag">64 个生词</span><span class="tag">30 个短语</span><span class="tag">语速 -6%</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="anqi03" aria-pressed="false"
         aria-label="加入循环播放：为明天做好准备" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -407,6 +424,7 @@
       <div class="cardwrap">
       <a class="card" href="./anqi04/index.html"
         data-dir="anqi04" data-audio="./anqi04/assets/audio/full.mp3"
+        data-single=""
         data-clips="[&quot;./anqi04/assets/audio/full.mp3&quot;]"
         data-unitname="Unit 7"
         data-lesson="0"
@@ -417,7 +435,7 @@
           <span class="en">My Dreams for the Future</span>
           <span class="metas"><span class="unit">Unit 7 · Section B 3a</span><span class="tag">原文 134 词</span><span class="tag">3 段 · 10 句</span><span class="tag">45 个生词</span><span class="tag">23 个短语</span><span class="tag">语速 -18%</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="anqi04" aria-pressed="false"
         aria-label="加入循环播放：我的未来梦想" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -431,6 +449,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen01/index.html"
         data-dir="guwen01" data-audio="./guwen01/assets/audio/yunjian/full.mp3"
+        data-single="./guwen01/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen01/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/02-2.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/02-3.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/04-2.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/04-3.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/04-4.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/04-5.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/z/04.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/s/05.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/05-1.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/05-2.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/05-3.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/05-4.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/05-5.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/z/05.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/s/06.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/06-1.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/z/06.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/s/07.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/07-1.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/07-2.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/07-3.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/z/07.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/s/08.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/08-1.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/z/08.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/s/09.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/c/09-1.mp3&quot;,&quot;./guwen01/assets/audio/yunjian/z/09.mp3&quot;]"
         data-unitname="第六单元"
         data-lesson="23"
@@ -441,7 +460,7 @@
           <span class="en">［战国］孟子 · 《孟子》三章 · 一</span>
           <span class="metas"><span class="unit">第六单元 · 第23课 · 《孟子》三章 一</span><span class="tag">4 段 · 9 句</span><span class="tag">21 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen01" aria-pressed="false"
         aria-label="加入循环播放：得道多助，失道寡助" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -450,6 +469,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen02/index.html"
         data-dir="guwen02" data-audio="./guwen02/assets/audio/yunjian/full.mp3"
+        data-single="./guwen02/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen02/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/z/04.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/s/05.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/05-1.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/05-2.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/z/05.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/s/06.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/06-1.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/06-2.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/06-3.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/z/06.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/s/07.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/07-1.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/z/07.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/s/08.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/08-1.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/z/08.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/s/09.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/09-1.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/09-2.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/z/09.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/s/10.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/z/10.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/s/11.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/11-1.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/11-2.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/c/11-3.mp3&quot;,&quot;./guwen02/assets/audio/yunjian/z/11.mp3&quot;]"
         data-unitname="第六单元"
         data-lesson="23"
@@ -460,7 +480,7 @@
           <span class="en">［战国］孟子 · 《孟子》三章 · 二</span>
           <span class="metas"><span class="unit">第六单元 · 第23课 · 《孟子》三章 二</span><span class="tag">2 段 · 11 句</span><span class="tag">15 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen02" aria-pressed="false"
         aria-label="加入循环播放：富贵不能淫" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -469,6 +489,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen03/index.html"
         data-dir="guwen03" data-audio="./guwen03/assets/audio/yunjian/full.mp3"
+        data-single="./guwen03/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen03/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/01-2.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/01-3.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/01-4.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/01-5.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/02-2.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/02-3.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/02-4.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/02-5.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/02-6.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/02-7.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/02-8.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/03-2.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/04-2.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/04-3.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/z/04.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/s/05.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/05-1.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/05-2.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/z/05.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/s/06.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/06-1.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/06-2.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/06-3.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/06-4.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/06-5.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/06-6.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/z/06.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/s/07.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/07-1.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/c/07-2.mp3&quot;,&quot;./guwen03/assets/audio/yunjian/z/07.mp3&quot;]"
         data-unitname="第六单元"
         data-lesson="23"
@@ -479,7 +500,7 @@
           <span class="en">［战国］孟子 · 《孟子》三章 · 三</span>
           <span class="metas"><span class="unit">第六单元 · 第23课 · 《孟子》三章 三</span><span class="tag">3 段 · 7 句</span><span class="tag">28 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen03" aria-pressed="false"
         aria-label="加入循环播放：生于忧患，死于安乐" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -488,6 +509,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen04/index.html"
         data-dir="guwen04" data-audio="./guwen04/assets/audio/yunjian/full.mp3"
+        data-single="./guwen04/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen04/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/01-2.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/01-3.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/02-2.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/03-2.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/03-3.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/03-4.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/03-5.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/03-6.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/03-7.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/03-8.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/04.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/05.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/05-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/05-2.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/05.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/06.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/06-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/06.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/07.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/07-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/07.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/08.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/08-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/08-2.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/08.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/09.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/09-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/09-2.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/09-3.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/09-4.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/09.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/10.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/10-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/10-2.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/10.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/11.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/11-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/11.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/12.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/12-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/12.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/13.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/13-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/13.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/14.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/14-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/14.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/15.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/15.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/16.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/16.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/17.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/17-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/17-2.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/17.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/18.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/18-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/18.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/19.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/19-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/19-2.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/19.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/20.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/20-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/20-2.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/20.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/s/21.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/21-1.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/c/21-2.mp3&quot;,&quot;./guwen04/assets/audio/yunjian/z/21.mp3&quot;]"
         data-unitname="第六单元"
         data-lesson="24"
@@ -498,7 +520,7 @@
           <span class="en">［战国］《列子》</span>
           <span class="metas"><span class="unit">第六单元 · 第24课 · 《列子·汤问》</span><span class="tag">4 段 · 21 句</span><span class="tag">39 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen04" aria-pressed="false"
         aria-label="加入循环播放：愚公移山" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -507,6 +529,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen05/index.html"
         data-dir="guwen05" data-audio="./guwen05/assets/audio/yunjian/full.mp3"
+        data-single="./guwen05/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen05/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/02-2.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/04-2.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/04.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/05.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/05-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/05-2.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/05.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/06.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/06-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/06-2.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/06.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/07.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/07-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/07-2.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/07-3.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/07-4.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/07-5.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/07-6.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/07.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/08.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/08-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/08.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/09.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/09-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/09.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/10.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/10-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/10.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/11.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/11-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/11.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/12.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/12-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/12.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/13.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/13-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/13.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/14.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/14-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/14-2.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/14.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/15.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/15-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/15-2.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/15.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/16.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/16-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/16-2.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/16-3.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/16.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/17.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/17-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/17.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/18.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/18-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/18.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/19.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/19-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/19.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/20.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/20.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/21.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/21.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/22.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/22-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/22-2.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/22-3.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/22.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/23.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/23-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/23.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/s/24.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/c/24-1.mp3&quot;,&quot;./guwen05/assets/audio/yunjian/z/24.mp3&quot;]"
         data-unitname="第六单元"
         data-lesson="25"
@@ -517,7 +540,7 @@
           <span class="en">［西汉］司马迁 · 《史记·绛侯周勃世家》</span>
           <span class="metas"><span class="unit">第六单元 · 第25课 · 《史记·绛侯周勃世家》</span><span class="tag">3 段 · 24 句</span><span class="tag">35 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen05" aria-pressed="false"
         aria-label="加入循环播放：周亚夫军细柳" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -526,6 +549,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen06/index.html"
         data-dir="guwen06" data-audio="./guwen06/assets/audio/yunjian/full.mp3"
+        data-single="./guwen06/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen06/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/c/01-2.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/c/01-3.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/c/03-2.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen06/assets/audio/yunjian/z/04.mp3&quot;]"
         data-unitname="第三单元"
         data-lesson="14"
@@ -536,7 +560,7 @@
           <span class="en">［唐］王绩 · 《唐诗五首》 · 一</span>
           <span class="metas"><span class="unit">第三单元 · 第14课 · 《唐诗五首》 一</span><span class="tag">1 段 · 4 句</span><span class="tag">7 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen06" aria-pressed="false"
         aria-label="加入循环播放：野望" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -545,6 +569,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen07/index.html"
         data-dir="guwen07" data-audio="./guwen07/assets/audio/yunjian/full.mp3"
+        data-single="./guwen07/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen07/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen07/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen07/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen07/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen07/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen07/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen07/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen07/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen07/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen07/assets/audio/yunjian/c/03-2.mp3&quot;,&quot;./guwen07/assets/audio/yunjian/c/03-3.mp3&quot;,&quot;./guwen07/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen07/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen07/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen07/assets/audio/yunjian/z/04.mp3&quot;]"
         data-unitname="第三单元"
         data-lesson="14"
@@ -555,7 +580,7 @@
           <span class="en">［唐］崔颢 · 《唐诗五首》 · 二</span>
           <span class="metas"><span class="unit">第三单元 · 第14课 · 《唐诗五首》 二</span><span class="tag">1 段 · 4 句</span><span class="tag">6 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen07" aria-pressed="false"
         aria-label="加入循环播放：黄鹤楼" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -564,6 +589,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen08/index.html"
         data-dir="guwen08" data-audio="./guwen08/assets/audio/yunjian/full.mp3"
+        data-single="./guwen08/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen08/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen08/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen08/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen08/assets/audio/yunjian/c/01-2.mp3&quot;,&quot;./guwen08/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen08/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen08/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen08/assets/audio/yunjian/c/02-2.mp3&quot;,&quot;./guwen08/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen08/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen08/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen08/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen08/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen08/assets/audio/yunjian/c/04-2.mp3&quot;,&quot;./guwen08/assets/audio/yunjian/z/04.mp3&quot;]"
         data-unitname="第三单元"
         data-lesson="14"
@@ -574,7 +600,7 @@
           <span class="en">［唐］王维 · 《唐诗五首》 · 三</span>
           <span class="metas"><span class="unit">第三单元 · 第14课 · 《唐诗五首》 三</span><span class="tag">1 段 · 4 句</span><span class="tag">6 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen08" aria-pressed="false"
         aria-label="加入循环播放：使至塞上" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -583,6 +609,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen09/index.html"
         data-dir="guwen09" data-audio="./guwen09/assets/audio/yunjian/full.mp3"
+        data-single="./guwen09/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen09/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen09/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen09/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen09/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen09/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen09/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen09/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen09/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen09/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen09/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen09/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen09/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen09/assets/audio/yunjian/z/04.mp3&quot;]"
         data-unitname="第三单元"
         data-lesson="14"
@@ -593,7 +620,7 @@
           <span class="en">［唐］李白 · 《唐诗五首》 · 四</span>
           <span class="metas"><span class="unit">第三单元 · 第14课 · 《唐诗五首》 四</span><span class="tag">1 段 · 4 句</span><span class="tag">4 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen09" aria-pressed="false"
         aria-label="加入循环播放：渡荆门送别" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -602,6 +629,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen10/index.html"
         data-dir="guwen10" data-audio="./guwen10/assets/audio/yunjian/full.mp3"
+        data-single="./guwen10/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen10/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen10/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen10/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen10/assets/audio/yunjian/c/01-2.mp3&quot;,&quot;./guwen10/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen10/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen10/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen10/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen10/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen10/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen10/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen10/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen10/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen10/assets/audio/yunjian/z/04.mp3&quot;]"
         data-unitname="第三单元"
         data-lesson="14"
@@ -612,7 +640,7 @@
           <span class="en">［唐］白居易 · 《唐诗五首》 · 五</span>
           <span class="metas"><span class="unit">第三单元 · 第14课 · 《唐诗五首》 五</span><span class="tag">1 段 · 4 句</span><span class="tag">5 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen10" aria-pressed="false"
         aria-label="加入循环播放：钱塘湖春行" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -621,6 +649,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen11/index.html"
         data-dir="guwen11" data-audio="./guwen11/assets/audio/yunjian/full.mp3"
+        data-single="./guwen11/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen11/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/c/01-2.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/c/02-2.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/c/03-2.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/c/03-3.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen11/assets/audio/yunjian/z/04.mp3&quot;]"
         data-unitname="第三单元"
         data-lesson="14.5"
@@ -631,7 +660,7 @@
           <span class="en">［东汉］《古诗十九首》</span>
           <span class="metas"><span class="unit">第三单元 · 第14课后 · 课外古诗词诵读</span><span class="tag">1 段 · 4 句</span><span class="tag">8 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen11" aria-pressed="false"
         aria-label="加入循环播放：庭中有奇树" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -640,6 +669,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen12/index.html"
         data-dir="guwen12" data-audio="./guwen12/assets/audio/yunjian/full.mp3"
+        data-single="./guwen12/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen12/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/c/03-2.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/z/04.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/s/05.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/c/05-1.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/z/05.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/s/06.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/c/06-1.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/c/06-2.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/z/06.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/s/07.mp3&quot;,&quot;./guwen12/assets/audio/yunjian/z/07.mp3&quot;]"
         data-unitname="第三单元"
         data-lesson="14.5"
@@ -650,7 +680,7 @@
           <span class="en">［东汉末］曹操 · 课外古诗词诵读</span>
           <span class="metas"><span class="unit">第三单元 · 第14课后 · 课外古诗词诵读</span><span class="tag">1 段 · 7 句</span><span class="tag">8 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen12" aria-pressed="false"
         aria-label="加入循环播放：龟虽寿" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -659,6 +689,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen13/index.html"
         data-dir="guwen13" data-audio="./guwen13/assets/audio/yunjian/full.mp3"
+        data-single="./guwen13/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen13/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/c/01-2.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/c/02-2.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/c/04-2.mp3&quot;,&quot;./guwen13/assets/audio/yunjian/z/04.mp3&quot;]"
         data-unitname="第三单元"
         data-lesson="14.5"
@@ -669,7 +700,7 @@
           <span class="en">［东汉末］刘桢 · 课外古诗词诵读</span>
           <span class="metas"><span class="unit">第三单元 · 第14课后 · 课外古诗词诵读</span><span class="tag">1 段 · 4 句</span><span class="tag">7 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen13" aria-pressed="false"
         aria-label="加入循环播放：赠从弟（其二）" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -678,6 +709,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen14/index.html"
         data-dir="guwen14" data-audio="./guwen14/assets/audio/yunjian/full.mp3"
+        data-single="./guwen14/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen14/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/c/02-2.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/c/03-2.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/c/03-3.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/c/04-2.mp3&quot;,&quot;./guwen14/assets/audio/yunjian/z/04.mp3&quot;]"
         data-unitname="第三单元"
         data-lesson="14.5"
@@ -688,7 +720,7 @@
           <span class="en">［三国魏］曹植 · 课外古诗词诵读</span>
           <span class="metas"><span class="unit">第三单元 · 第14课后 · 课外古诗词诵读</span><span class="tag">1 段 · 4 句</span><span class="tag">8 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen14" aria-pressed="false"
         aria-label="加入循环播放：梁甫行" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -697,6 +729,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen15/index.html"
         data-dir="guwen15" data-audio="./guwen15/assets/audio/yunjian/full.mp3"
+        data-single="./guwen15/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen15/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/c/01-2.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/c/02-2.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/c/04-2.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/c/04-3.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/z/04.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/s/05.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/c/05-1.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/c/05-2.mp3&quot;,&quot;./guwen15/assets/audio/yunjian/z/05.mp3&quot;]"
         data-unitname="第六单元"
         data-lesson="26"
@@ -707,7 +740,7 @@
           <span class="en">［东晋］陶渊明 · 《诗词五首》 · 一</span>
           <span class="metas"><span class="unit">第六单元 · 第26课 · 《诗词五首》 一</span><span class="tag">1 段 · 5 句</span><span class="tag">10 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen15" aria-pressed="false"
         aria-label="加入循环播放：饮酒（其五）" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -716,6 +749,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen16/index.html"
         data-dir="guwen16" data-audio="./guwen16/assets/audio/yunjian/full.mp3"
+        data-single="./guwen16/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen16/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/c/03-2.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/c/04-2.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/c/04-3.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/c/04-4.mp3&quot;,&quot;./guwen16/assets/audio/yunjian/z/04.mp3&quot;]"
         data-unitname="第六单元"
         data-lesson="26"
@@ -726,7 +760,7 @@
           <span class="en">［唐］杜甫 · 《诗词五首》 · 二</span>
           <span class="metas"><span class="unit">第六单元 · 第26课 · 《诗词五首》 二</span><span class="tag">1 段 · 4 句</span><span class="tag">7 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen16" aria-pressed="false"
         aria-label="加入循环播放：春望" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -735,6 +769,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen17/index.html"
         data-dir="guwen17" data-audio="./guwen17/assets/audio/yunjian/full.mp3"
+        data-single="./guwen17/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen17/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/c/01-2.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/c/03-2.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/c/04-2.mp3&quot;,&quot;./guwen17/assets/audio/yunjian/z/04.mp3&quot;]"
         data-unitname="第六单元"
         data-lesson="26"
@@ -745,7 +780,7 @@
           <span class="en">［唐］李贺 · 《诗词五首》 · 三</span>
           <span class="metas"><span class="unit">第六单元 · 第26课 · 《诗词五首》 三</span><span class="tag">1 段 · 4 句</span><span class="tag">7 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen17" aria-pressed="false"
         aria-label="加入循环播放：雁门太守行" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -754,6 +789,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen18/index.html"
         data-dir="guwen18" data-audio="./guwen18/assets/audio/yunjian/full.mp3"
+        data-single="./guwen18/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen18/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen18/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen18/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen18/assets/audio/yunjian/c/01-2.mp3&quot;,&quot;./guwen18/assets/audio/yunjian/c/01-3.mp3&quot;,&quot;./guwen18/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen18/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen18/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen18/assets/audio/yunjian/c/02-2.mp3&quot;,&quot;./guwen18/assets/audio/yunjian/c/02-3.mp3&quot;,&quot;./guwen18/assets/audio/yunjian/z/02.mp3&quot;]"
         data-unitname="第六单元"
         data-lesson="26"
@@ -764,7 +800,7 @@
           <span class="en">［唐］杜牧 · 《诗词五首》 · 四</span>
           <span class="metas"><span class="unit">第六单元 · 第26课 · 《诗词五首》 四</span><span class="tag">1 段 · 2 句</span><span class="tag">6 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen18" aria-pressed="false"
         aria-label="加入循环播放：赤壁" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -773,6 +809,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen19/index.html"
         data-dir="guwen19" data-audio="./guwen19/assets/audio/yunjian/full.mp3"
+        data-single="./guwen19/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen19/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/c/02-2.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/c/03-2.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/c/03-3.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/c/04-2.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/c/04-3.mp3&quot;,&quot;./guwen19/assets/audio/yunjian/z/04.mp3&quot;]"
         data-unitname="第六单元"
         data-lesson="26"
@@ -783,7 +820,7 @@
           <span class="en">［宋］李清照 · 《诗词五首》 · 五</span>
           <span class="metas"><span class="unit">第六单元 · 第26课 · 《诗词五首》 五</span><span class="tag">2 段 · 4 句</span><span class="tag">9 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen19" aria-pressed="false"
         aria-label="加入循环播放：渔家傲（天接云涛连晓雾）" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -792,6 +829,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen20/index.html"
         data-dir="guwen20" data-audio="./guwen20/assets/audio/yunjian/full.mp3"
+        data-single="./guwen20/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen20/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen20/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen20/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen20/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen20/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen20/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen20/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen20/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen20/assets/audio/yunjian/c/03-2.mp3&quot;,&quot;./guwen20/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen20/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen20/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen20/assets/audio/yunjian/c/04-2.mp3&quot;,&quot;./guwen20/assets/audio/yunjian/z/04.mp3&quot;]"
         data-unitname="第六单元"
         data-lesson="26.5"
@@ -802,7 +840,7 @@
           <span class="en">［宋］晏殊 · 课外古诗词诵读</span>
           <span class="metas"><span class="unit">第六单元 · 第26课后 · 课外古诗词诵读</span><span class="tag">2 段 · 4 句</span><span class="tag">5 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen20" aria-pressed="false"
         aria-label="加入循环播放：浣溪沙（一曲新词酒一杯）" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -811,6 +849,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen21/index.html"
         data-dir="guwen21" data-audio="./guwen21/assets/audio/yunjian/full.mp3"
+        data-single="./guwen21/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen21/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen21/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen21/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen21/assets/audio/yunjian/c/01-2.mp3&quot;,&quot;./guwen21/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen21/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen21/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen21/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen21/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen21/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen21/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen21/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen21/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen21/assets/audio/yunjian/c/04-2.mp3&quot;,&quot;./guwen21/assets/audio/yunjian/z/04.mp3&quot;]"
         data-unitname="第六单元"
         data-lesson="26.5"
@@ -821,7 +860,7 @@
           <span class="en">［宋］欧阳修 · 课外古诗词诵读</span>
           <span class="metas"><span class="unit">第六单元 · 第26课后 · 课外古诗词诵读</span><span class="tag">2 段 · 4 句</span><span class="tag">6 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen21" aria-pressed="false"
         aria-label="加入循环播放：采桑子（轻舟短棹西湖好）" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -830,6 +869,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen22/index.html"
         data-dir="guwen22" data-audio="./guwen22/assets/audio/yunjian/full.mp3"
+        data-single="./guwen22/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen22/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen22/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen22/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen22/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen22/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen22/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen22/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen22/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen22/assets/audio/yunjian/c/03-2.mp3&quot;,&quot;./guwen22/assets/audio/yunjian/z/03.mp3&quot;,&quot;./guwen22/assets/audio/yunjian/s/04.mp3&quot;,&quot;./guwen22/assets/audio/yunjian/c/04-1.mp3&quot;,&quot;./guwen22/assets/audio/yunjian/c/04-2.mp3&quot;,&quot;./guwen22/assets/audio/yunjian/z/04.mp3&quot;]"
         data-unitname="第六单元"
         data-lesson="26.5"
@@ -840,7 +880,7 @@
           <span class="en">［宋］朱敦儒 · 课外古诗词诵读</span>
           <span class="metas"><span class="unit">第六单元 · 第26课后 · 课外古诗词诵读</span><span class="tag">2 段 · 4 句</span><span class="tag">5 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen22" aria-pressed="false"
         aria-label="加入循环播放：相见欢（金陵城上西楼）" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -849,6 +889,7 @@
       <div class="cardwrap">
       <a class="card" href="./guwen23/index.html"
         data-dir="guwen23" data-audio="./guwen23/assets/audio/yunjian/full.mp3"
+        data-single="./guwen23/assets/audio/yunjian/single.mp3"
         data-clips="[&quot;./guwen23/assets/audio/yunjian/title.mp3&quot;,&quot;./guwen23/assets/audio/yunjian/s/01.mp3&quot;,&quot;./guwen23/assets/audio/yunjian/c/01-1.mp3&quot;,&quot;./guwen23/assets/audio/yunjian/c/01-2.mp3&quot;,&quot;./guwen23/assets/audio/yunjian/z/01.mp3&quot;,&quot;./guwen23/assets/audio/yunjian/s/02.mp3&quot;,&quot;./guwen23/assets/audio/yunjian/c/02-1.mp3&quot;,&quot;./guwen23/assets/audio/yunjian/c/02-2.mp3&quot;,&quot;./guwen23/assets/audio/yunjian/z/02.mp3&quot;,&quot;./guwen23/assets/audio/yunjian/s/03.mp3&quot;,&quot;./guwen23/assets/audio/yunjian/c/03-1.mp3&quot;,&quot;./guwen23/assets/audio/yunjian/c/03-2.mp3&quot;,&quot;./guwen23/assets/audio/yunjian/z/03.mp3&quot;]"
         data-unitname="第六单元"
         data-lesson="26.5"
@@ -859,7 +900,7 @@
           <span class="en">［宋］李清照 · 课外古诗词诵读</span>
           <span class="metas"><span class="unit">第六单元 · 第26课后 · 课外古诗词诵读</span><span class="tag">1 段 · 3 句</span><span class="tag">6 条词注</span><span class="tag">朗读 男声 云健</span></span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts"><span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span><span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="guwen23" aria-pressed="false"
         aria-label="加入循环播放：如梦令（常记溪亭日暮）" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -871,7 +912,7 @@
     <span>共 34 篇</span>
     <span>朗读：英语篇用 Ava；安琪对话篇用 Ava + Andrew 双人声；古诗文篇用男声云健（正常语速）</span>
     <span>纯静态页面，无外部依赖</span>
-    <span style="color:#7d8794">更新于 2026-12-02 17:18</span>
+    <span style="color:#7d8794">更新于 2026-12-02 20:16</span>
   </footer>
 </div>
 <div class="pl" id="pl" hidden>
@@ -995,6 +1036,30 @@
   rebuildUnitFilter();
   applyUnitFilter();
 
+  // 点卡片里的「⬇ 音频」：下载整篇 mp3（卡片本身是链接，要拦住跳转）
+  document.addEventListener('click', function (ev) {
+    var dl = ev.target.closest ? ev.target.closest('.dl') : null;
+    if (!dl) return;
+    ev.preventDefault();
+    ev.stopPropagation();
+    var card = dl.closest('.card');
+    var src = card ? card.getAttribute('data-single') : '';
+    if (!src) return;
+    var zhEl = card.querySelector('.zh');
+    var a = document.createElement('a');
+    a.href = src;
+    a.download = (zhEl ? zhEl.textContent.trim() : 'audio') + '.mp3';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key !== 'Enter' && ev.key !== ' ') return;
+    if (!ev.target || !ev.target.classList || !ev.target.classList.contains('dl')) return;
+    ev.preventDefault();
+    ev.target.click();
+  });
+
   // ---------- 循环播放（只放整篇音频，不显示原文） ----------
   var PL_KEY = 'rp.playlist.v1';
   var plMap = {};
@@ -1015,6 +1080,8 @@
     var clips = [];
     try { clips = JSON.parse(c.getAttribute('data-clips') || '[]'); } catch (e) { clips = []; }
     if (!clips.length && c.getAttribute('data-audio')) clips = [c.getAttribute('data-audio')];
+    var single = c.getAttribute('data-single') || '';
+    if (single) clips = [single];   // 有整篇 mp3 就整篇播（古诗文）
     plMap[dir] = { clips: clips, title: zh ? zh.textContent : dir };
   });
 

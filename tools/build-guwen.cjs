@@ -212,6 +212,7 @@ const meta = {
   sectionLabel: [d.lesson, d.book && (d.book + (d.chapter ? ' ' + d.chapter : ''))].filter(Boolean).join(' · '),
   chips: [`${d.paragraphs.length} 段 · ${d.lines.length} 句`, `${d.notes.length} 条词注`, `朗读 ${VOICE_LABEL}`],
   stats: { words: totalChars, paragraphs: d.paragraphs.length, sentences: d.lines.length, vocab: d.notes.length, phrases: 0, questions: 0 },
+  single: './' + encodeURIComponent(dirName) + '/' + A + 'single.mp3',
   clips
 };
 fs.mkdirSync(path.join(webDir, 'assets'), { recursive: true });

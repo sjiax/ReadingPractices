@@ -25,6 +25,7 @@
   "phrases": 0,
   "questions": 0
  },
+ "single": "./guwen06/assets/audio/yunjian/single.mp3",
  "clips": [
   "./guwen06/assets/audio/yunjian/title.mp3",
   "./guwen06/assets/audio/yunjian/s/01.mp3",

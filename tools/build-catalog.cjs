@@ -106,6 +106,7 @@ function cardHtml(it) {
       <div class="cardwrap">
       <a class="card" href="./${encodeURIComponent(it.dir)}/index.html"
         data-dir="${esc(it.dir)}" data-audio="${esc(it.audio || '')}"
+        data-single="${esc(it.single || '')}"
         data-clips="${esc(JSON.stringify(it.clips || (it.audio ? [it.audio] : [])))}"
         data-unitname="${esc(it.unitLabel || '')}"
         data-lesson="${Number(it.lessonOrder) || 0}"
@@ -116,7 +117,7 @@ function cardHtml(it) {
           <span class="en">${esc(it.titleEn)}</span>
           <span class="metas">${unit}${chips}</span>
         </span>
-        <span class="go" aria-hidden="true">开始学习 →</span>
+        <span class="acts">${it.single ? '<span class="dl" role="link" tabindex="0" title="下载整篇 mp3">⬇ 音频</span>' : ''}<span class="go" aria-hidden="true">开始学习 →</span></span>
       </a>
       <button class="pick" type="button" data-dir="${esc(it.dir)}" aria-pressed="false"
         aria-label="加入循环播放：${esc(it.titleZh || it.titleEn)}" title="加入循环播放"><span class="pick-ico">＋</span></button>
@@ -266,6 +267,13 @@ const page = `<!doctype html>
   }
   .go { font-family: var(--f-ui); font-size: 14.5px; font-weight: 600; color: var(--navy); white-space: nowrap; }
   .card:hover .go { text-decoration: underline; }
+  .acts { display: flex; align-items: center; gap: 12px; }
+  .dl {
+    font-family: var(--f-ui); font-size: 13px; font-weight: 600; color: #c4471f;
+    background: #fff8f4; border: 1px solid #f0c9b8; border-radius: 999px; padding: 3px 10px;
+    white-space: nowrap; cursor: pointer;
+  }
+  .dl:hover { background: #ffece3; border-color: #e2a48c; }
   /* 卡片右上角：加入循环播放 */
   .cardwrap { position: relative; }
   .card { padding-right: 66px; }
@@ -312,7 +320,7 @@ const page = `<!doctype html>
     .tab { font-size: 16px; padding: 8px 9px 10px; gap: 5px; }
     .tab small { display: none; }
     .card { grid-template-columns: 44px 1fr; gap: 12px; padding: 15px 56px 15px 15px; }
-    .go { grid-column: 2; }
+    .acts { grid-column: 2; }
     .pick { right: 12px; width: 34px; height: 34px; font-size: 14px; }
     .pl { gap: 8px; padding: 8px 10px; border-radius: 12px 12px 0 0; }
     .pl-btn { width: 36px; height: 36px; }
@@ -471,6 +479,30 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
   rebuildUnitFilter();
   applyUnitFilter();
 
+  // 点卡片里的「⬇ 音频」：下载整篇 mp3（卡片本身是链接，要拦住跳转）
+  document.addEventListener('click', function (ev) {
+    var dl = ev.target.closest ? ev.target.closest('.dl') : null;
+    if (!dl) return;
+    ev.preventDefault();
+    ev.stopPropagation();
+    var card = dl.closest('.card');
+    var src = card ? card.getAttribute('data-single') : '';
+    if (!src) return;
+    var zhEl = card.querySelector('.zh');
+    var a = document.createElement('a');
+    a.href = src;
+    a.download = (zhEl ? zhEl.textContent.trim() : 'audio') + '.mp3';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key !== 'Enter' && ev.key !== ' ') return;
+    if (!ev.target || !ev.target.classList || !ev.target.classList.contains('dl')) return;
+    ev.preventDefault();
+    ev.target.click();
+  });
+
   // ---------- 循环播放（只放整篇音频，不显示原文） ----------
   var PL_KEY = 'rp.playlist.v1';
   var plMap = {};
@@ -491,6 +523,8 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
     var clips = [];
     try { clips = JSON.parse(c.getAttribute('data-clips') || '[]'); } catch (e) { clips = []; }
     if (!clips.length && c.getAttribute('data-audio')) clips = [c.getAttribute('data-audio')];
+    var single = c.getAttribute('data-single') || '';
+    if (single) clips = [single];   // 有整篇 mp3 就整篇播（古诗文）
     plMap[dir] = { clips: clips, title: zh ? zh.textContent : dir };
   });
 
