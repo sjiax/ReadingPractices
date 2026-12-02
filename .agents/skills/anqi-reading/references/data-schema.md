@@ -66,7 +66,7 @@ module.exports = {
 | `lines[].p` | 分组：独白按自然段；对话按“轮”（同一个人的连续几句算一轮），从 1 开始 |
 | `lines[].speaker` | 显示名，如 `Host`、`Dr Lu`、`Mandy`；对话必须有 |
 | `lines[].voice` | `female` 或 `male`，必须存在于 `voices` |
-| `voices.female/male` | `tts` 是 Edge 音色 id；安琪固定 Ava + Andrew |
+| `voices.female/male` | `tts` 是 Edge 音色 id；默认 Ava + Andrew，可按用户指定单篇覆盖（anqi03 用 Sonia / Ryan 英式）；单词/短语跟随 female |
 | `forms` | 只写原文里真实出现的词形；同一词形不能同时属于两个词条 |
 | `vocab[].w` | 词条原形；`forms` 里的实际词形用于原文匹配 |
 | `vocab[].core` | 16–21 个核心词，卡片和页面会打 ★ |

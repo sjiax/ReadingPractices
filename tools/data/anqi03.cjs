@@ -1,5 +1,5 @@
 // 安琪 · 第 03 篇（人教版八年级上册 Unit 7 Section B 1b · Ready for Tomorrow?）
-// 安琪专用版式：只保留“原文注释”；一句一行，句下译文；本篇按用户要求用 -6%；对话用女声 Host + 男声 Dr Lu。
+// 安琪专用版式：只保留“原文注释”；一句一行，句下译文；本篇按用户要求用 -6%；对话用女声 Sonia（英式）+ 男声 Ryan（英式）。
 module.exports = {
   no: 3,
   titleEn: 'Ready for Tomorrow?',
@@ -15,16 +15,16 @@ module.exports = {
   sectionLabel: 'Section B 1b',
   mode: 'dialogue',
   rate: { sent: '-6%', word: '-6%', phrase: '-6%' },
-  audioVersion: '6pct',
+  audioVersion: '6pct-gb',
   voices: {
-    female: { key: 'ava', label: '女声 Ava', tts: 'en-US-AvaMultilingualNeural' },
-    male: { key: 'andrew', label: '男声 Andrew', tts: 'en-US-AndrewMultilingualNeural' }
+    female: { key: 'sonia', label: '女声 Sonia（英式）', tts: 'en-GB-SoniaNeural' },
+    male: { key: 'ryan', label: '男声 Ryan（英式）', tts: 'en-GB-RyanNeural' }
   },
   defaultVoice: 'female',
   readGap: 0.25,
 
   leadZh:
-    '主持人采访未来学家陆星远博士：50 年后的生活会怎样？机器人、AI 与人类的工作将如何变化？全文 15 轮对话、33 句，女声读主持人、男声读陆博士；每句英文下配中文，生词和短语尽量多收。',
+    '主持人采访未来学家陆星远博士：50 年后的生活会怎样？机器人、AI 与人类的工作将如何变化？全文 15 轮对话、33 句，女声 Sonia（英式）读主持人、男声 Ryan（英式）读陆博士；每句英文下配中文，生词和短语尽量多收。',
 
   lines: [
     { p: 1, speaker: 'Host', voice: 'female', en: 'Good evening, everyone!', zh: '大家晚上好！' },

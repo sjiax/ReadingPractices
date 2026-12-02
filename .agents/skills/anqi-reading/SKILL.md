@@ -38,7 +38,7 @@ anqiNN/
 
 1. **默认语速 `-18%`**：句子、单词、短语默认全部 `-18%`，在数据里写 `rate: { sent: '-18%', word: '-18%', phrase: '-18%' }`。用户指定别的语速时（如 anqi03 的 `-6%`）只改这一篇的 `rate`，重跑音频，页面/目录/页脚会自动跟着变。
 2. **一句一行**：按句号/问号/感叹号切分，每句一个 `.tx-row`；译文 `.zh` 固定在该句下方。
-3. **对话男女双声**：`mode: 'dialogue'` 时，女声 Host 用 `en-US-AvaMultilingualNeural`，男声 Dr Lu 用 `en-US-AndrewMultilingualNeural`；`mode: 'monologue'` 全篇女声 Ava。
+3. **对话男女双声**：`mode: 'dialogue'` 时，默认女声 Host 用 `en-US-AvaMultilingualNeural`，男声 Dr Lu 用 `en-US-AndrewMultilingualNeural`；**用户指定音色时改 `voices.female/male` 的 `tts` 与 `label`**（如 anqi03 用 `en-GB-SoniaNeural` / `en-GB-RyanNeural`），单词/短语跟随 `female`。`mode: 'monologue'` 默认全篇女声 Ava。
 4. **只做原文注释**：页面只能有一个 `<section id="text">`，没有旧板块的 id。
 5. **尽量多收词**：
    - 独白 45 个生词左右；对话 60–65 个；短语 20–30 条。

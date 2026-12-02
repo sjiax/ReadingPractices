@@ -124,7 +124,7 @@ node check-links.cjs      ".."
 - **女声 `ava` 一套**：句子、单词、短语全部用 `en-US-AvaMultilingualNeural`；不再生成男声版本。
 - 语速默认：句子 `-6%`，单词与短语 `-8%`；短语整条连读、不逐词断开。**单篇要更慢时在数据里写 `rate: { sent, word, phrase }`**（如 `wenwen06` / `wenwen07` 按用户要求全部用 `-26%`），命令行参数优先于数据、数据优先于默认。
 - **2026-12 的状态**：旧版九篇英语篇目（wenwen01–07、anqi01–02）都只登记 `ava` 一套；头部「音色」菜单保留，但只有「女声 Ava」一个选项。所有旧男声音频已删除并用 Ava 重录。
-- **安琪 03 起（默认 -18%）**：句子、单词、短语默认全部 `-18%`；**按用户指定可单篇覆盖**（如 anqi03 在 2026-12 按要求改为 `-6%`）。音频平铺在 `assets/audio/{title,full}.mp3 + s/w/p`。独白篇全用 Ava；**情景对话用 Ava（女声 Host）+ Andrew（男声 Dr Lu）**，同一篇内按 `lines[].voice` 分配，`full.mp3` 是标题 + 各句 mp3 的顺序拼接。不要因为旧约定“只有 Ava”而把对话读成单声。
+- **安琪 03 起（默认 -18%）**：句子、单词、短语默认全部 `-18%`；**按用户指定可单篇覆盖**（如 anqi03 在 2026-12 按要求改为 `-6%`）。音频平铺在 `assets/audio/{title,full}.mp3 + s/w/p`。独白篇默认全用 Ava；**情景对话默认 Ava（女声 Host）+ Andrew（男声 Dr Lu）**，同一篇内按 `lines[].voice` 分配，`full.mp3` 是标题 + 各句 mp3 的顺序拼接。**音色也可按用户指定单篇覆盖**：改数据里的 `voices.female/male`，单词/短语跟随 `female`（anqi03 在 2026-12 改为 Sonia / Ryan 英式）。不要因为旧约定“只有 Ava”而把对话读成单声。
 - **重录音频后必须破缓存**：在数据里加/改 `audioVersion`（如 `audioVersion: '6pct'`），`build-anqi-html` 和 `build-catalog` 会自动给音频 URL 加 `?v=…`；只换 mp3 文件而 URL 不变时，Cloudflare 可能继续返回旧音频。
 
 ## 5. 内容约定
