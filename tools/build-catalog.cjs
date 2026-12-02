@@ -20,6 +20,10 @@ const strip = (s) => String(s).replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim
 function findFullAudio(dir) {
   const base = path.join(dir, 'assets', 'audio');
   if (!fs.existsSync(base)) return '';
+  // 安琪 03 起：原文注释版把音频平铺在 assets/audio/ 下
+  if (fs.existsSync(path.join(base, 'full.mp3'))) {
+    return './' + encodeURIComponent(path.basename(dir)) + '/assets/audio/full.mp3';
+  }
   const keys = fs.readdirSync(base, { withFileTypes: true })
     .filter((e) => e.isDirectory()).map((e) => e.name);
   const rank = (k) => (k === 'ava' ? 0 : k === 'yunjian' ? 1 : 9);
@@ -163,7 +167,7 @@ const page = `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>阅读精读 · 古诗文朗读</title>
-<meta name="description" content="文文和安琪的学习包：英语阅读（原文、选择题、逐句对照、生词构词）与八年级古诗文朗读（原文、译文、三色词条、逐句讲解音频）。">
+<meta name="description" content="文文和安琪的学习包：英语阅读（原文注释、选择题、逐句对照、生词构词）与八年级古诗文朗读（原文、译文、三色词条、逐句讲解音频）。">
 <style>
   :root {
     --ink: #15191f; --ink-2: #26303b; --muted: #4f5b68;
@@ -332,14 +336,14 @@ const page = `<!doctype html>
     <p class="kicker">阅读精读 · 古诗文朗读</p>
     <h1>Reading Practices</h1>
     <p class="sub">阅读精读与古诗文朗读学习包</p>
-    <p class="lead">英语阅读每篇先看整段原文和 5 道选择题，再逐句对照、点词看音标与构词；古诗文每篇一句一行，原文下面跟译文，行内三色词条，点一下听“原句 → 词条解析 → 译文”。所有音频都是本地文件，断网也能用。</p>
+    <p class="lead">英语阅读分两种：文文篇是“原文 → 选择题 → 逐句对照 → 生词表”的完整学习包；安琪篇从第 03 篇起只保留“原文注释”，一句英文一行、句下译文，生词和短语尽量多收，点击可看音标、构词、变形、例句。古诗文每篇一句一行，原文下面跟译文，行内三色词条，点一下听“原句 → 词条解析 → 译文”。所有音频都是本地文件，断网也能用。</p>
   </header>
 
 ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 wenwenNN / anqiNN 文件夹放进站点根后重新生成目录。</p>'}
 
   <footer>
     <span>共 ${items.length} 篇</span>
-    <span>朗读：英语篇用女声 Ava；古诗文篇用男声云健（正常语速）</span>
+    <span>朗读：英语篇用 Ava；安琪对话篇用 Ava + Andrew 双人声；古诗文篇用男声云健（正常语速）</span>
     <span>纯静态页面，无外部依赖</span>
     <span style="color:#7d8794">更新于 ${stamp()}</span>
   </footer>

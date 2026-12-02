@@ -1,0 +1,492 @@
+{
+ "title.mp3": {
+  "hash": "f1d8b291befc639f1511775a3a7e417264258763",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "My Dreams for the Future"
+ },
+ "s/01.mp3": {
+  "hash": "eba21b3871f75a99083342564dd5c98c5dc1b026",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "What will my life be like in 20 years?"
+ },
+ "s/02.mp3": {
+  "hash": "34beeaa59ad8520281d55eddc1c0eaab5425f370",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "It’s not an easy question, but here are a few of my predictions."
+ },
+ "s/03.mp3": {
+  "hash": "13796f8e739f37ddf8757f7de2c35cf41f80aff3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "I love art, so I think I will become an artist."
+ },
+ "s/04.mp3": {
+  "hash": "1b607ba0ef7e7007f914051e80b02bb3b9b50a7f",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "I want to study art in France, and then I will visit all the famous art museums."
+ },
+ "s/05.mp3": {
+  "hash": "14158494cf38b5bca14ea1b1832a32fda2d5b1ce",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "I will learn a lot about different artists and their works of art, and I will create my own too."
+ },
+ "s/06.mp3": {
+  "hash": "5057da25803bc3d180b18e44c64e1b0935f75cca",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "As an artist, I will live in the countryside and stay close to nature."
+ },
+ "s/07.mp3": {
+  "hash": "4b0b38cd8ab70d93acd7d992e3c32b5093972650",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "There will be flowers and plants around my home."
+ },
+ "s/08.mp3": {
+  "hash": "a96e6e3f93e13f03c41dfd077d596139717dbc1b",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "Life there will give me good ideas for making art."
+ },
+ "s/09.mp3": {
+  "hash": "89d6e0f34f206b20bf27787ca9b6726758a8eba0",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "At the weekend, I will invite friends to come over and have fun together."
+ },
+ "s/10.mp3": {
+  "hash": "43c9a173d36d843a76f75073be47661366ac1539",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "I believe these dreams will come true as long as I study hard and keep on trying."
+ },
+ "w/01-life.mp3": {
+  "hash": "08d1cccbe536273c81cf8d71e26e71c02de0b0dd",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "life"
+ },
+ "w/02-future.mp3": {
+  "hash": "0baef0b9c4e93c262e0704e1828cb1058dd89443",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "future"
+ },
+ "w/03-prediction.mp3": {
+  "hash": "12902ca0e71b3fb4affa25eaf9cbe8a782134532",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "prediction"
+ },
+ "w/04-easy.mp3": {
+  "hash": "a1178f5416892e4c86656bd11f080fa11f1affc1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "easy"
+ },
+ "w/05-question.mp3": {
+  "hash": "3c03021c55af61aaf7408a702a715c12538e5ec4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "question"
+ },
+ "w/06-few.mp3": {
+  "hash": "e984f9c998cb3c875bf4f6d0b949b6bbd49ba8fd",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "few"
+ },
+ "w/07-art.mp3": {
+  "hash": "1c6fb8c99f5dc34f7f02ae3360d261812775d88b",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "art"
+ },
+ "w/08-artist.mp3": {
+  "hash": "dacbc480043c6556c2a85e0cd8c44c2e18fe3548",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "artist"
+ },
+ "w/09-study.mp3": {
+  "hash": "069183c34f217ee037985fe4fdd93ac8e3ae4791",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "study"
+ },
+ "w/10-france.mp3": {
+  "hash": "d29f838186200c04e1e0a7fb0d11302cc84dc8b8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "France"
+ },
+ "w/11-famous.mp3": {
+  "hash": "3e2737d648295498e2be96f9a3e98bad4b9a9952",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "famous"
+ },
+ "w/12-museum.mp3": {
+  "hash": "b28eff4d9417df0917c77c4e78090957da50d66d",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "museum"
+ },
+ "w/13-learn.mp3": {
+  "hash": "1d0d2cbd3b641606942a734d949e8d8d69529ba1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "learn"
+ },
+ "w/14-different.mp3": {
+  "hash": "fe4949b0999fc31c7b7575d826fdfecc04fb278d",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "different"
+ },
+ "w/15-work.mp3": {
+  "hash": "c718fc5416ccac198484e3a4cf721a92db0bfb88",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "work"
+ },
+ "w/16-create.mp3": {
+  "hash": "dbdf1486f2ba02073b832327e5523acf1db2148f",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "create"
+ },
+ "w/17-own.mp3": {
+  "hash": "36ab82ec51b02a4ca3bda341c9b90b52ca7a69d5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "own"
+ },
+ "w/18-countryside.mp3": {
+  "hash": "3007dfd4604e82c35c2dab4be247a010c47d8f4f",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "countryside"
+ },
+ "w/19-stay.mp3": {
+  "hash": "f9094c507f1011d8be643b4c083a6094ebbcf8bc",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "stay"
+ },
+ "w/20-close.mp3": {
+  "hash": "df285b9aeeaeef87d97e314a8217f8e75fd886c8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "close"
+ },
+ "w/21-nature.mp3": {
+  "hash": "8301f658d2b79e287369b030d961d1a8ef4fad55",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "nature"
+ },
+ "w/22-flower.mp3": {
+  "hash": "125c7cede2ba794915114dc2d0e45f461d30ed7d",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "flower"
+ },
+ "w/23-plant.mp3": {
+  "hash": "c233e22d1db1fea31c51ee16839a607d33524d6e",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "plant"
+ },
+ "w/24-around.mp3": {
+  "hash": "89d26bf726eaa5af61dfa95d33bf4293d8b75691",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "around"
+ },
+ "w/25-home.mp3": {
+  "hash": "fafbb938db857599d2d4a1f88bf4c284bcb8b590",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "home"
+ },
+ "w/26-idea.mp3": {
+  "hash": "797c8c37540d338bf64621bb42f6551df4cec5d9",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "idea"
+ },
+ "w/27-weekend.mp3": {
+  "hash": "8348973dcee1e1f868adc220911295843522ca9c",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "weekend"
+ },
+ "w/28-invite.mp3": {
+  "hash": "85113540e2a2b914735255ac2f25bfb7e1985010",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "invite"
+ },
+ "w/29-fun.mp3": {
+  "hash": "7acce946a7a9a8c02f05d023f6dc22458d5aa7c8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "fun"
+ },
+ "w/30-together.mp3": {
+  "hash": "fdb7d6715f4c67eb991b58140ac1871e1bc03c5e",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "together"
+ },
+ "w/31-believe.mp3": {
+  "hash": "c8f06449d8a1e5da2d687cafe65a4d9dc4d05e58",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "believe"
+ },
+ "w/32-dream.mp3": {
+  "hash": "8415cc45940c85d759c358b6ba63d7faf1a32d4d",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "dream"
+ },
+ "w/33-come.mp3": {
+  "hash": "f3aa256f58fddcc356826d8e57b6f415fafe40db",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "come"
+ },
+ "w/34-true.mp3": {
+  "hash": "d3384884d06615ceaa194b8c4d36b99c9058b22e",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "true"
+ },
+ "w/35-hard.mp3": {
+  "hash": "572be2a90c78261a30a57fe93e24618197e24dac",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "hard"
+ },
+ "w/36-keep.mp3": {
+  "hash": "2b729f8f6cf1826a85296642d687a4c7bdeb426a",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "keep"
+ },
+ "w/37-try.mp3": {
+  "hash": "3bd55dba42d6608271e9591482d848a4867552f2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "try"
+ },
+ "w/38-become.mp3": {
+  "hash": "bfcdf430b920fdc09eeab9214b049dc508e5ee8c",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "become"
+ },
+ "w/39-live.mp3": {
+  "hash": "989f4de7bf8223ec99f8fe4edaeae5e0d01362e9",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "live"
+ },
+ "w/40-visit.mp3": {
+  "hash": "4d4b34bfe77d7d42848bbd4d9b0afa172d098ca7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "visit"
+ },
+ "w/41-make.mp3": {
+  "hash": "d5b2484e90f2133e966a99ad672585ff90b40e35",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "make"
+ },
+ "w/42-give.mp3": {
+  "hash": "f4dcbe16469df894a414008ec66bd3c2331034e9",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "give"
+ },
+ "w/43-love.mp3": {
+  "hash": "4c6bb3db62a738f496a3172a6712450dcf59353c",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "love"
+ },
+ "w/44-think.mp3": {
+  "hash": "94bba9c1ed2cf864d774ed22afc811c8ccb04a59",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "think"
+ },
+ "w/45-want.mp3": {
+  "hash": "254b6f3f7492d1af95d3ca497e27daf7cd5e3b1c",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "want"
+ },
+ "p/01-in-20-years.mp3": {
+  "hash": "e8dfcdc3e9078bcb31a5f6a601094e46439382f2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "in 20 years"
+ },
+ "p/02-be-like.mp3": {
+  "hash": "6f0e2660615b2a77347dcf8b2dc35c2893ac45f2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "be like"
+ },
+ "p/03-not-an-easy-question.mp3": {
+  "hash": "95bd6cfd9380968cd1ed3e25f1ec0170dbf839ce",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "not an easy question"
+ },
+ "p/04-a-few-of.mp3": {
+  "hash": "e5600823f54179d8064e6b258fde0d0004a63caa",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "a few of"
+ },
+ "p/05-become-an-artist.mp3": {
+  "hash": "415b66ffd976522d318778d2d1743be3da37dca7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "become an artist"
+ },
+ "p/06-study-art.mp3": {
+  "hash": "2f194b6331edd8e7fda4c0382305c5df8fa9e01e",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "study art"
+ },
+ "p/07-in-france.mp3": {
+  "hash": "6ee29661934cd764ace9b7a5dfeed10700e7ea3b",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "in France"
+ },
+ "p/08-all-the-famous-art-museums.mp3": {
+  "hash": "5e2ba3f038d47acd16bf9d0214302e4df052be91",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "all the famous art museums"
+ },
+ "p/09-learn-a-lot-about.mp3": {
+  "hash": "178ba7ed1478308da17c619eb8130086e0e7a2db",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "learn a lot about"
+ },
+ "p/10-works-of-art.mp3": {
+  "hash": "c3be6b614168a3f7db2ca2e04c09bc4ea2be3bf7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "works of art"
+ },
+ "p/11-create-my-own.mp3": {
+  "hash": "4ab32517cb7ff79a7f1fac5ef759b47fb4afef25",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "create my own"
+ },
+ "p/12-live-in-the-countryside.mp3": {
+  "hash": "3faef0cd8d57d5a4c074393ab4a484e45ba6ff18",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "live in the countryside"
+ },
+ "p/13-stay-close-to-nature.mp3": {
+  "hash": "6b6c4553795aca4ac9672cc1840b6c0c7afd78b7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "stay close to nature"
+ },
+ "p/14-around-my-home.mp3": {
+  "hash": "0854eaba843ec29348b0b1673cbde2c49c66cf16",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "around my home"
+ },
+ "p/15-give-me-good-ideas.mp3": {
+  "hash": "c21cfb0a08da9a097279c1fd469a6e86e14fd986",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "give me good ideas"
+ },
+ "p/16-making-art.mp3": {
+  "hash": "02a25f0290c38c55f3b6a8f30b993ec0b96523cd",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "making art"
+ },
+ "p/17-at-the-weekend.mp3": {
+  "hash": "a534779afd7c1ddfd5527b6abddbf27cca3f52b0",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "At the weekend"
+ },
+ "p/18-invite-friends-to-come-over.mp3": {
+  "hash": "88a0b930b458903bd12573d2cb5b8d78d06b03c1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "invite friends to come over"
+ },
+ "p/19-have-fun-together.mp3": {
+  "hash": "2bbefb20e2dce15815bb4bc79a5eb819e7f2992b",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "have fun together"
+ },
+ "p/20-come-true.mp3": {
+  "hash": "df4f46eab03e3fb954ff4e80ff26f9f0fb960308",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "come true"
+ },
+ "p/21-as-long-as.mp3": {
+  "hash": "78c2509b7b75f012b9909374200d5f5ce5a5edd0",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "as long as"
+ },
+ "p/22-study-hard.mp3": {
+  "hash": "2aa3a36b56d75284a3613c4dccbf73862da1a21b",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "study hard"
+ },
+ "p/23-keep-on-trying.mp3": {
+  "hash": "c0c49f5800d889afe5d8681f73263cbe29540577",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-18%",
+  "text": "keep on trying"
+ },
+ "full.mp3": {
+  "sig": "5864bc3d5fd652afcd7a82ef5585f012ec0a8f09",
+  "parts": [
+   "title.mp3",
+   "s/01.mp3",
+   "s/02.mp3",
+   "s/03.mp3",
+   "s/04.mp3",
+   "s/05.mp3",
+   "s/06.mp3",
+   "s/07.mp3",
+   "s/08.mp3",
+   "s/09.mp3",
+   "s/10.mp3"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "no": 3,
+ "titleEn": "Ready for Tomorrow?",
+ "titleZh": "为明天做好准备",
+ "lead": "主持人采访未来学家陆星远博士：50 年后的生活会怎样？机器人、AI 与人类的工作将如何变化？全文 15 轮对话、33 句，女声读主持人、男声读陆博士；每句英文下配中文，生词和短语尽量多收。",
+ "student": "anqi",
+ "studentZh": "安琪",
+ "gradeZh": "八年级",
+ "unit": 7,
+ "unitLabel": "Unit 7",
+ "part": 1,
+ "sectionLabel": "Section B 1b",
+ "layout": "notes-only",
+ "chips": [
+  "原文 257 词",
+  "15 轮对话 · 33 句",
+  "64 个生词",
+  "30 个短语",
+  "语速 -18%"
+ ],
+ "stats": {
+  "words": 257,
+  "paragraphs": 15,
+  "sentences": 33,
+  "vocab": 64,
+  "phrases": 30,
+  "questions": 0
+ }
+}

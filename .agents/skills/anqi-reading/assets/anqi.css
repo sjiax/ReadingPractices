@@ -1,0 +1,386 @@
+/* 安琪专用阅读页：只保留“原文注释”一个板块 · 一句一行 · 句下译文 */
+/* 依赖 ../assets/style.css（全站基础样式）；本文件只做本版式的覆盖。 */
+
+.anqi-page { --anqi-line: #dfe6ee; --anqi-f: #1667d2; --anqi-m: #1c6047; }
+
+.anqi-page .wrap { max-width: 980px; }
+
+.anqi-page header.top { padding: 38px 0 6px; }
+
+.anqi-page .kicker { letter-spacing: .14em; }
+
+.anqi-page .sub { margin-bottom: 14px; }
+
+.anqi-page .lead { font-size: 18.5px; line-height: 1.78; }
+
+.anqi-page .voice-legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin: 14px 0 0;
+  font-family: var(--f-ui);
+  font-size: 14px;
+  color: #4f5b68;
+}
+
+.anqi-page .voice-legend b { font-weight: 600; color: #26303b; }
+
+.anqi-page .vdot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex: none;
+  display: inline-block;
+  margin-left: 4px;
+}
+
+.anqi-page .vdot.f { background: #4e90d0; }
+.anqi-page .vdot.m { background: #2f8b62; margin-left: 14px; }
+
+.anqi-page section#text {
+  margin-top: 24px;
+  scroll-margin-top: 118px;
+}
+
+.anqi-page #text h2 {
+  margin-top: 10px;
+  font-size: 23px;
+}
+
+.anqi-page #text h2 small { font-size: 14px; }
+
+.anqi-page .txbar {
+  gap: 9px 14px;
+  margin-bottom: 8px;
+  padding: 10px 0 4px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.anqi-page .txbar .switch { margin-left: 0; }
+.anqi-page .txbar .printbtn { margin-left: auto; }
+.anqi-page .txbar .txhint { line-height: 1.6; }
+
+.anqi-page .txtitle {
+  margin-bottom: 4px;
+  padding: 12px 0 13px;
+}
+
+.anqi-page .txtitle.tx-flowp { padding-top: 44px; }
+
+.anqi-page .txtitle h3 { font-size: 30px; line-height: 1.3; }
+.anqi-page .txtitle p { font-size: 16px; }
+
+.anqi-page .tx { padding-top: 2px; }
+
+.anqi-page .turn {
+  margin: 0 0 26px;
+  padding: 2px 0 4px 14px;
+  border-left: 3px solid var(--anqi-line);
+  border-radius: 3px;
+}
+
+.anqi-page .turn:last-child { margin-bottom: 0; }
+.anqi-page .turn.voice-female { border-left-color: #a9c8e8; }
+.anqi-page .turn.voice-male { border-left-color: #a9d3bd; }
+
+.anqi-page .turn-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px 9px;
+  padding: 0 0 2px 2px;
+}
+
+.anqi-page .spk {
+  font-family: var(--f-ui);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #123c60;
+  background: #eaf3fc;
+  border: 1px solid #c9def3;
+  border-radius: 999px;
+  padding: 1px 11px;
+}
+
+.anqi-page .spk.male {
+  color: #12442f;
+  background: #eaf6ef;
+  border-color: #b9ddc9;
+}
+
+.anqi-page .vtag {
+  font-family: var(--f-ui);
+  font-size: 12px;
+  color: #74818e;
+  letter-spacing: .02em;
+}
+
+.anqi-page .para-head {
+  font-family: var(--f-ui);
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  color: #74818e;
+  padding: 0 0 3px 2px;
+}
+
+.anqi-page .tx-row {
+  position: relative;
+  margin: 0;
+  padding: 9px 12px 7px 46px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  transition: background .15s;
+}
+
+.anqi-page .tx-row + .tx-row { margin-top: 1px; }
+
+.anqi-page .tx-row.playing {
+  background: #fff8e0;
+  box-shadow: inset 3px 0 0 #e0b23c;
+}
+
+.anqi-page .tx-row .en {
+  font-size: 21.5px;
+  line-height: 2.55;
+  font-weight: 700;
+  color: #10151b;
+  overflow-wrap: break-word;
+}
+
+.anqi-page .tx-row .zh {
+  margin: -11px 0 0;
+  padding-right: 4px;
+  font-family: var(--f-zh);
+  font-size: 18.5px;
+  line-height: 1.7;
+  color: #3d4a57;
+}
+
+/* 单句播放：触屏也能点，不用双击 */
+.anqi-page .lineplay {
+  position: absolute;
+  left: 7px;
+  top: 16px;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #c9d5e2;
+  border-radius: 50%;
+  background: #fff;
+  color: #123c60;
+  font-family: var(--f-ui);
+  font-size: 11px;
+  line-height: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background .15s, border-color .15s, color .15s;
+}
+
+.anqi-page .lineplay:hover,
+.anqi-page .lineplay:focus-visible {
+  background: #eaf3fc;
+  border-color: #8fb5dd;
+  outline: none;
+}
+
+/* 行间注：只显示一行中文，音标/原型放在弹卡里；避免密集注互相压 */
+.anqi-page .tx-row .gl {
+  bottom: calc(100% + 1px);
+  padding: 0 2px 1px;
+  border-radius: 5px;
+  z-index: 3;
+}
+
+.anqi-page .tx-row .gl .gz {
+  font-family: "Microsoft YaHei", "微软雅黑", "PingFang SC", sans-serif;
+  font-size: 12.5px;
+  line-height: 1.18;
+  font-weight: 400;
+  color: #945c00;
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.anqi-page .tx-row .gl .gi { display: none; }
+
+.anqi-page .tx-row .pnh {
+  left: 50%;
+  bottom: calc(100% + 1px);
+  transform: translateX(calc(-50% + var(--shift, 0px)));
+  padding: 0 2px 1px;
+  border-radius: 5px;
+  z-index: 3;
+}
+
+.anqi-page .tx-row .pnh .pz {
+  font-family: "KaiTi", "STKaiti", "Kaiti SC", "PingFang SC", serif;
+  font-size: 13px;
+  line-height: 1.22;
+  font-weight: 400;
+  color: #0a7a4d;
+}
+
+.anqi-page .tx-row .pnh .pe { display: none; }
+
+/* 短语里的生词用绿色下划线：点它仍然开生词卡 */
+.anqi-page .tx-row .w.wp { border-bottom-color: #1c6047; }
+
+/* 显示/隐藏译文与词注 */
+.anqi-page .tx.hide-zh .tx-row .zh { display: none; }
+
+.anqi-page .tx.hide-notes .tx-row .gl,
+.anqi-page .tx.hide-notes .tx-row .pnh { display: none; }
+
+.anqi-page .tx.hide-notes .tx-row .en { line-height: 1.9; }
+
+.anqi-page .tx.hide-notes .tx-row { padding-top: 7px; padding-bottom: 7px; }
+
+.anqi-page .tx.hide-zh .tx-row .en { margin-bottom: 0; }
+
+.anqi-page .tx.hide-zh.hide-notes .tx-row .en { line-height: 1.8; }
+
+.anqi-page.is-printing .bar,
+.anqi-page.is-printing .pagenav { visibility: hidden; }
+
+.anqi-page footer { margin-top: 48px; }
+
+/* ---------- iPad ---------- */
+@media (max-width: 1024px) {
+  .anqi-page .wrap { max-width: 100%; }
+  .anqi-page .txtitle h3 { font-size: 28px; }
+  .anqi-page .tx-row .en { font-size: 20.5px; }
+  .anqi-page .tx-row .zh { font-size: 18px; }
+}
+
+/* ---------- 手机 ---------- */
+@media (max-width: 620px) {
+  .anqi-page header.top { padding-top: 28px; }
+  .anqi-page .lead { font-size: 17.5px; }
+  .anqi-page .voice-legend { font-size: 13px; gap: 4px 7px; }
+  .anqi-page .vdot.m { margin-left: 8px; }
+  .anqi-page #text h2 { font-size: 21px; flex-wrap: wrap; }
+  .anqi-page #text h2 small { margin-left: 0; flex-basis: 100%; font-size: 13px; }
+  .anqi-page .txbar { align-items: flex-start; }
+  .anqi-page .txbar .printbtn { margin-left: 0; }
+  .anqi-page .txbar .txhint { flex-basis: 100%; font-size: 13px; }
+  .anqi-page .txtitle h3 { font-size: 25px; }
+  .anqi-page .txtitle.tx-flowp { padding-top: 42px; }
+  .anqi-page .turn { padding-left: 8px; margin-bottom: 22px; border-left-width: 2px; }
+  .anqi-page .tx-row { padding: 7px 4px 6px 38px; }
+  .anqi-page .tx-row .en { font-size: 19.5px; line-height: 2.6; }
+  .anqi-page .tx-row .zh { margin-top: -10px; font-size: 17.5px; line-height: 1.68; }
+  .anqi-page .lineplay { left: 2px; top: 14px; width: 28px; height: 28px; font-size: 10px; }
+  .anqi-page .tx-row .gl .gz { font-size: 12px; }
+  .anqi-page .tx-row .pnh .pz { font-size: 12.5px; }
+}
+
+/* ---------- 打印：只输出原文注释（标题 + 句子 + 译文 + 行间注） ---------- */
+@media print {
+  @page { size: A4; margin: 13mm 12mm; }
+
+  body.anqi-page { padding: 0; font-size: 11pt; }
+
+  body.print-text .wrap { max-width: none; }
+
+  body.print-text .wrap > :not(#text) { display: none !important; }
+
+  body.print-text.anqi-page .back,
+  body.print-text.anqi-page .bar,
+  body.print-text.anqi-page .pagenav,
+  body.print-text.anqi-page .lineplay,
+  body.print-text.anqi-page .txbar,
+  body.print-text.anqi-page .vtag,
+  body.print-text.anqi-page footer { display: none !important; }
+
+  body.print-text.anqi-page section#text { margin: 0; }
+
+  body.print-text.anqi-page #text h2 { display: none !important; }
+
+  body.print-text.anqi-page .txtitle {
+    margin: 0 0 3.5mm;
+    padding: 3mm 0 2.5mm;
+    border-top: 0;
+    border-bottom: 1px solid #bbb;
+  }
+
+  body.print-text.anqi-page .txtitle.tx-flowp { padding-top: 5.5mm; }
+
+  body.print-text.anqi-page .txtitle h3 { font-size: 17pt; }
+
+  body.print-text.anqi-page .txtitle p { font-size: 10pt; }
+
+  body.print-text.anqi-page .tx { padding-top: 0; }
+
+  body.print-text.anqi-page .turn {
+    margin: 0 0 3.6mm;
+    padding: 0;
+    border-left: 0;
+  }
+
+  body.print-text.anqi-page .turn-head {
+    padding: 0 0 0.6mm;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  body.print-text.anqi-page .spk {
+    font-size: 9.5pt;
+    color: #000;
+    background: none;
+    border: 0;
+    padding: 0;
+  }
+
+  body.print-text.anqi-page .para-head { font-size: 8.5pt; color: #444; padding: 0 0 0.6mm; break-after: avoid; }
+
+  body.print-text.anqi-page .tx-row {
+    padding: 0.9mm 0 1.2mm;
+    background: none !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  body.print-text.anqi-page .tx-row .en {
+    font-size: 11.5pt;
+    line-height: 2.25;
+    color: #000;
+  }
+
+  body.print-text.anqi-page .tx-row .zh {
+    margin-top: -1.2mm;
+    font-size: 9pt;
+    line-height: 1.48;
+    color: #222;
+  }
+
+  body.print-text.anqi-page .tx.hide-zh .tx-row .zh,
+  body.print-text.anqi-page .tx.hide-notes .tx-row .gl,
+  body.print-text.anqi-page .tx.hide-notes .tx-row .pnh { display: flex !important; }
+
+  body.print-text.anqi-page .tx.hide-zh .tx-row .zh { display: block !important; }
+
+  body.print-text.anqi-page .tx.hide-notes .tx-row .en { line-height: 2.25; }
+
+  body.print-text.anqi-page .tx-row .gl .gz,
+  body.print-text.anqi-page .tx-row .pnh .pz {
+    font-size: 7.5pt;
+    line-height: 1.05;
+    background: #fff;
+  }
+
+  body.print-text.anqi-page .tx-row .gl,
+  body.print-text.anqi-page .tx-row .pnh { bottom: calc(100% + 0.3mm); }
+
+  body.print-text.anqi-page .tx-row .gl .gi,
+  body.print-text.anqi-page .tx-row .pnh .pe { display: none; }
+
+  body.print-text { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
