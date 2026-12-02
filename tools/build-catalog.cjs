@@ -66,7 +66,9 @@ function loadPractice(dir) {
     };
   }
   meta.dir = path.basename(dir);
-  meta.audio = findFullAudio(dir);
+  // 音频文件名固定时，重录后用 ?v=… 破缓存（页面 practice.json 里写 audioVersion）
+  const ver = meta.audioVersion ? '?v=' + encodeURIComponent(meta.audioVersion) : '';
+  meta.audio = findFullAudio(dir) + ver;
   return meta;
 }
 

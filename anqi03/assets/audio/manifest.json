@@ -1,774 +1,774 @@
 {
  "title.mp3": {
-  "hash": "46d38b5d47c6dbd21ebebc7e22210cc540c77260",
+  "hash": "23a68217d242b79ff8ce75d49c4041cd9c8ba81d",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Ready for Tomorrow?"
  },
  "s/01.mp3": {
-  "hash": "50af305787d6a633d83ac55100da9519ee127467",
+  "hash": "22d013168f55ada11aafa8dccebeff15063d525f",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Good evening, everyone!"
  },
  "s/02.mp3": {
-  "hash": "6297c184d08fa2b3f7af71e5c5a21dd51ab50f71",
+  "hash": "467765285c15c18828e8726cb3cbee05a185ce80",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Our guest today is Doctor Lu Xingyuan, chief researcher of the Future World Research Centre."
  },
  "s/03.mp3": {
-  "hash": "bb0927c2b0e88358930c9b30bad763c71312e24e",
+  "hash": "15680aa4172b499040ac58ce223c7c8e591752b6",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "So welcome to our show, Doctor Lu."
  },
  "s/04.mp3": {
-  "hash": "3de94c116728fd034d7ed006ed0ae4893f5db5f1",
+  "hash": "afe07d1a81951a8503e4ccd7ae4dde2dac70f9cb",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Good evening."
  },
  "s/05.mp3": {
-  "hash": "9b215fe473cd10d1c94846230e9a9afd095de19c",
+  "hash": "ac7c18bd0aaab2fae4d47e1befc926648fed942e",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Thank you, it’s a pleasure to be here."
  },
  "s/06.mp3": {
-  "hash": "0e4102e77f8a5a65c4a1e1ae17fbf9d94dc0530b",
+  "hash": "c762f3d565786bfe0f6274d48edee88476b626c1",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Doctor Lu, thank you for joining us."
  },
  "s/07.mp3": {
-  "hash": "479babb8088241aed8b986985c5274afdca08438",
+  "hash": "971d8c2f8bb848b2e147bb8d6882a2ed67e8be67",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "So, as a futurist, can you tell us how life will be different in 50 years?"
  },
  "s/08.mp3": {
-  "hash": "cc65f8f0b2d58a3b46b573980073a6dba0a10207",
+  "hash": "f41a53050ffddff0e7b0ae9767202ba926c3f671",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Well, you’ll see robots working everywhere."
  },
  "s/09.mp3": {
-  "hash": "4ae827449706a6d9c0480275392c3e96118286a7",
+  "hash": "2cd60fb96a242684a9c3b65ad54259ecf6cc1537",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Can you give us some examples?"
  },
  "s/10.mp3": {
-  "hash": "878879476e94f6cc032d09cc0c94a3eef39375e3",
+  "hash": "95c0b81485690f82edd93fac56752864e3fb7cf2",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Well, as we all know, China’s robotics industry is growing fast."
  },
  "s/11.mp3": {
-  "hash": "12ece6892b005c086c1caa030161cca6253e4e93",
+  "hash": "9bed8bd16943ea34132465752a7836f14cde58a6",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Robots will make our life easier."
  },
  "s/12.mp3": {
-  "hash": "bf5aa956caee1a309c40ace5784851395be6aee2",
+  "hash": "162bea729b3a1308480909d01a5b58db65e77923",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "We’ll have service robots."
  },
  "s/13.mp3": {
-  "hash": "6651df72aba95a84e58419066e5309ba2c67d783",
+  "hash": "102100c16c8560aa28d92c9e4a95b506bfff54f3",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "They will do almost all our housework."
  },
  "s/14.mp3": {
-  "hash": "44849fdfe9e028ac9dc49ff4725820e363aa9490",
+  "hash": "cd96ee8e71402bf2c296c44312f8fbc845e0ac54",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "They will also help save lives when disasters and emergencies happen."
  },
  "s/15.mp3": {
-  "hash": "5a908ae298c3ecf0b432462a41b2d75bc91c0cc0",
+  "hash": "f742feeefdf1c702bc3351f71b5ed3a0c65df502",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "So, what jobs will humans still do in the future?"
  },
  "s/16.mp3": {
-  "hash": "f89c05189b564a3fcce1dcb20075079755361025",
+  "hash": "22c658d2afce217ab203e7cf5eaaa1ac70831ba3",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Good question!"
  },
  "s/17.mp3": {
-  "hash": "8e363375ca0466c33668cc5ea56f9c45c9522f4a",
+  "hash": "98b37023411f0dc43146e18074ff1e0e3443a444",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Some jobs today will disappear in the coming years."
  },
  "s/18.mp3": {
-  "hash": "63477df082ac2647a374f9bf7f0e066a449398a7",
+  "hash": "ca44ff5546258e346e94d9c5d4f34e9f95698e57",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "However, there will be more challenging jobs in the future, such as space pilots and A I experts."
  },
  "s/19.mp3": {
-  "hash": "ea9c3e5b21db605828556f80d7d1fa907f13de06",
+  "hash": "7478fa42aa875c359a75ec0ed07dd11634960233",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Do you think robots will replace humans one day?"
  },
  "s/20.mp3": {
-  "hash": "33f705b2a35b95cbd1e67f45aeda8f185148e5d5",
+  "hash": "68a1e6b5684f6e336dbf699d203c4e31369aefd3",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "No, I don’t."
  },
  "s/21.mp3": {
-  "hash": "db93b005d2aa630d2afd99782091f0add080245a",
+  "hash": "ff891727332e90b86f403adfa7b001c471d0e25e",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Our creativity and emotional intelligence are important for relationships."
  },
  "s/22.mp3": {
-  "hash": "0e115e6d8f139f18fa61f9efccd56655cdb6f5f0",
+  "hash": "2e3ca83ad4f7df17c591e3fafbf125a55b563c5d",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "A I will not replace humans for these things."
  },
  "s/23.mp3": {
-  "hash": "93a3959b72bb172f55a94513cf94205263bf5680",
+  "hash": "66e7b60646e9daaff83b37f66d279940ead2ef00",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "You mentioned A I."
  },
  "s/24.mp3": {
-  "hash": "81c9bf42df1bc2ea41aff413494ee0051f7b9482",
+  "hash": "2fbeca9bb52b16285cc90aa18a1ffc7ae48affb0",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "How will A I change our world?"
  },
  "s/25.mp3": {
-  "hash": "035097b8c5526dc0778ee32f966091f3b9fadb27",
+  "hash": "d80b257c9eb7100581b68dc07902b4e9e2a23105",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Well, it will certainly change how we work, study, and live."
  },
  "s/26.mp3": {
-  "hash": "221a01194a181d1bbc39cf9cd85e90de1e381803",
+  "hash": "f2b2c70bb79e3894024de269bd4c8dbc7da5551e",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "For example, a smart refrigerator will know what you need and order food for you when you’re running low."
  },
  "s/27.mp3": {
-  "hash": "41ee18436a13d755ece9bcff2e4b02fb3e601e9b",
+  "hash": "a2ad796c637fc91e5497eafde5bb8ec3a40c80b3",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Wow, that’ll save us a lot of time!"
  },
  "s/28.mp3": {
-  "hash": "0d0a8684a69cd632b7b9ea1ac06c134692b0d00e",
+  "hash": "4e37338296be6597bac4fec95f85ccd54bf3b5c9",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Now, my last question: How can we prepare for the future?"
  },
  "s/29.mp3": {
-  "hash": "b3426fb5889be76dedf843f6cbd7dc8e36d81ee3",
+  "hash": "fa0a4b50317765fc94cb2d95a7972764e3392390",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "It’s simple."
  },
  "s/30.mp3": {
-  "hash": "da95122bf47da3b537d464699e51a1cf76934965",
+  "hash": "650a5ae3911915f563c5a464bc2cbdc531fc5f55",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Just accept change."
  },
  "s/31.mp3": {
-  "hash": "1da98efcbdf603d1bbdff91e3426ed4dd85ecc79",
+  "hash": "5c3194482dbc1bcc12dae115601332c35573f62a",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Keep learning and working hard."
  },
  "s/32.mp3": {
-  "hash": "87d8a6f514d11df91738647b57a62ff3052ce0be",
+  "hash": "9b0874db8fcf2483aebf594d8a79f8ccd248df0d",
   "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Today’s choices will influence your future."
  },
  "s/33.mp3": {
-  "hash": "3f353211cc712f7d4be033dcd688079af24fb444",
+  "hash": "d8b2a37b22d291f500e500803e785a5ba0acc375",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Thank you for your time, Doctor Lu."
  },
  "w/01-guest.mp3": {
-  "hash": "192f86ab86acacba4fea714ce56f62e4f6ce7300",
+  "hash": "77b8a2aaed6ec9eaef8d574927da063d4f7b87f5",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "guest"
  },
  "w/02-chief.mp3": {
-  "hash": "0d57a86df603f0e18f4a8168b94922871e326e27",
+  "hash": "f1d21afacd429512db4bc4d6dd1d8056332884bf",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "chief"
  },
  "w/03-research.mp3": {
-  "hash": "9aea4fbc20d1ced6f9b4f1047b8705cecf3d7175",
+  "hash": "db6762a2235ec42614c2e59f9345691baaac389c",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "research"
  },
  "w/04-researcher.mp3": {
-  "hash": "d1d3c11e52bb45c4c6d5c37b4db3e38ad56f9445",
+  "hash": "bf1dc4f7dd1c40bc7364095ea6d270cbadbbbac9",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "researcher"
  },
  "w/05-centre.mp3": {
-  "hash": "8c86f2f64ae1cec3c42b9a23e698280cd930d7c0",
+  "hash": "57e400e1c662c9f55a3b24e968723d03a12f2fc4",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "centre"
  },
  "w/06-welcome.mp3": {
-  "hash": "8f672a87af8de87e8513315d20553d40cf4eefc9",
+  "hash": "ab3cb92b96a374684be09db39c4f65cb761dd0c0",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "welcome"
  },
  "w/07-pleasure.mp3": {
-  "hash": "e5b0e774310017364cb13bdf3d43c7bcf9f659bb",
+  "hash": "f9f1c14ccd0dc36fcb07ac878b800f6c07d39bb3",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "pleasure"
  },
  "w/08-futurist.mp3": {
-  "hash": "b07a025d35abb3c9f796884befb05ee2b1e336b1",
+  "hash": "818c1fd3bf9647c169361058a7847cf2d258ff26",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "futurist"
  },
  "w/09-future.mp3": {
-  "hash": "0baef0b9c4e93c262e0704e1828cb1058dd89443",
+  "hash": "7b0ba0b5a792224d0046277e030edd7a1ebc903f",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "future"
  },
  "w/10-robot.mp3": {
-  "hash": "d23873ae21b0de2e7dba83b58ee4467f06c36f56",
+  "hash": "d7998acc0cf7881cfb529881e399632f59d93405",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "robot"
  },
  "w/11-everywhere.mp3": {
-  "hash": "d97142a9e2a85f68d20beb83b3d063ff4c313d24",
+  "hash": "4bcc9656d7704a656f87f88e90040e8097a9713c",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "everywhere"
  },
  "w/12-example.mp3": {
-  "hash": "29469492969056db0107f5e0d0a8219e622c7f7e",
+  "hash": "cb8a9462121729d74da875d71b0ac8d585c72416",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "example"
  },
  "w/13-industry.mp3": {
-  "hash": "f680784c439eda60961e64c8b923cdcfbd2f8587",
+  "hash": "aeaf8bbd61bc89123a5bc39600770db1daf19220",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "industry"
  },
  "w/14-robotics.mp3": {
-  "hash": "2b6440bbd571f72492ade065cc1fb9f2ebb61a12",
+  "hash": "510f424605570b1cf8d8d73df443f3cc1992b4bd",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "robotics"
  },
  "w/15-grow.mp3": {
-  "hash": "c2e2716fad4180ec76386148297c1f475e0c8e95",
+  "hash": "2142d97792f94c6c8519ecc0ed0242b61fcb05b8",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "grow"
  },
  "w/16-service.mp3": {
-  "hash": "1ae8c557428e39a977b76b849b4a7225c171cd10",
+  "hash": "9feb3fd7505509cd8f5b0224c5724f81cc3a78ff",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "service"
  },
  "w/17-housework.mp3": {
-  "hash": "ae7c28f21d50bebba372f9d72639c72383268612",
+  "hash": "39d9ce3f32ff656c3cac1fc1ba6694ac0c45b2cf",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "housework"
  },
  "w/18-save.mp3": {
-  "hash": "faae6f4794545c5fc1c47c1fbdb00ddf81bc32fa",
+  "hash": "c0789ffce210197ba288d77000234bca31c0a872",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "save"
  },
  "w/19-disaster.mp3": {
-  "hash": "82ca2efbc4389c28e8bde3ca0e6f247b91cba65e",
+  "hash": "1d3cdc46c4acbc25d1eb9081b5cc532f9642d478",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "disaster"
  },
  "w/20-emergency.mp3": {
-  "hash": "61fe2679e4b0ce2c285aeda28f656af0cd8ba854",
+  "hash": "e21683d0d341439841b13396e21a77c6f7e66439",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "emergency"
  },
  "w/21-happen.mp3": {
-  "hash": "9e39dd6f6c6eb8810e4d2fbc01ba33f1f5184d34",
+  "hash": "63862968429710443b7449e214d866e1d4641614",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "happen"
  },
  "w/22-human.mp3": {
-  "hash": "eed0e89433607107976c9b4107bc330715b04dec",
+  "hash": "1ca5c364b15497c21b01acd39e72beda24c69643",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "human"
  },
  "w/23-disappear.mp3": {
-  "hash": "a89e0d1e40ac495667a6c37e2e6d902db589f763",
+  "hash": "bbb84571ab7b69a74bab22c09834170702021007",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "disappear"
  },
  "w/24-coming.mp3": {
-  "hash": "a82241f0cd174cd9db9a26fb01487a8abc24c25a",
+  "hash": "56717a5a0082cc823fb5df869411493ff78dad64",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "coming"
  },
  "w/25-however.mp3": {
-  "hash": "c94cbd38c405d9a66c5883aa2d6eda5a0c506136",
+  "hash": "f1b0a96035679668f17f9a8a928b5ce2a3e94151",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "however"
  },
  "w/26-challenging.mp3": {
-  "hash": "22b4546aa311349e76845d9d63433426753fdd2b",
+  "hash": "e07c3539dfd063b1d3358983e1887913e0cbb29e",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "challenging"
  },
  "w/27-space.mp3": {
-  "hash": "8f29b9ea9bc0ed8711beadc6b649a18d5c0004b6",
+  "hash": "4c127800834262a932ee155c5c143bebc1e8aed8",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "space"
  },
  "w/28-pilot.mp3": {
-  "hash": "73fc3dd71a8ddd5755b86a3320a06bcbae67ffd8",
+  "hash": "65bdfb24e9e5ce449e2b73722a360ccfccf456e0",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "pilot"
  },
  "w/29-expert.mp3": {
-  "hash": "a11a117ace136dd3d13580bf02a9e577c70d2fa2",
+  "hash": "bd8f867722e3eeba83b167faff61e517e559b257",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "expert"
  },
  "w/30-replace.mp3": {
-  "hash": "0b18a610708c927db82599eb8c7f7306f725f4d0",
+  "hash": "fd22d46a3b948ca77a2f791c9ad834803ac847b6",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "replace"
  },
  "w/31-creativity.mp3": {
-  "hash": "72f4ce8a9faf7c7acffc10f7c329473d6f69e51e",
+  "hash": "26add7cd964d8515217fdcdb83b658d05e76c6b2",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "creativity"
  },
  "w/32-emotional.mp3": {
-  "hash": "611fe9c2e0daa659b249c83bd6539091a5844264",
+  "hash": "0c750c32531a5b08435425d7afc5d680f5aa74e1",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "emotional"
  },
  "w/33-intelligence.mp3": {
-  "hash": "7e981320e7cfb02ca3818cc68ee767eefad9537a",
+  "hash": "0755ce0a3c32949099c041470221be0e28c9ed89",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "intelligence"
  },
  "w/34-relationship.mp3": {
-  "hash": "4ffbf11f40dbccdfb0ab3b430ed73a0922c073d4",
+  "hash": "1e0dd3180abdff2406cf5d75c62ca5c2dc6b0629",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "relationship"
  },
  "w/35-mention.mp3": {
-  "hash": "52dc8a9f90b35f9c185c8e0725bf66a3b2b11782",
+  "hash": "6458cb50b56660ca017a911381c3cd60c6e16d47",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "mention"
  },
  "w/36-certainly.mp3": {
-  "hash": "78b0fb67b2e5aa48b3b3a25cec0759d4e698774b",
+  "hash": "84deefc731491f603bb6817c54fb12ad29152032",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "certainly"
  },
  "w/37-smart.mp3": {
-  "hash": "81e62a052db561d5447f2bfe6f67944f9980db1c",
+  "hash": "748ace218a41b000e154bec3894d885907e785a1",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "smart"
  },
  "w/38-refrigerator.mp3": {
-  "hash": "4f0b5f17996560cf74b866d65008a5ceb28f6f6e",
+  "hash": "fec95e90537207dfc318a1faea4dda7bc4037990",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "refrigerator"
  },
  "w/39-order.mp3": {
-  "hash": "e420bcf4cf5715545accbbe8604911879685b52e",
+  "hash": "c8d69ed4bcdc10c8179bd67573514ccd7f2634d0",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "order"
  },
  "w/40-prepare.mp3": {
-  "hash": "e21ef86e2f1f2b917ef8c7272a48d9b756abdd84",
+  "hash": "eeb6e2c790486ec7ac13cced4efdda827b350df7",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "prepare"
  },
  "w/41-accept.mp3": {
-  "hash": "3123fb96e0ae8c4b021cd3ae2be0303426f9aa80",
+  "hash": "8d981f2ddabfc2782781448729a600b193dd9528",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "accept"
  },
  "w/42-change.mp3": {
-  "hash": "1948b59ade84b9e43082543a7891746a1249ee6d",
+  "hash": "d5fed92d7a07b166b4f1bd8ce276a9c603f7c69e",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "change"
  },
  "w/43-influence.mp3": {
-  "hash": "1c1cd83a5ed4ad885f286de97bb2d93583209be5",
+  "hash": "bc072bf042d85ef886867634afd60a5f5a3658cd",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "influence"
  },
  "w/44-choice.mp3": {
-  "hash": "190330682ef6866d27bfb18223026c24132396d0",
+  "hash": "cf74933ca2b0417f7b9fc55c2bcca5233b567a62",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "choice"
  },
  "w/45-simple.mp3": {
-  "hash": "e98ab1393b0ae29eb90f1954031d8cb58ef52b64",
+  "hash": "5f9f04023747598ad683844542e3dc14416c33d0",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "simple"
  },
  "w/46-almost.mp3": {
-  "hash": "b5493fb919a955c52fa66a6462e5e4446fbf5e40",
+  "hash": "3cfae865e1e13b7b9fee93672aba32312e8f8ee9",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "almost"
  },
  "w/47-tomorrow.mp3": {
-  "hash": "0ea4545bbdb30be3cd68942c27c25065fdca87d9",
+  "hash": "b7db44666f4de67026b5ede3fc123afbf110640b",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "tomorrow"
  },
  "w/48-world.mp3": {
-  "hash": "97988f04132e0998ccc3d79287fe4014024a0419",
+  "hash": "1eaf5a8d93b45087f331aba3ebea3cb8cf2c8ae7",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "world"
  },
  "w/49-life.mp3": {
-  "hash": "08d1cccbe536273c81cf8d71e26e71c02de0b0dd",
+  "hash": "c36b511b15369c5ae3a0bfbf33894474d22916b7",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "life"
  },
  "w/50-job.mp3": {
-  "hash": "77a011d1576d96af6fd12a8d3d352efcc7e793cf",
+  "hash": "94ea99ca34821f003a189d762d3be58ba0873f94",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "job"
  },
  "w/51-work.mp3": {
-  "hash": "c718fc5416ccac198484e3a4cf721a92db0bfb88",
+  "hash": "23287c2f0e8079dff5662ae09e2d38cda4eb3b7c",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "work"
  },
  "w/52-study.mp3": {
-  "hash": "069183c34f217ee037985fe4fdd93ac8e3ae4791",
+  "hash": "49216fd44890471b2c91ff2034a4cdb54dcef7b9",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "study"
  },
  "w/53-hard.mp3": {
-  "hash": "572be2a90c78261a30a57fe93e24618197e24dac",
+  "hash": "3af437393a7c3235492e99bcec6745cbabe63b2a",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "hard"
  },
  "w/54-keep.mp3": {
-  "hash": "2b729f8f6cf1826a85296642d687a4c7bdeb426a",
+  "hash": "99436a79a57d94b5d51733f88fea98874d1bc0e0",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "keep"
  },
  "w/55-learn.mp3": {
-  "hash": "1d0d2cbd3b641606942a734d949e8d8d69529ba1",
+  "hash": "81f61da737687448be8c097419ef5914237a74a7",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "learn"
  },
  "w/56-last.mp3": {
-  "hash": "da939189b2d0cc13dd3b87fe57b5e109f83702a6",
+  "hash": "a0483695e2ed32dd3cb27d46873667c83778ebc2",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "last"
  },
  "w/57-question.mp3": {
-  "hash": "3c03021c55af61aaf7408a702a715c12538e5ec4",
+  "hash": "eb22adb54e69f3369283dc27d4d99f3fe40e033c",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "question"
  },
  "w/58-easy.mp3": {
-  "hash": "a1178f5416892e4c86656bd11f080fa11f1affc1",
+  "hash": "4a4f6ef82d1e10eb79533c45a307d889b3de5980",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "easy"
  },
  "w/59-help.mp3": {
-  "hash": "24afa89233aa1bec5504ef8d8173f455d4dc3bbe",
+  "hash": "3781718abb50a86373d532937b6d4f11ebaf074b",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "help"
  },
  "w/60-join.mp3": {
-  "hash": "34bab465b7fa2f91c6f21c294b7868de3ae1a12b",
+  "hash": "dd083c9f0103b8a926f5563f969154579e4d989b",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "join"
  },
  "w/61-give.mp3": {
-  "hash": "f4dcbe16469df894a414008ec66bd3c2331034e9",
+  "hash": "98bc6ea5cae97475e7f16b4096af171776fca930",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "give"
  },
  "w/62-tell.mp3": {
-  "hash": "3ff2d07fba96d7cc21ada520421eb9ef2ebaa9ff",
+  "hash": "fa0ff6ffcea97ca74f62c05ce3c0cc6fe36574fa",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "tell"
  },
  "w/63-different.mp3": {
-  "hash": "fe4949b0999fc31c7b7575d826fdfecc04fb278d",
+  "hash": "69bb2ce7c6ed9857fc5667320d6fd657c1c2e74b",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "different"
  },
  "w/64-ai.mp3": {
-  "hash": "f173f11b082e626a2cdccc62f799bd15a113cf72",
+  "hash": "1bd44f6e45863f490c3bd056c9964f51639366cb",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "A I"
  },
  "p/01-good-evening.mp3": {
-  "hash": "45bdbacf1824fffd3c6ac6c3c5ec04a62c5c2fd3",
+  "hash": "e40e836664caccac58424b7cbe14f6490ced9d26",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "Good evening"
  },
  "p/02-chief-researcher.mp3": {
-  "hash": "83b204ff067956119b1474ea9b914187fb38225e",
+  "hash": "f090edbfd406d89788865a1b7096c2541a473743",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "chief researcher"
  },
  "p/03-welcome-to.mp3": {
-  "hash": "60836863ed097713f2e6b2e606c54543f675b435",
+  "hash": "fe3068a183da6f0ebc2a593cafea3b2ca7d2a685",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "welcome to"
  },
  "p/04-a-pleasure-to-be-here.mp3": {
-  "hash": "cae7c70080eaed6e504aa1469e506c9e782f4946",
+  "hash": "833d42eb2f46eeaf7ae603a2855d7a16070c9fc2",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "a pleasure to be here"
  },
  "p/05-as-a-futurist.mp3": {
-  "hash": "5ba2209b1cbcd354fda7eaaf490c3dcfd9c2399e",
+  "hash": "1426e6afde609cdf8a08b80a64ff89b48bf004bc",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "as a futurist"
  },
  "p/06-as-we-all-know.mp3": {
-  "hash": "0a1f533a3cfdc5c4a330436eb224b07dc2b865cf",
+  "hash": "451bb74b02d358d48dadb14817e9e7b732c0dde4",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "as we all know"
  },
  "p/07-growing-fast.mp3": {
-  "hash": "76e57c82fe667347088b4d7bc5e2a514e5aa5fd8",
+  "hash": "88799c8ec002d9b9d6ffe18e671dc8eaaea7e900",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "growing fast"
  },
  "p/08-make-our-life-easier.mp3": {
-  "hash": "07a35c82c369c37771b8f4a7be5e4afdb76a678c",
+  "hash": "ed8c4b4a95755893ecfa5d1a21b963d43a1ce7ee",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "make our life easier"
  },
  "p/09-service-robots.mp3": {
-  "hash": "46e5676c2056d52879e690e78362ff1981d3c981",
+  "hash": "c3ef2b3b288f865fa07760c973ecefa56055de92",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "service robots"
  },
  "p/10-do-almost-all-our-housework.mp3": {
-  "hash": "5dc3859876940e56b1b8bf3af6d009b5fb88096b",
+  "hash": "1d8aadbd989d958aaf71a8e6c134b41f4577ce69",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "do almost all our housework"
  },
  "p/11-save-lives.mp3": {
-  "hash": "ad5bc3c8ab5708994e78ac2cae72e9fbbc45ea6c",
+  "hash": "1f50b09ec694fd1724a724d6ab4618ccef7a04be",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "save lives"
  },
  "p/12-in-the-coming-years.mp3": {
-  "hash": "1e8246bef00eb97481eb0e3806505940f85497f6",
+  "hash": "7508e10d87e6719355a6cc2d4bbddb1114aa707c",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "in the coming years"
  },
  "p/13-such-as.mp3": {
-  "hash": "c0b2b5a9ba01e4f219e97d20b768e8eec4a9613d",
+  "hash": "f9727d37c651bb331b86076f2f5e5ba6f505f400",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "such as"
  },
  "p/14-space-pilots.mp3": {
-  "hash": "d3b4d5f8f5977065876f9dd596dd572f4fc5ad36",
+  "hash": "a5e78be7e9b43231eb0edeec5ad8cd8885c6ccfd",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "space pilots"
  },
  "p/15-ai-experts.mp3": {
-  "hash": "7174d9a6e5361e00aaec3253b9b0af5c25ea0523",
+  "hash": "e188c03570682a965fa2252b5eb081647fc35272",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "A I experts"
  },
  "p/16-one-day.mp3": {
-  "hash": "10442e271741c27c924a1b430d3bd4974aa439f2",
+  "hash": "8ab7b6f9de8ea5335af48eb4e37bfd812328b96d",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "one day"
  },
  "p/17-emotional-intelligence.mp3": {
-  "hash": "174fd65b02c0cb2d73a702eab7e5bb6a0321e55d",
+  "hash": "9a632e821fbac2074be1ddc5a7687ce63dbe92af",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "emotional intelligence"
  },
  "p/18-important-for.mp3": {
-  "hash": "e467b6f34ce7b9720a64395c6aa9eaec011d14f9",
+  "hash": "961a47d14df617d10d3ac2d7ad40b17416124400",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "important for"
  },
  "p/19-replace-humans.mp3": {
-  "hash": "737208d0744b55e2f452506e1fc6bc8a940eb8e3",
+  "hash": "0ed79fad9381ba0269100928c04a65b7255511c1",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "replace humans"
  },
  "p/20-change-our-world.mp3": {
-  "hash": "c31db69cc6bca3213e08e03156bdadd43a13367b",
+  "hash": "967bd01992b2959fab1cd15295dcf609579d1d9f",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "change our world"
  },
  "p/21-for-example.mp3": {
-  "hash": "9eadc0c0099890942af69eeae4dd22cb7c999355",
+  "hash": "09845e6d4def1a0743fe8ba17674ea917315ddbd",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "for example"
  },
  "p/22-order-food.mp3": {
-  "hash": "093de1637ddf98b9746a407615bbe2d1f18b8de9",
+  "hash": "7193bf4e238400ad616cc33387f3bc1c6bad8415",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "order food"
  },
  "p/23-running-low.mp3": {
-  "hash": "ef76b537d19bad46961af169455394d640b68875",
+  "hash": "fb58e88a8a3f753d16ef6daf9daba04721201075",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "running low"
  },
  "p/24-save-time.mp3": {
-  "hash": "d7a4f8d95b32e5c6123303f98b393dd9de216c81",
+  "hash": "dfa1dd4fc27ab49217c7c86ae6cdc161b30b456d",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "save time"
  },
  "p/25-prepare-for-the-future.mp3": {
-  "hash": "7db13ea83d43deb0b51f7263605b410af456a3a9",
+  "hash": "d3064ef741c731c72322df346ba3823a02312ff5",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "prepare for the future"
  },
  "p/26-accept-change.mp3": {
-  "hash": "ecaab8e83146b743880d230dec1d489c1b3b65a5",
+  "hash": "25b270acee4243b95bd9544c1db0ffffeb5e6b38",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "accept change"
  },
  "p/27-keep-learning.mp3": {
-  "hash": "a455d6c40175b98678518290c807b9da0c4603e8",
+  "hash": "495696d88be8dc36b5bf233b1a7f7362710d48ce",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "keep learning"
  },
  "p/28-working-hard.mp3": {
-  "hash": "344dd54d41b82a1fa2f6d878442660c58faddd42",
+  "hash": "230ef0655014419c24d7f895e68bffcf58c99776",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "working hard"
  },
  "p/29-influence-your-future.mp3": {
-  "hash": "2c30cbaf0c102dbc8f154b65b9cec658ac21e3e1",
+  "hash": "065af74f809c66514d54df8114c8eadcbbb1551c",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "influence your future"
  },
  "p/30-thank-you-for-your-time.mp3": {
-  "hash": "3f2a8da60f7f89d1e62cc0a3ce49280a519c2d9f",
+  "hash": "e57c6f3bc1c4154333ae9537977a6de53431f01f",
   "voice": "en-US-AvaMultilingualNeural",
-  "rate": "-18%",
+  "rate": "-6%",
   "text": "thank you for your time"
  },
  "full.mp3": {
-  "sig": "e82c652877fc0e16ab43a9ea6a1a89680857a5a6",
+  "sig": "b115df55e5f7950b9491b75bf5fa2e072ccd176f",
   "parts": [
    "title.mp3",
    "s/01.mp3",

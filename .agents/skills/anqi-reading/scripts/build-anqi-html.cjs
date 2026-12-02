@@ -37,10 +37,13 @@ if (!d.voices || !d.voices.female) {
 
 // ---------- 音频路径（安琪版是平铺的 assets/audio/{title,full}.mp3 + s/w/p） ----------
 const audioBase = 'assets/audio';
-const sentAudio = (i) => `${audioBase}/s/${pad2(i + 1)}.mp3`;
-const titleAudio = `${audioBase}/title.mp3`;
-const wordAudio = (i) => `${audioBase}/w/${pad2(i + 1)}-${slug(d.vocab[i].w)}.mp3`;
-const phraseAudio = (i) => `${audioBase}/p/${pad2(i + 1)}-${slug(d.phrases[i].p)}.mp3`;
+const AUDIO_V = d.audioVersion ? '?v=' + encodeURIComponent(d.audioVersion) : '';
+const sentFile = (i) => `${audioBase}/s/${pad2(i + 1)}.mp3`;
+const titleFile = `${audioBase}/title.mp3`;
+const sentAudio = (i) => sentFile(i) + AUDIO_V;
+const titleAudio = titleFile + AUDIO_V;
+const wordAudio = (i) => `${audioBase}/w/${pad2(i + 1)}-${slug(d.vocab[i].w)}.mp3${AUDIO_V}`;
+const phraseAudio = (i) => `${audioBase}/p/${pad2(i + 1)}-${slug(d.phrases[i].p)}.mp3${AUDIO_V}`;
 
 function dur(file) {
   if (!fs.existsSync(file)) return 0;
@@ -202,7 +205,7 @@ if (d.mode === 'dialogue') {
 }
 
 const fullDur = dur(path.join(WEB, 'assets', 'audio', 'full.mp3')) ||
-  (dur(path.join(WEB, titleAudio)) + d.lines.reduce((n, _, i) => n + dur(path.join(WEB, sentAudio(i))), 0));
+  (dur(path.join(WEB, titleFile)) + d.lines.reduce((n, _, i) => n + dur(path.join(WEB, sentFile(i))), 0));
 const totalSent = d.lines.length;
 const wordCount = norm(d.lines.map((l) => l.en).join(' ')).split(' ').filter(Boolean).length;
 const speakerCount = new Set(d.lines.map((l) => l.speaker || '')).size;
@@ -362,6 +365,7 @@ const meta = {
   part: d.part || 0,
   sectionLabel: d.sectionLabel || '',
   layout: 'notes-only',
+  audioVersion: d.audioVersion || '',
   chips: [
     `原文 ${wordCount} 词`,
     `${groups.length} ${d.mode === 'dialogue' ? '轮对话' : '段'} · ${totalSent} 句`,
