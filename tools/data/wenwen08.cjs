@@ -2,11 +2,9 @@
 // 音色：全文 / 逐句 / 单词 / 短语全部 Ava Multilingual（女声）
 //
 // 这一篇是「五选五」还原句子：正文 5 段，每段留一个空（41–45），从 A–E 五句里各挑一句填进去。
-// 原文按原卷保留空格，空格写成「＿＿＿41＿＿＿」（全角下划线：TTS 会跳过它，只念 forty-one），
-// 逐句对照里每个空单独一行，行下译文写「第 41 空（C 项）：…」，做题时不会提前泄答案。
-// 空直接写成「＿＿＿41＿＿＿」（全角下划线，TTS 会跳过只念 forty-one）。
-// 试过在字符间插零宽不换行空格（U+2060 / U+FEFF）来防止换行把空拆成两行：Chrome 打印成 PDF 时
-// 这两种字符会撑出可见空隙（「4 1」），所以不插，就让它按正常换行处理。
+// 按用户要求（2026-12）：原文按答案补全，补进去的五句在数据里写 gap: 题号，页面用青色印出来，
+// 目的是把全文当阅读材料连读；题目保留作对照和自测（先盖住青色句子做一遍也行）。
+// 逐句对照里这几句同样青色，行下译文写「（第 41 空）…」，方便和题目对上号。
 
 module.exports = {
   no: 8,
@@ -22,47 +20,47 @@ module.exports = {
   ],
 
   leadZh:
-    '一篇「五选五」还原句子：说明文，讲怎样表达感激，五段各留一个空（41–45），从 A–E 五句里挑一句填进去。做题关键看空的前后句——空前多是总述或做法，空后紧跟「为什么」「怎么做」，看主语、代词和连接词能不能接上。全文 22 句、5 段，原卷给的是答案 C、E、D、B、A，答案在末尾，本页按原答案展开解析。原卷没有给标题，本页标题是按内容自拟的。',
+    '一篇「五选五」还原句子：说明文，讲怎样表达感激，五段各留一个空（41–45），从 A–E 五句里挑一句填进去。按你的要求，本页原文已经按答案补全——补进去的五句印成青色，整篇可以直接当完整课文连读、跟读。下面的题目留着做对照和自我检测（想练手就先盖住青色句子）。答案顺序是 C、E、D、B、A，原卷给的，每题都按原答案展开解析。全文 22 句、5 段；原卷没有给标题，本页标题是按内容自拟的。',
 
   paragraphs: [
-    'Being grateful has positive effects on both physical and mental health. Studies have found that giving thanks can help people sleep better, reduce stress and improve interpersonal relationships. ＿＿＿41＿＿＿ Here are some tips for you.',
-    "Start a thank-you journal. Make it a habit to write down the things that you're grateful for. ＿＿＿42＿＿＿ Make it as easy as possible.",
-    "Write a letter. Some people may have helped you on some occasions, but you didn't have a chance to thank them in time. Think of them and send them a letter. ＿＿＿43＿＿＿",
-    "Think small. The smaller you start, the more you will be able to see things you're grateful for. For example, a bus driver picks you up. ＿＿＿44＿＿＿ You may think, \"I'm going to write about this later in my journal. I'm so grateful for this.\"",
-    '＿＿＿45＿＿＿ Take notice of everything that makes up your environment. Think of the sky, the cool air, and the warmth of your sweater. The act of simply noticing and naming things is a great way to express gratefulness. Being grateful reminds you of your connection with the world around you.'
+    'Being grateful has positive effects on both physical and mental health. Studies have found that giving thanks can help people sleep better, reduce stress and improve interpersonal relationships. How do you express gratefulness in your daily life? Here are some tips for you.',
+    "Start a thank-you journal. Make it a habit to write down the things that you're grateful for. You can write in your notebook or do it on your phone. Make it as easy as possible.",
+    "Write a letter. Some people may have helped you on some occasions, but you didn't have a chance to thank them in time. Think of them and send them a letter. Even better, deliver it in person and read it to them.",
+    "Think small. The smaller you start, the more you will be able to see things you're grateful for. For example, a bus driver picks you up. He is really nice or waits an extra minute for you. You may think, \"I'm going to write about this later in my journal. I'm so grateful for this.\"",
+    'Pay attention to the world around you. Take notice of everything that makes up your environment. Think of the sky, the cool air, and the warmth of your sweater. The act of simply noticing and naming things is a great way to express gratefulness. Being grateful reminds you of your connection with the world around you.'
   ],
 
   translation: [
-    '心存感激对身心健康都有好处。研究发现，表达感谢能让人睡得更好、减轻压力、改善人际关系。＿＿＿41＿＿＿ 下面给你一些建议。',
-    '开始写「感恩日记」。养成习惯，把你要感激的事情写下来。＿＿＿42＿＿＿ 让它尽量简单。',
-    '写一封信。有些人可能在某些时候帮过你，可你当时没机会及时道谢。想想他们，给他们寄一封信。＿＿＿43＿＿＿',
-    '从小事想起。你起步得越小，越能看到值得感激的事。比如，公交车司机让你上了车。＿＿＿44＿＿＿ 你也许会想：「我以后要把这件事写进日记。我真感激这件事。」',
-    '＿＿＿45＿＿＿ 留意构成你周围环境的一切。想想天空、凉风，还有毛衣的暖意。只是注意到并说出这些事物的名字，就是一种表达感激的好办法。心存感激会让你想起自己与周围世界的联系。'
+    '心存感激对身心健康都有好处。研究发现，表达感谢能让人睡得更好、减轻压力、改善人际关系。你如何在日常生活中表达感激？下面给你一些建议。',
+    '开始写「感恩日记」。养成习惯，把你要感激的事情写下来。你可以写在笔记本上，也可以用手机记。让它尽量简单。',
+    '写一封信。有些人可能在某些时候帮过你，可你当时没机会及时道谢。想想他们，给他们寄一封信。更好的做法是，亲自送去，并读给他们听。',
+    '从小事想起。你起步得越小，越能看到值得感激的事。比如，公交车司机让你上了车。他人很好，或者为你多等一分钟。你也许会想：「我以后要把这件事写进日记。我真感激这件事。」',
+    '留意你周围的世界。留意构成你周围环境的一切。想想天空、凉风，还有毛衣的暖意。只是注意到并说出这些事物的名字，就是一种表达感激的好办法。心存感激会让你想起自己与周围世界的联系。'
   ],
 
   lines: [
     { p: 1, en: 'Being grateful has positive effects on both physical and mental health.', zh: '心存感激对身心健康都有好处。' },
     { p: 1, en: 'Studies have found that giving thanks can help people sleep better, reduce stress and improve interpersonal relationships.', zh: '研究发现，表达感谢能让人睡得更好、减轻压力、改善人际关系。' },
-    { p: 1, en: '＿＿＿41＿＿＿', zh: '第 41 空（C 项）：你如何在日常生活中表达感激？' },
+    { p: 1, gap: 41, en: 'How do you express gratefulness in your daily life?', zh: '（第 41 空）你如何在日常生活中表达感激？' },
     { p: 1, en: 'Here are some tips for you.', zh: '下面给你一些建议。' },
 
     { p: 2, en: 'Start a thank-you journal.', zh: '开始写「感恩日记」。' },
     { p: 2, en: "Make it a habit to write down the things that you're grateful for.", zh: '养成习惯，把你要感激的事情写下来。' },
-    { p: 2, en: '＿＿＿42＿＿＿', zh: '第 42 空（E 项）：你可以写在笔记本上，也可以用手机记。' },
+    { p: 2, gap: 42, en: 'You can write in your notebook or do it on your phone.', zh: '（第 42 空）你可以写在笔记本上，也可以用手机记。' },
     { p: 2, en: 'Make it as easy as possible.', zh: '让它尽量简单。' },
 
     { p: 3, en: 'Write a letter.', zh: '写一封信。' },
     { p: 3, en: "Some people may have helped you on some occasions, but you didn't have a chance to thank them in time.", zh: '有些人可能在某些时候帮过你，可你当时没机会及时道谢。' },
     { p: 3, en: 'Think of them and send them a letter.', zh: '想想他们，给他们寄一封信。' },
-    { p: 3, en: '＿＿＿43＿＿＿', zh: '第 43 空（D 项）：更好的做法是，亲自送去，并读给他们听。' },
+    { p: 3, gap: 43, en: 'Even better, deliver it in person and read it to them.', zh: '（第 43 空）更好的做法是，亲自送去，并读给他们听。' },
 
     { p: 4, en: 'Think small.', zh: '从小事想起。' },
     { p: 4, en: "The smaller you start, the more you will be able to see things you're grateful for.", zh: '你起步得越小，越能看到值得感激的事。' },
     { p: 4, en: 'For example, a bus driver picks you up.', zh: '比如，公交车司机让你上了车。' },
-    { p: 4, en: '＿＿＿44＿＿＿', zh: '第 44 空（B 项）：他人很好，或者为你多等一分钟。' },
+    { p: 4, gap: 44, en: 'He is really nice or waits an extra minute for you.', zh: '（第 44 空）他人很好，或者为你多等一分钟。' },
     { p: 4, en: 'You may think, "I\'m going to write about this later in my journal. I\'m so grateful for this."', zh: '你也许会想：「我以后要把这件事写进日记。我真感激这件事。」' },
 
-    { p: 5, en: '＿＿＿45＿＿＿', zh: '第 45 空（A 项）：留意你周围的世界。' },
+    { p: 5, gap: 45, en: 'Pay attention to the world around you.', zh: '（第 45 空）留意你周围的世界。' },
     { p: 5, en: 'Take notice of everything that makes up your environment.', zh: '留意构成你周围环境的一切。' },
     { p: 5, en: 'Think of the sky, the cool air, and the warmth of your sweater.', zh: '想想天空、凉风，还有毛衣的暖意。' },
     { p: 5, en: 'The act of simply noticing and naming things is a great way to express gratefulness.', zh: '只是注意到并说出这些事物的名字，就是一种表达感激的好办法。' },
@@ -166,6 +164,19 @@ module.exports = {
       form: [['relation', '关系（relate 联系 + -ion）'], ['-ship', '名词后缀，表状态']],
       note: 'relationship with sb 与某人的关系；friend 朋友 → friendship 友谊',
       ex: 'She has a good relationship with her teacher.', exZh: '她和老师关系很好。' },
+    { w: 'express', ipa: '/ɪkˈspres/', pos: 'v. / n.', zh: '表达；快车，快递', gloss: '表达', core: true,
+      form: [['ex-', '向外'], ['press', '压']],
+      infl: '过去式 expressed；过去分词 expressed；现在分词 expressing；三单 expresses',
+      note: 'express thanks 表达谢意；express oneself 表达自己的想法；名词 expression 表情、表达',
+      ex: 'We express thanks with words.', exZh: '我们用语言表达感谢。' },
+    { w: 'gratefulness', ipa: '/ˈɡreɪtflnəs/', pos: 'n.', zh: '感激，感恩', gloss: '感激',
+      form: [['grateful', '感激的'], ['-ness', '名词后缀']],
+      note: 'grateful 感激的 → gratefulness 感激；gratitude 也是「感激」（不可数）',
+      ex: 'She showed her gratefulness with a smile.', exZh: '她用微笑表示感激。' },
+    { w: 'daily', ipa: '/ˈdeɪli/', pos: 'adj. / adv.', zh: '日常的；每天', gloss: '日常的',
+      form: [['day', '天'], ['-ly', '形容词 / 副词后缀']],
+      note: 'daily life 日常生活；daily 不可分级，没有比较级（同 final、weekly）',
+      ex: 'Reading is part of my daily life.', exZh: '阅读是我日常生活的一部分。' },
     { w: 'tip', ipa: '/tɪp/', pos: 'n. / v.', zh: '建议，提示；小费；倾斜', gloss: '建议',
       form: [['tip', '整体记忆（本义「尖端、轻碰」）']],
       note: 'a tip for you 给你的一个建议；tips on how to … 关于怎样…的建议',
@@ -178,6 +189,10 @@ module.exports = {
       form: [['habit', '整体记忆（拉丁 habere「拥有」，长期「拥有」某种做法）']],
       note: 'make a habit of doing sth 养成做某事的习惯；have the habit of … 有…的习惯',
       ex: 'Reading is a good habit.', exZh: '阅读是个好习惯。' },
+    { w: 'notebook', ipa: '/ˈnoʊtbʊk/', pos: 'n.', zh: '笔记本', gloss: '笔记本',
+      form: [['note', '笔记'], ['book', '本子']],
+      note: 'note 笔记 + book 本子 → notebook；write in a notebook 写在笔记本上',
+      ex: 'Write it in your notebook.', exZh: '把它写在你的笔记本上。' },
     { w: 'possible', ipa: '/ˈpɑːsəbl/', pos: 'adj.', zh: '可能的', gloss: '可能的', core: true,
       form: [['poss', '能（拉丁 posse）'], ['-ible', '可以…的（形容词后缀）']],
       note: 'as … as possible 尽可能…；反义 impossible 不可能的；副词 possibly 也许',
@@ -199,6 +214,11 @@ module.exports = {
       infl: '过去式 sent；过去分词 sent；现在分词 sending；三单 sends',
       note: 'send sb sth = send sth to sb 把某物寄给某人；send for sb 派人去请某人',
       ex: 'Please send me the photos.', exZh: '请把照片发给我。' },
+    { w: 'deliver', ipa: '/dɪˈlɪvər/', pos: 'v.', zh: '递送，投递；发表', gloss: '递送', core: true,
+      form: [['de-', '离开'], ['liver', '自由（拉丁 liberare）']],
+      infl: '过去式 delivered；过去分词 delivered；现在分词 delivering；三单 delivers',
+      note: 'deliver a letter 送信；deliver a speech 演讲；名词 delivery 投递',
+      ex: 'He delivers newspapers every morning.', exZh: '他每天早上送报纸。' },
     { w: 'able', ipa: '/ˈeɪbl/', pos: 'adj.', zh: '能够的，有能力的', gloss: '能够的', core: true,
       form: [['able', '整体记忆（拉丁 habilis「容易掌握的」）']],
       infl: '比较级 abler；最高级 ablest',
@@ -212,6 +232,14 @@ module.exports = {
       form: [['drive', '驾驶'], ['-r', '表人的名词后缀']],
       note: 'drive 开车 → driver 司机；bus driver 公交车司机；drive 过去式 drove',
       ex: 'The bus driver is very kind.', exZh: '这位公交车司机很热心。' },
+    { w: 'extra', ipa: '/ˈekstrə/', pos: 'adj. / adv.', zh: '额外的，多加的', gloss: '额外的',
+      form: [['extra-', '在…之外（前缀，同 extraordinary 非凡的）']],
+      note: 'an extra minute 多一分钟；extra 也可作副词「额外」',
+      ex: 'He waits an extra minute for me.', exZh: '他为我多等了一分钟。' },
+    { w: 'attention', ipa: '/əˈtenʃn/', pos: 'n.', zh: '注意，注意力', gloss: '注意', core: true,
+      form: [['at-', '朝向（ad- 的变体）'], ['tent', '伸展（同 tend）'], ['-ion', '名词后缀']],
+      note: 'pay attention to sth 注意某事（to 是介词，后接名词或 doing）；attract attention 引起注意',
+      ex: 'Pay attention to the teacher.', exZh: '注意听老师讲。' },
     { w: 'notice', ipa: '/ˈnoʊtɪs/', pos: 'v. / n.', zh: '注意到；通知，告示', gloss: '注意到', core: true,
       form: [['not', '知道（同 know 知道）'], ['-ice', '名词 / 动词后缀']],
       infl: '过去式 noticed；过去分词 noticed；现在分词 noticing；三单 notices',
@@ -243,15 +271,6 @@ module.exports = {
       form: [['simple', '简单的'], ['-ly', '副词后缀']],
       note: 'simply = just 只是；simple 形容词 → simply 副词',
       ex: 'It is simply a small thing.', exZh: '这只是一件小事。' },
-    { w: 'express', ipa: '/ɪkˈspres/', pos: 'v. / n.', zh: '表达；快车，快递', gloss: '表达', core: true,
-      form: [['ex-', '向外'], ['press', '压']],
-      infl: '过去式 expressed；过去分词 expressed；现在分词 expressing；三单 expresses',
-      note: 'express thanks 表达谢意；express oneself 表达自己的想法；名词 expression 表情、表达',
-      ex: 'We express thanks with words.', exZh: '我们用语言表达感谢。' },
-    { w: 'gratefulness', ipa: '/ˈɡreɪtflnəs/', pos: 'n.', zh: '感激，感恩', gloss: '感激',
-      form: [['grateful', '感激的'], ['-ness', '名词后缀']],
-      note: 'grateful 感激的 → gratefulness 感激；gratitude 也是「感激」（不可数）',
-      ex: 'She showed her gratefulness with a smile.', exZh: '她用微笑表示感激。' },
     { w: 'remind', ipa: '/rɪˈmaɪnd/', pos: 'v.', zh: '提醒，使想起', gloss: '使想起', core: true,
       form: [['re-', '再'], ['mind', '心，注意']],
       infl: '过去式 reminded；过去分词 reminded；现在分词 reminding；三单 reminds',
@@ -261,27 +280,6 @@ module.exports = {
       form: [['con-', '一起'], ['nect', '系，绑（同 connect）'], ['-ion', '名词后缀']],
       note: 'connection with sb / sth 与…的联系；动词 connect 连接；in connection with 关于',
       ex: 'There is a connection between them.', exZh: '他们之间有联系。' },
-    { w: 'attention', ipa: '/əˈtenʃn/', pos: 'n.', zh: '注意，注意力', gloss: '注意', core: true,
-      form: [['at-', '朝向（ad- 的变体）'], ['tent', '伸展（同 tend）'], ['-ion', '名词后缀']],
-      note: 'pay attention to sth 注意某事（to 是介词，后接名词或 doing）；attract attention 引起注意',
-      ex: 'Pay attention to the teacher.', exZh: '注意听老师讲。' },
-    { w: 'deliver', ipa: '/dɪˈlɪvər/', pos: 'v.', zh: '递送，投递；发表', gloss: '递送', core: true,
-      form: [['de-', '离开'], ['liver', '自由（拉丁 liberare）']],
-      infl: '过去式 delivered；过去分词 delivered；现在分词 delivering；三单 delivers',
-      note: 'deliver a letter 送信；deliver a speech 演讲；名词 delivery 投递',
-      ex: 'He delivers newspapers every morning.', exZh: '他每天早上送报纸。' },
-    { w: 'daily', ipa: '/ˈdeɪli/', pos: 'adj. / adv.', zh: '日常的；每天', gloss: '日常的',
-      form: [['day', '天'], ['-ly', '形容词 / 副词后缀']],
-      note: 'daily life 日常生活；daily 不可分级，没有比较级（同 final、weekly）',
-      ex: 'Reading is part of my daily life.', exZh: '阅读是我日常生活的一部分。' },
-    { w: 'extra', ipa: '/ˈekstrə/', pos: 'adj. / adv.', zh: '额外的，多加的', gloss: '额外的',
-      form: [['extra-', '在…之外（前缀，同 extraordinary 非凡的）']],
-      note: 'an extra minute 多一分钟；extra 也可作副词「额外」',
-      ex: 'He waits an extra minute for me.', exZh: '他为我多等了一分钟。' },
-    { w: 'notebook', ipa: '/ˈnoʊtbʊk/', pos: 'n.', zh: '笔记本', gloss: '笔记本',
-      form: [['note', '笔记'], ['book', '本子']],
-      note: 'note 笔记 + book 本子 → notebook；write in a notebook 写在笔记本上',
-      ex: 'Write it in your notebook.', exZh: '把它写在你的笔记本上。' }
   ],
 
   phrases: [

@@ -225,6 +225,8 @@ function annotateText(raw, li) {
 const H = [];
 const fullDur = setMeta[0].durFull;
 const totalSent = d.lines.length;
+// 五选五 / 七选五：数据里给某句写了 gap（题号），就把它当“补进空里的答案句”，用另一种颜色标出来
+const hasGap = d.lines.some((l) => l.gap);
 const wordCount = d.paragraphs.join(' ').split(/\s+/).filter(Boolean).length;
 
 H.push('<!doctype html>');
@@ -306,7 +308,8 @@ d.phrases.forEach((p, i) => {
 H.push('<section id="text">');
 H.push('<h2><span class="no">一</span>原文<small>双击句子听整句，双击生词或短语听发音；空格暂停 / 继续自动朗读</small></h2>');
 // 文章标题：屏幕上给这一节一个“文档头”，打印原文时它就是卷首标题
-H.push('<div class="txbar"><span class="txhint"><b>金色下划线</b> = 生词 · <b class="p">绿色下划线</b> = 重点短语 · 上方小字是中文+音标 / 短语原型 · 点开看卡片</span>'
+H.push('<div class="txbar"><span class="txhint"><b>金色下划线</b> = 生词 · <b class="p">绿色下划线</b> = 重点短语 · 上方小字是中文+音标 / 短语原型 · 点开看卡片'
+  + (hasGap ? ' · <b class="fillhint">青色句子</b> = 补进空里的答案句' : '') + '</span>'
   + '<button class="printbtn" type="button" id="printText" title="只打印这一节的原文">打印原文</button>'
   + '<label class="switch"><input type="checkbox" id="txZh" checked> 显示生词注</label></div>');
 H.push('<div class="txtitle tx-flowp">');
@@ -320,7 +323,7 @@ d.paragraphs.forEach((p, pi) => {
   d.lines.forEach((l, li) => {
     if (l.p !== pi + 1) return;
     const en = annotateText(l.en, li);
-    H.push(`<span class="sent" data-say="${sentAudio(li)}">${en}</span> `);
+    H.push(`<span class="sent${l.gap ? ' fill' : ''}" data-say="${sentAudio(li)}">${en}</span> `);
   });
   H.push('</p>');
 });
@@ -362,7 +365,7 @@ d.paragraphs.forEach((p, pi) => {
   H.push(`<div class="ptag">第 ${pi + 1} 段</div>`);
   d.lines.forEach((l, li) => {
     if (l.p !== pi + 1) return;
-    H.push('<div class="s row-hide">');
+    H.push(`<div class="s${l.gap ? ' fill' : ''} row-hide">`);
     H.push(`<button class="play" type="button" data-play="${sentAudio(li)}" aria-label="播放这句">▶</button>`);
     H.push('<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>');
     H.push(`<div class="en">${annotate(l.en)}</div>`);

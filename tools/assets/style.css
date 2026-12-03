@@ -556,6 +556,11 @@ h2 small {
 
 .tx-flowp .sent { display: inline; }
 
+/* 五选五 / 七选五：补进空里的答案句用青色（不和生词金、短语绿打架），全文可以直接当阅读材料连读 */
+.tx-flowp .sent.fill { color: #0f5a63; }
+.s.fill .en { color: #0f5a63; }
+.txbar .fillhint { color: #0f5a63; }
+
 /* 双击/逐句播放时整句 span 显示金底（和生词的黄底同一色系），上下留 2px */
 .tx-flowp .sent.playing {
   background: #ffe19a;
