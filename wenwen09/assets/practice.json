@@ -1,0 +1,181 @@
+{
+ "no": 9,
+ "titleEn": "Rainforest Guardians",
+ "titleZh": "雨林里的守护者",
+ "lead": "一篇科普记叙：工程师 Topher White 在印尼雨林里撞见有人偷砍大树，后来造出挂在树顶的声音监测器「Guardian」，一听见电锯声就报警，护林员据此及时赶到。全文 18 句、4 段，按「遇到问题 → 想办法 → 做出装置 → 推广」推进，适合练「按段落定位细节」和「推断写作目的」。原卷在 illegal 后面印的中文夹注（非法的）已移到生词卡，句子保持纯英文。原卷未给答案，本页答案为依据原文推断，仅供参考。",
+ "student": "wenwen",
+ "studentZh": "文文",
+ "gradeZh": "中职三年级",
+ "unit": 0,
+ "unitLabel": "",
+ "part": 0,
+ "sectionLabel": "",
+ "chips": [
+  "原文 262 词",
+  "4 段 · 17 句",
+  "44 个生词",
+  "17 个短语",
+  "5 道题"
+ ],
+ "stats": {
+  "words": 262,
+  "paragraphs": 4,
+  "sentences": 17,
+  "vocab": 44,
+  "phrases": 17,
+  "questions": 5
+ },
+ "paragraphs": [
+  "One day, Topher White went to a protected area for wildlife in Indonesia. He and his friends were walking through the rainforest when they came across a man cutting down a huge tree. This kind of illegal activity is a big problem in rainforests around the world. It causes climate change and destroys the natural living environments of animals and plants. White reported this to forest guards, but the tree cutter had run away from the scene already when the guard arrived. This experience made him worried.",
+  "White, a trained engineer, thought technology could be part of the solution in the fight against illegal tree cutting. \"The rainforest is a noisy place, but it's also a noisy thing to cut a tree down,\" he later told a newspaper reporter. \"It struck me that there had to be a way to hear this.\"",
+  "Over the next few months, White created a piece of warning equipment called \"Guardian\". Fixed on treetops, Guardians can pick up the sound of a cutting machine from as far as two-thirds of a mile away. When a Guardian catches a sound of cutting trees, it sends an alarm to forest guards, indicating where the sound is coming from. The guards then set off to stop the illegal activity. \"If you respond in time, there's a chance that you can stop much of the tree cutting,\" said White.",
+  "White set the first Guardians in a wildlife protection area in Indonesia. They worked well. After that, he started a non-profit group called Rainforest Connection to set Guardians all over the world."
+ ],
+ "questions": [
+  {
+   "q": "According to Paragraph 1, illegal cutting of forest trees leads to ______.",
+   "qZh": "根据第一段，非法砍伐森林树木会导致 ______。",
+   "options": [
+    {
+     "k": "A",
+     "t": "the disappearance of rainfalls",
+     "tZh": "降雨消失"
+    },
+    {
+     "k": "B",
+     "t": "the increase of forest guards",
+     "tZh": "护林员增多"
+    },
+    {
+     "k": "C",
+     "t": "the decrease of human activities",
+     "tZh": "人类活动减少"
+    },
+    {
+     "k": "D",
+     "t": "the destruction of animal homes",
+     "tZh": "动物家园遭到破坏"
+    }
+   ],
+   "answer": "D",
+   "evidence": "It causes climate change and destroys the natural living environments of animals and plants.",
+   "evidenceZh": "细节题：第一段直接说砍树「破坏动物和植物的自然生存环境」，也就是 D 项「动物家园遭到破坏」。A 项把 climate change 读成了「降雨消失」，B、C 原文都没提。"
+  },
+  {
+   "q": "White got the idea of creating Guardians from ______.",
+   "qZh": "怀特造出「守护者」的想法来自 ______。",
+   "options": [
+    {
+     "k": "A",
+     "t": "the noise of tree cutting",
+     "tZh": "砍树的噪音"
+    },
+    {
+     "k": "B",
+     "t": "the news about tree cutting",
+     "tZh": "关于砍树的新闻"
+    },
+    {
+     "k": "C",
+     "t": "the complaints from forest guards",
+     "tZh": "护林员的抱怨"
+    },
+    {
+     "k": "D",
+     "t": "the encouragement from his friends",
+     "tZh": "朋友的鼓励"
+    }
+   ],
+   "answer": "A",
+   "evidence": "\"The rainforest is a noisy place, but it's also a noisy thing to cut a tree down,\" he later told a newspaper reporter. / \"It struck me that there had to be a way to hear this.\"",
+   "evidenceZh": "细节题：他正是被「砍树很吵」这件事提醒，才想到「一定有办法听到这个声音」，所以想法来自砍树的噪音，选 A。B 项是 newspaper reporter 造成的干扰——记者只是听他讲这件事的人，不是消息来源。"
+  },
+  {
+   "q": "Guardians can help forest guards to ______.",
+   "qZh": "「守护者」能帮助护林员 ______。",
+   "options": [
+    {
+     "k": "A",
+     "t": "alarm tree cutters",
+     "tZh": "给砍树的人报警"
+    },
+    {
+     "k": "B",
+     "t": "scare off wild animals",
+     "tZh": "吓跑野生动物"
+    },
+    {
+     "k": "C",
+     "t": "catch tree cutters in time",
+     "tZh": "及时抓住砍树的人"
+    },
+    {
+     "k": "D",
+     "t": "protect exploring tourists",
+     "tZh": "保护探险的游客"
+    }
+   ],
+   "answer": "C",
+   "evidence": "The guards then set off to stop the illegal activity. / \"If you respond in time, there's a chance that you can stop much of the tree cutting,\" said White.",
+   "evidenceZh": "细节题：装置报警后，护林员「出发去阻止这种非法活动」，怀特还说「及时响应就有可能制止很多砍树行为」，说明它能帮护林员及时赶到、抓住砍树的人，选 C。A 项错在方向反了——装置是向护林员报警，不是向砍树的人报警。"
+  },
+  {
+   "q": "What can be inferred about Guardians?",
+   "qZh": "关于「守护者」，可以推断出什么？",
+   "options": [
+    {
+     "k": "A",
+     "t": "They can locate the tree cutting site.",
+     "tZh": "它们能确定砍树的地点。"
+    },
+    {
+     "k": "B",
+     "t": "They help White make much money.",
+     "tZh": "它们帮怀特赚了很多钱。"
+    },
+    {
+     "k": "C",
+     "t": "They produce noise to stop tree cutting.",
+     "tZh": "它们发出噪音来阻止砍树。"
+    },
+    {
+     "k": "D",
+     "t": "They drive away wildlife from treetops.",
+     "tZh": "它们把野生动物从树顶赶走。"
+    }
+   ],
+   "answer": "A",
+   "evidence": "When a Guardian catches a sound of cutting trees, it sends an alarm to forest guards, indicating where the sound is coming from.",
+   "evidenceZh": "推断题：装置报警时「指明声音来自哪里」，说明它能确定砍树的地点，选 A。B 项错在怀特办的是非营利组织；C 项错在它是「接收」声音而不是「发出」噪音；D 项原文完全没有。"
+  },
+  {
+   "q": "What is the purpose of the passage?",
+   "qZh": "这篇文章的写作目的是什么？",
+   "options": [
+    {
+     "k": "A",
+     "t": "To describe a forest guard's job.",
+     "tZh": "描述护林员的工作。"
+    },
+    {
+     "k": "B",
+     "t": "To share an adventure in the rainforest.",
+     "tZh": "分享一次雨林历险。"
+    },
+    {
+     "k": "C",
+     "t": "To explain the importance of forest protection.",
+     "tZh": "说明保护森林的重要性。"
+    },
+    {
+     "k": "D",
+     "t": "To introduce an invention for forest protection.",
+     "tZh": "介绍一项用于森林保护的发明。"
+    }
+   ],
+   "answer": "D",
+   "evidence": "Over the next few months, White created a piece of warning equipment called \"Guardian\".",
+   "evidenceZh": "主旨题：全文重点写 Guardian 这个装置的来历（听到砍树声）、原理（接收声音、报警定位）和推广（办组织、全球安放），所以是「介绍一项用于森林保护的发明」。C 项只是开头的背景，不是全文重点；A、B 都只对应文中的一小部分。"
+  }
+ ]
+}

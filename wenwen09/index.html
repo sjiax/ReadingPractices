@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rainforest Guardians · 学习包</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← 所有篇目</a>
+<header class="top">
+<p class="kicker">文文 · 中职三年级 · 英语阅读精读 · 第 09 篇</p>
+<h1>Rainforest Guardians</h1>
+<p class="sub">雨林里的守护者</p>
+<p class="chips">
+<span class="chip">原文 262 词</span>
+<span class="chip">4 段 · 17 句</span>
+<span class="chip">44 个生词</span>
+<span class="chip">17 个短语</span>
+<span class="chip">5 道题</span>
+</p>
+<p class="lead">一篇科普记叙：工程师 Topher White 在印尼雨林里撞见有人偷砍大树，后来造出挂在树顶的声音监测器「Guardian」，一听见电锯声就报警，护林员据此及时赶到。全文 18 句、4 段，按「遇到问题 → 想办法 → 做出装置 → 推广」推进，适合练「按段落定位细节」和「推断写作目的」。原卷在 illegal 后面印的中文夹注（非法的）已移到生词卡，句子保持纯英文。原卷未给答案，本页答案为依据原文推断，仅供参考。</p>
+</header>
+<nav class="pagenav" id="pagenav" aria-label="本页导航">
+<button class="pn-toggle" type="button" aria-expanded="false" aria-controls="pn-list"><span class="pn-bars" aria-hidden="true">≡</span>目录</button>
+<ul class="pn-list" id="pn-list">
+<li class="pn-edge pn-edge-top"><a class="pn-back" href="../index.html">← 所有篇目</a></li>
+<li><a href="#text" data-sec="text">原文</a></li>
+<li><a href="#quiz" data-sec="quiz">阅读理解题</a></li>
+<li><a href="#read" data-sec="read">逐句对照</a></li>
+<li><a href="#words" data-sec="words">重点生词</a></li>
+<li><a href="#how" data-sec="how">学习顺序</a></li>
+<li class="pn-edge pn-edge-bottom"><button class="pn-top" id="pnTop" type="button">↑ 返回顶部</button></li>
+</ul>
+</nav>
+<div class="bar">
+<div class="bar-row">
+<button class="btn" id="autoRead" type="button" data-dur="full" title="自动逐句朗读；按空格暂停 / 继续"><span class="alabel">▶ 自动朗读</span><small>95s</small></button>
+<button class="btn ghost readstep" id="readPrev" type="button" title="上一句（←）">◀ 上一句</button>
+<button class="btn ghost readstep" id="readNext" type="button" title="下一句（→）">下一句 ▶</button>
+<div class="rate"><span>语速</span>
+<button type="button" data-rate="0.8">0.8×</button>
+<button type="button" data-rate="0.9">0.9×</button>
+<button type="button" data-rate="1" class="on">1×</button>
+</div>
+<label class="vsel"><span>音色</span><select id="voiceSel" aria-label="选择朗读音色">
+<option value="ava">女声 Ava</option>
+</select></label>
+<label class="switch"><input type="checkbox" id="autoSound" checked> 点词自动发音</label>
+</div>
+<audio id="main" controls preload="none"></audio>
+</div>
+<section id="text">
+<h2><span class="no">一</span>原文<small>双击句子听整句，双击生词或短语听发音；空格暂停 / 继续自动朗读</small></h2>
+<div class="txbar"><span class="txhint"><b>金色下划线</b> = 生词 · <b class="p">绿色下划线</b> = 重点短语 · 上方小字是中文+音标 / 短语原型 · 点开看卡片</span><button class="printbtn" type="button" id="printText" title="只打印这一节的原文">打印原文</button><label class="switch"><input type="checkbox" id="txZh" checked> 显示生词注</label></div>
+<div class="txtitle tx-flowp">
+<h3><span class="titletext" data-say="assets/audio/ava/title.mp3"><span class="w" data-w="3" data-audio="assets/audio/ava/w/04-rainforest.mp3" tabindex="0"><span class="gl"><span class="gz">雨林</span><span class="gi">/ˈreɪnfɔːrɪst/</span></span>Rainforest</span> Guardians</span></h3>
+<p>雨林里的守护者</p>
+</div>
+<div class="tx tx-flowp" id="tx">
+<p class="tx-para">
+<span class="sent" data-say="assets/audio/ava/s/01.mp3">One day, Topher White went to <span class="ph" data-p="0" tabindex="0"><span class="pnh"><span class="pz">野生动物保护区</span><span class="pe">a protected area for wildlife</span></span>a <span class="w" data-w="0" data-audio="assets/audio/ava/w/01-protect.mp3" tabindex="0">protected</span> <span class="w" data-w="1" data-audio="assets/audio/ava/w/02-area.mp3" tabindex="0">area</span> for <span class="w" data-w="2" data-audio="assets/audio/ava/w/03-wildlife.mp3" tabindex="0">wildlife</span></span> in Indonesia.</span> 
+<span class="sent" data-say="assets/audio/ava/s/02.mp3">He and his friends were walking through the <span class="w" data-w="3" data-audio="assets/audio/ava/w/04-rainforest.mp3" tabindex="0"><span class="gl"><span class="gz">雨林</span><span class="gi">/ˈreɪnfɔːrɪst/</span></span>rainforest</span> when they <span class="ph" data-p="1" tabindex="0"><span class="pnh"><span class="pz">偶然遇到</span><span class="pe">come across</span></span>came across</span> a man <span class="ph" data-p="2" tabindex="0"><span class="pnh"><span class="pz">砍倒</span><span class="pe">cut down</span></span>cutting down</span> a <span class="w" data-w="4" data-audio="assets/audio/ava/w/05-huge.mp3" tabindex="0"><span class="gl"><span class="gz">巨大的</span><span class="gi">/hjuːdʒ/</span></span>huge</span> tree.</span> 
+<span class="sent" data-say="assets/audio/ava/s/03.mp3">This kind of <span class="w" data-w="5" data-audio="assets/audio/ava/w/06-illegal.mp3" tabindex="0"><span class="gl"><span class="gz">非法的</span><span class="gi">/ɪˈliːɡl/</span></span>illegal</span> <span class="w" data-w="6" data-audio="assets/audio/ava/w/07-activity.mp3" tabindex="0"><span class="gl"><span class="gz">活动</span><span class="gi">/ækˈtɪvəti/</span></span>activity</span> is a big problem in <span class="w" data-w="3" data-audio="assets/audio/ava/w/04-rainforest.mp3" tabindex="0"><span class="gl"><span class="gz">雨林</span><span class="gi">/ˈreɪnfɔːrɪst/</span></span>rainforests</span> around the world.</span> 
+<span class="sent" data-say="assets/audio/ava/s/04.mp3">It causes <span class="w" data-w="7" data-audio="assets/audio/ava/w/08-climate.mp3" tabindex="0"><span class="gl"><span class="gz">气候</span><span class="gi">/ˈklaɪmət/</span></span>climate</span> change and <span class="w" data-w="8" data-audio="assets/audio/ava/w/09-destroy.mp3" tabindex="0"><span class="gl"><span class="gz">破坏</span><span class="gi">/dɪˈstrɔɪ/</span></span>destroys</span> the <span class="w" data-w="9" data-audio="assets/audio/ava/w/10-natural.mp3" tabindex="0"><span class="gl"><span class="gz">自然的</span><span class="gi">/ˈnætʃrəl/</span></span>natural</span> living <span class="w" data-w="10" data-audio="assets/audio/ava/w/11-environment.mp3" tabindex="0"><span class="gl"><span class="gz">环境</span><span class="gi">/ɪnˈvaɪrənmənt/</span></span>environments</span> of animals and <span class="w" data-w="11" data-audio="assets/audio/ava/w/12-plant.mp3" tabindex="0"><span class="gl"><span class="gz">植物</span><span class="gi">/plænt/</span></span>plants</span>.</span> 
+<span class="sent" data-say="assets/audio/ava/s/05.mp3">White <span class="w" data-w="12" data-audio="assets/audio/ava/w/13-report.mp3" tabindex="0"><span class="gl"><span class="gz">报告</span><span class="gi">/rɪˈpɔːrt/</span></span>reported</span> this to forest <span class="w" data-w="13" data-audio="assets/audio/ava/w/14-guard.mp3" tabindex="0"><span class="gl"><span class="gz">守卫</span><span class="gi">/ɡɑːrd/</span></span>guards</span>, but the tree cutter had <span class="ph" data-p="3" tabindex="0"><span class="pnh"><span class="pz">从…逃走</span><span class="pe">run away from</span></span>run away from</span> the <span class="w" data-w="14" data-audio="assets/audio/ava/w/15-scene.mp3" tabindex="0"><span class="gl"><span class="gz">现场</span><span class="gi">/siːn/</span></span>scene</span> already when the <span class="w" data-w="13" data-audio="assets/audio/ava/w/14-guard.mp3" tabindex="0"><span class="gl"><span class="gz">守卫</span><span class="gi">/ɡɑːrd/</span></span>guard</span> <span class="w" data-w="15" data-audio="assets/audio/ava/w/16-arrive.mp3" tabindex="0"><span class="gl"><span class="gz">到达</span><span class="gi">/əˈraɪv/</span></span>arrived</span>.</span> 
+<span class="sent" data-say="assets/audio/ava/s/06.mp3">This <span class="w" data-w="16" data-audio="assets/audio/ava/w/17-experience.mp3" tabindex="0"><span class="gl"><span class="gz">经历</span><span class="gi">/ɪkˈspɪriəns/</span></span>experience</span> <span class="ph" data-p="4" tabindex="0"><span class="pnh" style="--shift:20px"><span class="pz">使某人担心</span><span class="pe">make sb worried</span></span>made him <span class="w" data-w="17" data-audio="assets/audio/ava/w/18-worried.mp3" tabindex="0">worried</span></span>.</span> 
+</p>
+<p class="tx-para">
+<span class="sent" data-say="assets/audio/ava/s/07.mp3">White, a <span class="w" data-w="18" data-audio="assets/audio/ava/w/19-train.mp3" tabindex="0"><span class="gl"><span class="gz">训练</span><span class="gi">/treɪn/</span></span>trained</span> <span class="w" data-w="19" data-audio="assets/audio/ava/w/20-engineer.mp3" tabindex="0"><span class="gl"><span class="gz">工程师</span><span class="gi">/ˌendʒɪˈnɪr/</span></span>engineer</span>, thought <span class="w" data-w="20" data-audio="assets/audio/ava/w/21-technology.mp3" tabindex="0"><span class="gl"><span class="gz">技术</span><span class="gi">/tekˈnɑːlədʒi/</span></span>technology</span> could be <span class="ph" data-p="5" tabindex="0"><span class="pnh"><span class="pz">解决办法的一部分</span><span class="pe">part of the solution</span></span><span class="w" data-w="21" data-audio="assets/audio/ava/w/22-part.mp3" tabindex="0">part</span> of the <span class="w" data-w="22" data-audio="assets/audio/ava/w/23-solution.mp3" tabindex="0">solution</span></span> in <span class="ph" data-p="6" tabindex="0"><span class="pnh"><span class="pz">与…的斗争</span><span class="pe">the fight against sth</span></span>the <span class="w" data-w="23" data-audio="assets/audio/ava/w/24-fight.mp3" tabindex="0">fight</span> <span class="w" data-w="24" data-audio="assets/audio/ava/w/25-against.mp3" tabindex="0">against</span></span> <span class="w" data-w="5" data-audio="assets/audio/ava/w/06-illegal.mp3" tabindex="0"><span class="gl"><span class="gz">非法的</span><span class="gi">/ɪˈliːɡl/</span></span>illegal</span> tree cutting.</span> 
+<span class="sent" data-say="assets/audio/ava/s/08.mp3">"The <span class="w" data-w="3" data-audio="assets/audio/ava/w/04-rainforest.mp3" tabindex="0"><span class="gl"><span class="gz">雨林</span><span class="gi">/ˈreɪnfɔːrɪst/</span></span>rainforest</span> is a <span class="w" data-w="25" data-audio="assets/audio/ava/w/26-noisy.mp3" tabindex="0"><span class="gl"><span class="gz">吵闹的</span><span class="gi">/ˈnɔɪzi/</span></span>noisy</span> place, but it's also a <span class="w" data-w="25" data-audio="assets/audio/ava/w/26-noisy.mp3" tabindex="0"><span class="gl"><span class="gz">吵闹的</span><span class="gi">/ˈnɔɪzi/</span></span>noisy</span> thing to cut a tree down," he later told a newspaper <span class="w" data-w="26" data-audio="assets/audio/ava/w/27-reporter.mp3" tabindex="0"><span class="gl"><span class="gz">记者</span><span class="gi">/rɪˈpɔːrtər/</span></span>reporter</span>.</span> 
+<span class="sent" data-say="assets/audio/ava/s/09.mp3">"It <span class="w" data-w="27" data-audio="assets/audio/ava/w/28-strike.mp3" tabindex="0"><span class="gl"><span class="gz">使想到</span><span class="gi">/straɪk/</span></span>struck</span> me that there had to be a way to hear this."</span> 
+</p>
+<p class="tx-para">
+<span class="sent" data-say="assets/audio/ava/s/10.mp3">Over the next few months, White <span class="w" data-w="28" data-audio="assets/audio/ava/w/29-create.mp3" tabindex="0"><span class="gl"><span class="gz">创造</span><span class="gi">/kriˈeɪt/</span></span>created</span> <span class="ph" data-p="7" tabindex="0"><span class="pnh" style="--shift:40px"><span class="pz">一件设备</span><span class="pe">a piece of equipment</span></span>a <span class="w" data-w="29" data-audio="assets/audio/ava/w/30-piece.mp3" tabindex="0">piece</span> of <span class="w" data-w="30" data-audio="assets/audio/ava/w/31-warning.mp3" tabindex="0">warning</span> <span class="w" data-w="31" data-audio="assets/audio/ava/w/32-equipment.mp3" tabindex="0">equipment</span></span> called "Guardian".</span> 
+<span class="sent" data-say="assets/audio/ava/s/11.mp3"><span class="w" data-w="32" data-audio="assets/audio/ava/w/33-fix.mp3" tabindex="0"><span class="gl"><span class="gz">固定</span><span class="gi">/fɪks/</span></span>Fixed</span> on <span class="w" data-w="33" data-audio="assets/audio/ava/w/34-treetop.mp3" tabindex="0"><span class="gl"><span class="gz">树顶</span><span class="gi">/ˈtriːtɑːp/</span></span>treetops</span>, Guardians can <span class="ph" data-p="8" tabindex="0"><span class="pnh"><span class="pz">接收到</span><span class="pe">pick up</span></span>pick up</span> the <span class="w" data-w="34" data-audio="assets/audio/ava/w/35-sound.mp3" tabindex="0"><span class="gl"><span class="gz">声音</span><span class="gi">/saʊnd/</span></span>sound</span> of a cutting <span class="w" data-w="35" data-audio="assets/audio/ava/w/36-machine.mp3" tabindex="0"><span class="gl"><span class="gz">机器</span><span class="gi">/məˈʃiːn/</span></span>machine</span> from <span class="ph" data-p="9" tabindex="0"><span class="pnh"><span class="pz">远达</span><span class="pe">as far as</span></span>as far as</span> two-thirds of a <span class="w" data-w="36" data-audio="assets/audio/ava/w/37-mile.mp3" tabindex="0"><span class="gl"><span class="gz">英里</span><span class="gi">/maɪl/</span></span>mile</span> away.</span> 
+<span class="sent" data-say="assets/audio/ava/s/12.mp3">When a Guardian <span class="w" data-w="37" data-audio="assets/audio/ava/w/38-catch.mp3" tabindex="0"><span class="gl"><span class="gz">听到</span><span class="gi">/kætʃ/</span></span>catches</span> a <span class="w" data-w="34" data-audio="assets/audio/ava/w/35-sound.mp3" tabindex="0"><span class="gl"><span class="gz">声音</span><span class="gi">/saʊnd/</span></span>sound</span> of cutting trees, it <span class="ph" data-p="10" tabindex="0"><span class="pnh"><span class="pz">向某人发警报</span><span class="pe">send an alarm to sb</span></span>sends an <span class="w" data-w="38" data-audio="assets/audio/ava/w/39-alarm.mp3" tabindex="0">alarm</span> to</span> forest <span class="w" data-w="13" data-audio="assets/audio/ava/w/14-guard.mp3" tabindex="0"><span class="gl"><span class="gz">守卫</span><span class="gi">/ɡɑːrd/</span></span>guards</span>, <span class="w" data-w="39" data-audio="assets/audio/ava/w/40-indicate.mp3" tabindex="0"><span class="gl"><span class="gz">表明</span><span class="gi">/ˈɪndɪkeɪt/</span></span>indicating</span> where the <span class="w" data-w="34" data-audio="assets/audio/ava/w/35-sound.mp3" tabindex="0"><span class="gl"><span class="gz">声音</span><span class="gi">/saʊnd/</span></span>sound</span> is <span class="ph" data-p="11" tabindex="0"><span class="pnh"><span class="pz">来自</span><span class="pe">come from</span></span>coming from</span>.</span> 
+<span class="sent" data-say="assets/audio/ava/s/13.mp3">The <span class="w" data-w="13" data-audio="assets/audio/ava/w/14-guard.mp3" tabindex="0"><span class="gl"><span class="gz">守卫</span><span class="gi">/ɡɑːrd/</span></span>guards</span> then <span class="ph" data-p="12" tabindex="0"><span class="pnh"><span class="pz">出发</span><span class="pe">set off</span></span><span class="w" data-w="40" data-audio="assets/audio/ava/w/41-set.mp3" tabindex="0">set</span> off</span> to stop the <span class="w" data-w="5" data-audio="assets/audio/ava/w/06-illegal.mp3" tabindex="0"><span class="gl"><span class="gz">非法的</span><span class="gi">/ɪˈliːɡl/</span></span>illegal</span> <span class="w" data-w="6" data-audio="assets/audio/ava/w/07-activity.mp3" tabindex="0"><span class="gl"><span class="gz">活动</span><span class="gi">/ækˈtɪvəti/</span></span>activity</span>.</span> 
+<span class="sent" data-say="assets/audio/ava/s/14.mp3">"If you <span class="w" data-w="41" data-audio="assets/audio/ava/w/42-respond.mp3" tabindex="0"><span class="gl"><span class="gz">回应</span><span class="gi">/rɪˈspɑːnd/</span></span>respond</span> <span class="ph" data-p="13" tabindex="0"><span class="pnh"><span class="pz">及时</span><span class="pe">in time</span></span>in time</span>, there's a chance that you can stop much of the tree cutting," said White.</span> 
+</p>
+<p class="tx-para">
+<span class="sent" data-say="assets/audio/ava/s/15.mp3">White <span class="w" data-w="40" data-audio="assets/audio/ava/w/41-set.mp3" tabindex="0"><span class="gl"><span class="gz">安放</span><span class="gi">/set/</span></span>set</span> the first Guardians in a <span class="w" data-w="2" data-audio="assets/audio/ava/w/03-wildlife.mp3" tabindex="0"><span class="gl"><span class="gz">野生动物</span><span class="gi">/ˈwaɪldlaɪf/</span></span>wildlife</span> <span class="w" data-w="0" data-audio="assets/audio/ava/w/01-protect.mp3" tabindex="0"><span class="gl"><span class="gz">保护</span><span class="gi">/prəˈtekt/</span></span>protection</span> <span class="w" data-w="1" data-audio="assets/audio/ava/w/02-area.mp3" tabindex="0"><span class="gl"><span class="gz">地区</span><span class="gi">/ˈeriə/</span></span>area</span> in Indonesia.</span> 
+<span class="sent" data-say="assets/audio/ava/s/16.mp3">They <span class="ph" data-p="14" tabindex="0"><span class="pnh"><span class="pz">效果很好</span><span class="pe">work well</span></span>worked well</span>.</span> 
+<span class="sent" data-say="assets/audio/ava/s/17.mp3">After that, he started <span class="ph" data-p="16" tabindex="0"><span class="pnh"><span class="pz">非营利组织</span><span class="pe">a non-profit group</span></span>a <span class="w" data-w="42" data-audio="assets/audio/ava/w/43-non-profit.mp3" tabindex="0">non-profit</span> <span class="w" data-w="43" data-audio="assets/audio/ava/w/44-group.mp3" tabindex="0">group</span></span> called <span class="w" data-w="3" data-audio="assets/audio/ava/w/04-rainforest.mp3" tabindex="0"><span class="gl"><span class="gz">雨林</span><span class="gi">/ˈreɪnfɔːrɪst/</span></span>Rainforest</span> Connection to <span class="w" data-w="40" data-audio="assets/audio/ava/w/41-set.mp3" tabindex="0"><span class="gl"><span class="gz">安放</span><span class="gi">/set/</span></span>set</span> Guardians <span class="ph" data-p="15" tabindex="0"><span class="pnh"><span class="pz">全世界</span><span class="pe">all over the world</span></span>all over the world</span>.</span> 
+</p>
+</div>
+</section>
+<section id="quiz">
+<h2><span class="no">二</span>阅读理解题<small>先自己做，再展开答案</small></h2>
+<div class="q">
+<h3><span class="qn">1.</span>According to Paragraph 1, illegal cutting of forest trees leads to ______.</h3>
+<p class="qzh">根据第一段，非法砍伐森林树木会导致 ______。</p>
+<ul class="opts">
+<li><b>A.</b>the disappearance of rainfalls<span class="ozh">（降雨消失）</span></li>
+<li><b>B.</b>the increase of forest guards<span class="ozh">（护林员增多）</span></li>
+<li><b>C.</b>the decrease of human activities<span class="ozh">（人类活动减少）</span></li>
+<li class="ok"><b>D.</b>the destruction of animal homes<span class="ozh">（动物家园遭到破坏）</span></li>
+</ul>
+<details><summary>看答案与依据</summary>
+<p class="ans">答案：D</p>
+<p class="ev">依据句：<i>It causes climate change and destroys the natural living environments of animals and plants.</i></p>
+<p class="ana">解析：细节题：第一段直接说砍树「破坏动物和植物的自然生存环境」，也就是 D 项「动物家园遭到破坏」。A 项把 climate change 读成了「降雨消失」，B、C 原文都没提。</p>
+</details>
+</div>
+<div class="q">
+<h3><span class="qn">2.</span>White got the idea of creating Guardians from ______.</h3>
+<p class="qzh">怀特造出「守护者」的想法来自 ______。</p>
+<ul class="opts">
+<li class="ok"><b>A.</b>the noise of tree cutting<span class="ozh">（砍树的噪音）</span></li>
+<li><b>B.</b>the news about tree cutting<span class="ozh">（关于砍树的新闻）</span></li>
+<li><b>C.</b>the complaints from forest guards<span class="ozh">（护林员的抱怨）</span></li>
+<li><b>D.</b>the encouragement from his friends<span class="ozh">（朋友的鼓励）</span></li>
+</ul>
+<details><summary>看答案与依据</summary>
+<p class="ans">答案：A</p>
+<p class="ev">依据句：<i>"The rainforest is a noisy place, but it's also a noisy thing to cut a tree down," he later told a newspaper reporter. / "It struck me that there had to be a way to hear this."</i></p>
+<p class="ana">解析：细节题：他正是被「砍树很吵」这件事提醒，才想到「一定有办法听到这个声音」，所以想法来自砍树的噪音，选 A。B 项是 newspaper reporter 造成的干扰——记者只是听他讲这件事的人，不是消息来源。</p>
+</details>
+</div>
+<div class="q">
+<h3><span class="qn">3.</span>Guardians can help forest guards to ______.</h3>
+<p class="qzh">「守护者」能帮助护林员 ______。</p>
+<ul class="opts">
+<li><b>A.</b>alarm tree cutters<span class="ozh">（给砍树的人报警）</span></li>
+<li><b>B.</b>scare off wild animals<span class="ozh">（吓跑野生动物）</span></li>
+<li class="ok"><b>C.</b>catch tree cutters in time<span class="ozh">（及时抓住砍树的人）</span></li>
+<li><b>D.</b>protect exploring tourists<span class="ozh">（保护探险的游客）</span></li>
+</ul>
+<details><summary>看答案与依据</summary>
+<p class="ans">答案：C</p>
+<p class="ev">依据句：<i>The guards then set off to stop the illegal activity. / "If you respond in time, there's a chance that you can stop much of the tree cutting," said White.</i></p>
+<p class="ana">解析：细节题：装置报警后，护林员「出发去阻止这种非法活动」，怀特还说「及时响应就有可能制止很多砍树行为」，说明它能帮护林员及时赶到、抓住砍树的人，选 C。A 项错在方向反了——装置是向护林员报警，不是向砍树的人报警。</p>
+</details>
+</div>
+<div class="q">
+<h3><span class="qn">4.</span>What can be inferred about Guardians?</h3>
+<p class="qzh">关于「守护者」，可以推断出什么？</p>
+<ul class="opts">
+<li class="ok"><b>A.</b>They can locate the tree cutting site.<span class="ozh">（它们能确定砍树的地点。）</span></li>
+<li><b>B.</b>They help White make much money.<span class="ozh">（它们帮怀特赚了很多钱。）</span></li>
+<li><b>C.</b>They produce noise to stop tree cutting.<span class="ozh">（它们发出噪音来阻止砍树。）</span></li>
+<li><b>D.</b>They drive away wildlife from treetops.<span class="ozh">（它们把野生动物从树顶赶走。）</span></li>
+</ul>
+<details><summary>看答案与依据</summary>
+<p class="ans">答案：A</p>
+<p class="ev">依据句：<i>When a Guardian catches a sound of cutting trees, it sends an alarm to forest guards, indicating where the sound is coming from.</i></p>
+<p class="ana">解析：推断题：装置报警时「指明声音来自哪里」，说明它能确定砍树的地点，选 A。B 项错在怀特办的是非营利组织；C 项错在它是「接收」声音而不是「发出」噪音；D 项原文完全没有。</p>
+</details>
+</div>
+<div class="q">
+<h3><span class="qn">5.</span>What is the purpose of the passage?</h3>
+<p class="qzh">这篇文章的写作目的是什么？</p>
+<ul class="opts">
+<li><b>A.</b>To describe a forest guard's job.<span class="ozh">（描述护林员的工作。）</span></li>
+<li><b>B.</b>To share an adventure in the rainforest.<span class="ozh">（分享一次雨林历险。）</span></li>
+<li><b>C.</b>To explain the importance of forest protection.<span class="ozh">（说明保护森林的重要性。）</span></li>
+<li class="ok"><b>D.</b>To introduce an invention for forest protection.<span class="ozh">（介绍一项用于森林保护的发明。）</span></li>
+</ul>
+<details><summary>看答案与依据</summary>
+<p class="ans">答案：D</p>
+<p class="ev">依据句：<i>Over the next few months, White created a piece of warning equipment called "Guardian".</i></p>
+<p class="ana">解析：主旨题：全文重点写 Guardian 这个装置的来历（听到砍树声）、原理（接收声音、报警定位）和推广（办组织、全球安放），所以是「介绍一项用于森林保护的发明」。C 项只是开头的背景，不是全文重点；A、B 都只对应文中的一小部分。</p>
+</details>
+</div>
+</section>
+<section id="read">
+<h2><span class="no">三</span>逐句对照<small>点左边的 ▶ 朗读，点生词看释义</small></h2>
+<div class="legend">
+<span class="k-w"><i></i>生词 · 点一下看音标与例句</span>
+<label class="switch inline"><input type="checkbox" id="showNotes" checked> 显示译文与注解</label>
+</div>
+<div class="para">
+<div class="ptag">第 1 段</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/01.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">One day, Topher White went to a <span class="w" data-w="0" data-audio="assets/audio/ava/w/01-protect.mp3" tabindex="0">protected</span> <span class="w" data-w="1" data-audio="assets/audio/ava/w/02-area.mp3" tabindex="0">area</span> for <span class="w" data-w="2" data-audio="assets/audio/ava/w/03-wildlife.mp3" tabindex="0">wildlife</span> in Indonesia.</div>
+<div class="zh">一天，托弗·怀特去了印度尼西亚的一处野生动物保护区。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/01-a-protected-area-for-wildlife.mp3" aria-label="播放短语">▶</button>
+<b>a protected area for wildlife</b>
+<span class="pz">野生动物保护区</span>
+<span class="psep">·</span>
+<span class="px">They visited a protected area for wildlife.</span>
+<span class="pz2">（他们参观了一处野生动物保护区。）</span>
+<span class="puse">用法：注意介词 for：为野生动物设立的保护区</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/02.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">He and his friends were walking through the <span class="w" data-w="3" data-audio="assets/audio/ava/w/04-rainforest.mp3" tabindex="0">rainforest</span> when they came across a man cutting down a <span class="w" data-w="4" data-audio="assets/audio/ava/w/05-huge.mp3" tabindex="0">huge</span> tree.</div>
+<div class="zh">他和朋友们正穿行雨林，遇到一个正在砍伐大树的男子。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/02-come-across.mp3" aria-label="播放短语">▶</button>
+<b>come across</b>
+<span class="pz">偶然遇到，碰见</span>
+<span class="psep">·</span>
+<span class="px">I came across an old friend yesterday.</span>
+<span class="pz2">（我昨天偶然遇到一位老朋友。）</span>
+<span class="puse">用法：across 是介词，后面直接接人 / 物；碰见人是 come across sb</span>
+</div>
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/03-cut-down.mp3" aria-label="播放短语">▶</button>
+<b>cut down</b>
+<span class="pz">砍倒</span>
+<span class="psep">·</span>
+<span class="px">They cut down the big tree.</span>
+<span class="pz2">（他们砍倒了那棵大树。）</span>
+<span class="puse">用法：代词要放中间：cut it down；cut down on 还有「减少」的意思</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/03.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">This kind of <span class="w" data-w="5" data-audio="assets/audio/ava/w/06-illegal.mp3" tabindex="0">illegal</span> <span class="w" data-w="6" data-audio="assets/audio/ava/w/07-activity.mp3" tabindex="0">activity</span> is a big problem in <span class="w" data-w="3" data-audio="assets/audio/ava/w/04-rainforest.mp3" tabindex="0">rainforests</span> around the world.</div>
+<div class="zh">这种非法活动是全世界雨林的一大问题。</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/04.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">It causes <span class="w" data-w="7" data-audio="assets/audio/ava/w/08-climate.mp3" tabindex="0">climate</span> change and <span class="w" data-w="8" data-audio="assets/audio/ava/w/09-destroy.mp3" tabindex="0">destroys</span> the <span class="w" data-w="9" data-audio="assets/audio/ava/w/10-natural.mp3" tabindex="0">natural</span> living <span class="w" data-w="10" data-audio="assets/audio/ava/w/11-environment.mp3" tabindex="0">environments</span> of animals and <span class="w" data-w="11" data-audio="assets/audio/ava/w/12-plant.mp3" tabindex="0">plants</span>.</div>
+<div class="zh">它造成气候变化，并破坏动物和植物的自然生存环境。</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/05.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">White <span class="w" data-w="12" data-audio="assets/audio/ava/w/13-report.mp3" tabindex="0">reported</span> this to forest <span class="w" data-w="13" data-audio="assets/audio/ava/w/14-guard.mp3" tabindex="0">guards</span>, but the tree cutter had run away from the <span class="w" data-w="14" data-audio="assets/audio/ava/w/15-scene.mp3" tabindex="0">scene</span> already when the <span class="w" data-w="13" data-audio="assets/audio/ava/w/14-guard.mp3" tabindex="0">guard</span> <span class="w" data-w="15" data-audio="assets/audio/ava/w/16-arrive.mp3" tabindex="0">arrived</span>.</div>
+<div class="zh">怀特把这件事报告给了护林员，可等护林员赶到时，砍树的人已经逃离了现场。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/04-run-away-from.mp3" aria-label="播放短语">▶</button>
+<b>run away from</b>
+<span class="pz">从…逃走</span>
+<span class="psep">·</span>
+<span class="px">The dog ran away from home.</span>
+<span class="pz2">（那条狗从家里跑了。）</span>
+<span class="puse">用法：run 的三态是 run–ran–run；from 后面接逃走的地方或人</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/06.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">This <span class="w" data-w="16" data-audio="assets/audio/ava/w/17-experience.mp3" tabindex="0">experience</span> made him <span class="w" data-w="17" data-audio="assets/audio/ava/w/18-worried.mp3" tabindex="0">worried</span>.</div>
+<div class="zh">这段经历让他很担心。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/05-make-sb-worried.mp3" aria-label="播放短语">▶</button>
+<b>make sb worried</b>
+<span class="pz">使某人担心</span>
+<span class="psep">·</span>
+<span class="px">The news made her worried.</span>
+<span class="pz2">（这消息让她很担心。）</span>
+<span class="puse">用法：make + 人 + 形容词，worried 是形容词，不是动词</span>
+</div>
+</div>
+</div>
+</div>
+<div class="para">
+<div class="ptag">第 2 段</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/07.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">White, a <span class="w" data-w="18" data-audio="assets/audio/ava/w/19-train.mp3" tabindex="0">trained</span> <span class="w" data-w="19" data-audio="assets/audio/ava/w/20-engineer.mp3" tabindex="0">engineer</span>, thought <span class="w" data-w="20" data-audio="assets/audio/ava/w/21-technology.mp3" tabindex="0">technology</span> could be <span class="w" data-w="21" data-audio="assets/audio/ava/w/22-part.mp3" tabindex="0">part</span> of the <span class="w" data-w="22" data-audio="assets/audio/ava/w/23-solution.mp3" tabindex="0">solution</span> in the <span class="w" data-w="23" data-audio="assets/audio/ava/w/24-fight.mp3" tabindex="0">fight</span> <span class="w" data-w="24" data-audio="assets/audio/ava/w/25-against.mp3" tabindex="0">against</span> <span class="w" data-w="5" data-audio="assets/audio/ava/w/06-illegal.mp3" tabindex="0">illegal</span> tree cutting.</div>
+<div class="zh">怀特是一名受过训练的工程师，他认为技术可以成为打击非法砍树的办法之一。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/06-part-of-the-solution.mp3" aria-label="播放短语">▶</button>
+<b>part of the solution</b>
+<span class="pz">解决办法的一部分</span>
+<span class="psep">·</span>
+<span class="px">Everyone can be part of the solution.</span>
+<span class="pz2">（每个人都可以成为解决办法的一部分。）</span>
+</div>
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/07-the-fight-against-sth.mp3" aria-label="播放短语">▶</button>
+<b>the fight against sth</b>
+<span class="pz">与…的斗争</span>
+<span class="psep">·</span>
+<span class="px">It is a fight against pollution.</span>
+<span class="pz2">（这是一场与污染的斗争。）</span>
+<span class="puse">用法：against 是介词，后面接名词或 doing</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/08.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">"The <span class="w" data-w="3" data-audio="assets/audio/ava/w/04-rainforest.mp3" tabindex="0">rainforest</span> is a <span class="w" data-w="25" data-audio="assets/audio/ava/w/26-noisy.mp3" tabindex="0">noisy</span> place, but it's also a <span class="w" data-w="25" data-audio="assets/audio/ava/w/26-noisy.mp3" tabindex="0">noisy</span> thing to cut a tree down," he later told a newspaper <span class="w" data-w="26" data-audio="assets/audio/ava/w/27-reporter.mp3" tabindex="0">reporter</span>.</div>
+<div class="zh">“雨林本来就是个吵闹的地方，可砍树也是件很吵的事，”他后来对一位报社记者说。</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/09.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">"It <span class="w" data-w="27" data-audio="assets/audio/ava/w/28-strike.mp3" tabindex="0">struck</span> me that there had to be a way to hear this."</div>
+<div class="zh">“我突然想到，一定有办法听到这个声音。”</div>
+</div>
+</div>
+<div class="para">
+<div class="ptag">第 3 段</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/10.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">Over the next few months, White <span class="w" data-w="28" data-audio="assets/audio/ava/w/29-create.mp3" tabindex="0">created</span> a <span class="w" data-w="29" data-audio="assets/audio/ava/w/30-piece.mp3" tabindex="0">piece</span> of <span class="w" data-w="30" data-audio="assets/audio/ava/w/31-warning.mp3" tabindex="0">warning</span> <span class="w" data-w="31" data-audio="assets/audio/ava/w/32-equipment.mp3" tabindex="0">equipment</span> called "Guardian".</div>
+<div class="zh">在接下来的几个月里，怀特做出了一种叫“守护者”的警报设备。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/08-a-piece-of-equipment.mp3" aria-label="播放短语">▶</button>
+<b>a piece of equipment</b>
+<span class="pz">一件（警报）设备</span>
+<span class="psep">·</span>
+<span class="px">He bought a piece of equipment for the lab.</span>
+<span class="pz2">（他为实验室买了一件设备。）</span>
+<span class="puse">用法：equipment 不可数，计量用 piece；同理 a piece of news 一条消息</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/11.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en"><span class="w" data-w="32" data-audio="assets/audio/ava/w/33-fix.mp3" tabindex="0">Fixed</span> on <span class="w" data-w="33" data-audio="assets/audio/ava/w/34-treetop.mp3" tabindex="0">treetops</span>, Guardians can pick up the <span class="w" data-w="34" data-audio="assets/audio/ava/w/35-sound.mp3" tabindex="0">sound</span> of a cutting <span class="w" data-w="35" data-audio="assets/audio/ava/w/36-machine.mp3" tabindex="0">machine</span> from as far as two-thirds of a <span class="w" data-w="36" data-audio="assets/audio/ava/w/37-mile.mp3" tabindex="0">mile</span> away.</div>
+<div class="zh">守护者固定在树顶，能接收到远达三分之二英里外的伐木机的声音。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/09-pick-up.mp3" aria-label="播放短语">▶</button>
+<b>pick up</b>
+<span class="pz">接收到（声音）；捡起；接人</span>
+<span class="psep">·</span>
+<span class="px">The radio can pick up a weak signal.</span>
+<span class="pz2">（这台收音机能接收到微弱的信号。）</span>
+<span class="puse">用法：本句是「（设备）接收到声音」；pick up 还有「捡起、顺路接人、学会」等义</span>
+</div>
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/10-as-far-as.mp3" aria-label="播放短语">▶</button>
+<b>as far as</b>
+<span class="pz">远达，一直到</span>
+<span class="psep">·</span>
+<span class="px">You can see the sea as far as the hill.</span>
+<span class="pz2">（一直到那座小山你都能看见海。）</span>
+<span class="puse">用法：as far as + 地点「远到…」；as far as I know 是「据我所知」</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/12.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">When a Guardian <span class="w" data-w="37" data-audio="assets/audio/ava/w/38-catch.mp3" tabindex="0">catches</span> a <span class="w" data-w="34" data-audio="assets/audio/ava/w/35-sound.mp3" tabindex="0">sound</span> of cutting trees, it sends an <span class="w" data-w="38" data-audio="assets/audio/ava/w/39-alarm.mp3" tabindex="0">alarm</span> to forest <span class="w" data-w="13" data-audio="assets/audio/ava/w/14-guard.mp3" tabindex="0">guards</span>, <span class="w" data-w="39" data-audio="assets/audio/ava/w/40-indicate.mp3" tabindex="0">indicating</span> where the <span class="w" data-w="34" data-audio="assets/audio/ava/w/35-sound.mp3" tabindex="0">sound</span> is coming from.</div>
+<div class="zh">当守护者捕捉到砍树的声音时，它会向护林员发出警报，指明声音来自哪里。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/11-send-an-alarm-to-sb.mp3" aria-label="播放短语">▶</button>
+<b>send an alarm to sb</b>
+<span class="pz">向某人发出警报</span>
+<span class="psep">·</span>
+<span class="px">The machine sends an alarm to the guards.</span>
+<span class="pz2">（这台机器向护林员发出警报。）</span>
+<span class="puse">用法：send sth to sb 结构；alarm 是可数名词，这里用 a</span>
+</div>
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/12-come-from.mp3" aria-label="播放短语">▶</button>
+<b>come from</b>
+<span class="pz">来自</span>
+<span class="psep">·</span>
+<span class="px">The sound is coming from the kitchen.</span>
+<span class="pz2">（声音来自厨房。）</span>
+<span class="puse">用法：这里是现在分词短语作定语 / 状语，说明声音来自哪里</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/13.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">The <span class="w" data-w="13" data-audio="assets/audio/ava/w/14-guard.mp3" tabindex="0">guards</span> then <span class="w" data-w="40" data-audio="assets/audio/ava/w/41-set.mp3" tabindex="0">set</span> off to stop the <span class="w" data-w="5" data-audio="assets/audio/ava/w/06-illegal.mp3" tabindex="0">illegal</span> <span class="w" data-w="6" data-audio="assets/audio/ava/w/07-activity.mp3" tabindex="0">activity</span>.</div>
+<div class="zh">护林员随后出发去阻止这种非法活动。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/13-set-off.mp3" aria-label="播放短语">▶</button>
+<b>set off</b>
+<span class="pz">出发，动身</span>
+<span class="psep">·</span>
+<span class="px">They set off for the forest early.</span>
+<span class="pz2">（他们一早就出发去森林了。）</span>
+<span class="puse">用法：set off for + 地方「出发去某地」；set off 还有「引爆」的意思</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/14.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">"If you <span class="w" data-w="41" data-audio="assets/audio/ava/w/42-respond.mp3" tabindex="0">respond</span> in time, there's a chance that you can stop much of the tree cutting," said White.</div>
+<div class="zh">“如果你及时响应，就有可能制止很多砍树行为，”怀特说。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/14-in-time.mp3" aria-label="播放短语">▶</button>
+<b>in time</b>
+<span class="pz">及时</span>
+<span class="psep">·</span>
+<span class="px">We got to the station in time.</span>
+<span class="pz2">（我们及时赶到了车站。）</span>
+<span class="puse">用法：in time 及时（赶上）；on time 准时（按时间表），别混</span>
+</div>
+</div>
+</div>
+</div>
+<div class="para">
+<div class="ptag">第 4 段</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/15.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">White <span class="w" data-w="40" data-audio="assets/audio/ava/w/41-set.mp3" tabindex="0">set</span> the first Guardians in a <span class="w" data-w="2" data-audio="assets/audio/ava/w/03-wildlife.mp3" tabindex="0">wildlife</span> <span class="w" data-w="0" data-audio="assets/audio/ava/w/01-protect.mp3" tabindex="0">protection</span> <span class="w" data-w="1" data-audio="assets/audio/ava/w/02-area.mp3" tabindex="0">area</span> in Indonesia.</div>
+<div class="zh">怀特把第一批守护者安放在印度尼西亚的一处野生动物保护区。</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/16.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">They worked well.</div>
+<div class="zh">它们的效果很好。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/15-work-well.mp3" aria-label="播放短语">▶</button>
+<b>work well</b>
+<span class="pz">效果很好，管用</span>
+<span class="psep">·</span>
+<span class="px">The new plan worked well.</span>
+<span class="pz2">（新方案效果很好。）</span>
+<span class="puse">用法：work 在这里是「起作用」，不是「工作」</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/ava/s/17.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">After that, he started a <span class="w" data-w="42" data-audio="assets/audio/ava/w/43-non-profit.mp3" tabindex="0">non-profit</span> <span class="w" data-w="43" data-audio="assets/audio/ava/w/44-group.mp3" tabindex="0">group</span> called <span class="w" data-w="3" data-audio="assets/audio/ava/w/04-rainforest.mp3" tabindex="0">Rainforest</span> Connection to <span class="w" data-w="40" data-audio="assets/audio/ava/w/41-set.mp3" tabindex="0">set</span> Guardians all over the world.</div>
+<div class="zh">之后，他创办了一个叫“雨林连线”的非营利组织，要在全世界安放守护者。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/16-all-over-the-world.mp3" aria-label="播放短语">▶</button>
+<b>all over the world</b>
+<span class="pz">全世界</span>
+<span class="psep">·</span>
+<span class="px">People all over the world love music.</span>
+<span class="pz2">（全世界的人都爱音乐。）</span>
+<span class="puse">用法：all over 遍布；all over the world = around the world</span>
+</div>
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/ava/p/17-a-non-profit-group.mp3" aria-label="播放短语">▶</button>
+<b>a non-profit group</b>
+<span class="pz">非营利组织</span>
+<span class="psep">·</span>
+<span class="px">She works for a non-profit group.</span>
+<span class="pz2">（她在一个非营利组织工作。）</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="words">
+<h2><span class="no">四</span>重点生词<small>点 ▶ 听发音</small></h2>
+<p class="hint">音标为美式音标（IPA）；<span class="star">★</span> 为初中一年级高频、必须会拼写和使用的核心词。</p>
+<div class="tablewrap"><table>
+<thead><tr><th>#</th><th>单词</th><th>音标</th><th>词性</th><th>释义</th><th>例句 / 译文</th></tr></thead>
+<tbody>
+<tr>
+<td class="num">1</td>
+<td class="word"><b>protect</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/01-protect.mp3" aria-label="播放 protect">▶</button></td>
+<td class="ipa">/prəˈtekt/</td>
+<td class="pos">v.</td>
+<td class="zh">保护<div class="tform"><b>pro-</b><i>向前，在前面</i><span class="tplus">+</span><b>tect</b><i>遮盖（同 detect 察觉）</i></div><div class="tinf"><b>变形</b> 过去式 protected；过去分词 protected；现在分词 protecting；三单 protects</div></td>
+<td class="ex"><span class="en">We should protect wild animals.</span><span class="zh">我们应该保护野生动物。</span></td>
+</tr>
+<tr>
+<td class="num">2</td>
+<td class="word"><b>area</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/02-area.mp3" aria-label="播放 area">▶</button></td>
+<td class="ipa">/ˈeriə/</td>
+<td class="pos">n.</td>
+<td class="zh">地区，区域；领域<div class="tform"><b>area</b><i>整体记忆（拉丁 area「空地」）</i></div></td>
+<td class="ex"><span class="en">This is a quiet area of the city.</span><span class="zh">这是城里一个安静的区域。</span></td>
+</tr>
+<tr>
+<td class="num">3</td>
+<td class="word"><b>wildlife</b><button class="mini" type="button" data-play="assets/audio/ava/w/03-wildlife.mp3" aria-label="播放 wildlife">▶</button></td>
+<td class="ipa">/ˈwaɪldlaɪf/</td>
+<td class="pos">n.</td>
+<td class="zh">野生动物<div class="tform"><b>wild</b><i>野生的</i><span class="tplus">+</span><b>life</b><i>生命</i></div></td>
+<td class="ex"><span class="en">The forest is full of wildlife.</span><span class="zh">这片森林里到处是野生动物。</span></td>
+</tr>
+<tr>
+<td class="num">4</td>
+<td class="word"><b>rainforest</b><button class="mini" type="button" data-play="assets/audio/ava/w/04-rainforest.mp3" aria-label="播放 rainforest">▶</button></td>
+<td class="ipa">/ˈreɪnfɔːrɪst/</td>
+<td class="pos">n.</td>
+<td class="zh">雨林<div class="tform"><b>rain</b><i>雨</i><span class="tplus">+</span><b>forest</b><i>森林</i></div></td>
+<td class="ex"><span class="en">Rainforests are home to many animals.</span><span class="zh">雨林是许多动物的家。</span></td>
+</tr>
+<tr>
+<td class="num">5</td>
+<td class="word"><b>huge</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/05-huge.mp3" aria-label="播放 huge">▶</button></td>
+<td class="ipa">/hjuːdʒ/</td>
+<td class="pos">adj.</td>
+<td class="zh">巨大的，庞大的<div class="tform"><b>huge</b><i>整体记忆（古法语 ahuge「极大」）</i></div><div class="tinf"><b>变形</b> 比较级 huger；最高级 hugest</div></td>
+<td class="ex"><span class="en">There is a huge tree near my house.</span><span class="zh">我家附近有一棵大树。</span></td>
+</tr>
+<tr>
+<td class="num">6</td>
+<td class="word"><b>illegal</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/06-illegal.mp3" aria-label="播放 illegal">▶</button></td>
+<td class="ipa">/ɪˈliːɡl/</td>
+<td class="pos">adj.</td>
+<td class="zh">非法的，不合法的<div class="tform"><b>il-</b><i>不（in- 用在 l 前的变化）</i><span class="tplus">+</span><b>legal</b><i>合法的</i></div><div class="tinf"><b>变形</b> 比较级 more illegal；最高级 most illegal</div></td>
+<td class="ex"><span class="en">Cutting trees here is illegal.</span><span class="zh">在这里砍树是违法的。</span></td>
+</tr>
+<tr>
+<td class="num">7</td>
+<td class="word"><b>activity</b><button class="mini" type="button" data-play="assets/audio/ava/w/07-activity.mp3" aria-label="播放 activity">▶</button></td>
+<td class="ipa">/ækˈtɪvəti/</td>
+<td class="pos">n.</td>
+<td class="zh">活动<div class="tform"><b>act</b><i>做，行动</i><span class="tplus">+</span><b>-ivity</b><i>名词后缀（表状态）</i></div></td>
+<td class="ex"><span class="en">We do many activities after class.</span><span class="zh">课后我们做很多活动。</span></td>
+</tr>
+<tr>
+<td class="num">8</td>
+<td class="word"><b>climate</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/08-climate.mp3" aria-label="播放 climate">▶</button></td>
+<td class="ipa">/ˈklaɪmət/</td>
+<td class="pos">n.</td>
+<td class="zh">气候<div class="tform"><b>climate</b><i>整体记忆（希腊 klima「倾斜」，古人按阳光倾斜分气候带）</i></div></td>
+<td class="ex"><span class="en">Climate change is a big problem for the world.</span><span class="zh">气候变化是世界的一大问题。</span></td>
+</tr>
+<tr>
+<td class="num">9</td>
+<td class="word"><b>destroy</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/09-destroy.mp3" aria-label="播放 destroy">▶</button></td>
+<td class="ipa">/dɪˈstrɔɪ/</td>
+<td class="pos">v.</td>
+<td class="zh">破坏，毁掉<div class="tform"><b>de-</b><i>向下、相反</i><span class="tplus">+</span><b>stroy</b><i>建造（同 structure 结构）</i></div><div class="tinf"><b>变形</b> 过去式 destroyed；过去分词 destroyed；现在分词 destroying；三单 destroys</div></td>
+<td class="ex"><span class="en">The fire destroyed the old house.</span><span class="zh">大火烧毁了那栋老房子。</span></td>
+</tr>
+<tr>
+<td class="num">10</td>
+<td class="word"><b>natural</b><button class="mini" type="button" data-play="assets/audio/ava/w/10-natural.mp3" aria-label="播放 natural">▶</button></td>
+<td class="ipa">/ˈnætʃrəl/</td>
+<td class="pos">adj.</td>
+<td class="zh">自然的，天然的<div class="tform"><b>natur(e)</b><i>自然</i><span class="tplus">+</span><b>-al</b><i>形容词后缀</i></div><div class="tinf"><b>变形</b> 比较级 more natural；最高级 most natural</div></td>
+<td class="ex"><span class="en">We should keep the river natural.</span><span class="zh">我们应该让这条河保持自然。</span></td>
+</tr>
+<tr>
+<td class="num">11</td>
+<td class="word"><b>environment</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/11-environment.mp3" aria-label="播放 environment">▶</button></td>
+<td class="ipa">/ɪnˈvaɪrənmənt/</td>
+<td class="pos">n.</td>
+<td class="zh">环境<div class="tform"><b>environ</b><i>环绕</i><span class="tplus">+</span><b>-ment</b><i>名词后缀</i></div></td>
+<td class="ex"><span class="en">Animals need a clean environment.</span><span class="zh">动物需要干净的环境。</span></td>
+</tr>
+<tr>
+<td class="num">12</td>
+<td class="word"><b>plant</b><button class="mini" type="button" data-play="assets/audio/ava/w/12-plant.mp3" aria-label="播放 plant">▶</button></td>
+<td class="ipa">/plænt/</td>
+<td class="pos">n. / v.</td>
+<td class="zh">植物；种植<div class="tform"><b>plant</b><i>整体记忆（拉丁 planta「幼苗」）</i></div><div class="tinf"><b>变形</b> 过去式 planted；过去分词 planted；现在分词 planting；三单 plants</div></td>
+<td class="ex"><span class="en">We planted trees last year.</span><span class="zh">我们去年种了树。</span></td>
+</tr>
+<tr>
+<td class="num">13</td>
+<td class="word"><b>report</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/13-report.mp3" aria-label="播放 report">▶</button></td>
+<td class="ipa">/rɪˈpɔːrt/</td>
+<td class="pos">v. / n.</td>
+<td class="zh">报告，举报；报告，报道<div class="tform"><b>re-</b><i>回</i><span class="tplus">+</span><b>port</b><i>拿、运（同 transport 运输）</i></div><div class="tinf"><b>变形</b> 过去式 reported；过去分词 reported；现在分词 reporting；三单 reports</div></td>
+<td class="ex"><span class="en">He reported the accident to the police.</span><span class="zh">他把这起事故报告给了警察。</span></td>
+</tr>
+<tr>
+<td class="num">14</td>
+<td class="word"><b>guard</b><button class="mini" type="button" data-play="assets/audio/ava/w/14-guard.mp3" aria-label="播放 guard">▶</button></td>
+<td class="ipa">/ɡɑːrd/</td>
+<td class="pos">n. / v.</td>
+<td class="zh">卫兵，守卫；守卫<div class="tform"><b>guard</b><i>整体记忆（古法语 garde「看守」）</i></div></td>
+<td class="ex"><span class="en">The guard opened the gate for us.</span><span class="zh">卫兵为我们打开了大门。</span></td>
+</tr>
+<tr>
+<td class="num">15</td>
+<td class="word"><b>scene</b><button class="mini" type="button" data-play="assets/audio/ava/w/15-scene.mp3" aria-label="播放 scene">▶</button></td>
+<td class="ipa">/siːn/</td>
+<td class="pos">n.</td>
+<td class="zh">现场，场面，场景<div class="tform"><b>scene</b><i>整体记忆（希腊 skene「舞台背景」）</i></div></td>
+<td class="ex"><span class="en">The police were at the scene.</span><span class="zh">警察在现场。</span></td>
+</tr>
+<tr>
+<td class="num">16</td>
+<td class="word"><b>arrive</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/16-arrive.mp3" aria-label="播放 arrive">▶</button></td>
+<td class="ipa">/əˈraɪv/</td>
+<td class="pos">v.</td>
+<td class="zh">到达<div class="tform"><b>ar-</b><i>朝向（ad- 的变体）</i><span class="tplus">+</span><b>rive</b><i>河岸（拉丁 ripa，本义「靠岸」）</i></div><div class="tinf"><b>变形</b> 过去式 arrived；过去分词 arrived；现在分词 arriving；三单 arrives</div></td>
+<td class="ex"><span class="en">They arrived in Beijing at ten.</span><span class="zh">他们十点到达北京。</span></td>
+</tr>
+<tr>
+<td class="num">17</td>
+<td class="word"><b>experience</b><button class="mini" type="button" data-play="assets/audio/ava/w/17-experience.mp3" aria-label="播放 experience">▶</button></td>
+<td class="ipa">/ɪkˈspɪriəns/</td>
+<td class="pos">n. / v.</td>
+<td class="zh">经历；经验；经历，体验<div class="tform"><b>ex-</b><i>向外</i><span class="tplus">+</span><b>peri</b><i>尝试（拉丁 periri）</i><span class="tplus">+</span><b>-ence</b><i>名词后缀</i></div></td>
+<td class="ex"><span class="en">That was a great experience for me.</span><span class="zh">那对我来说是一次很棒的经历。</span></td>
+</tr>
+<tr>
+<td class="num">18</td>
+<td class="word"><b>worried</b><button class="mini" type="button" data-play="assets/audio/ava/w/18-worried.mp3" aria-label="播放 worried">▶</button></td>
+<td class="ipa">/ˈwɜːrid/</td>
+<td class="pos">adj.</td>
+<td class="zh">担心的，发愁的<div class="tform"><b>worry</b><i>担心</i><span class="tplus">+</span><b>-ied</b><i>形容词词尾（-ed，y 变 i）</i></div><div class="tinf"><b>变形</b> 比较级 more worried；最高级 most worried</div></td>
+<td class="ex"><span class="en">She is worried about the exam.</span><span class="zh">她担心考试。</span></td>
+</tr>
+<tr>
+<td class="num">19</td>
+<td class="word"><b>train</b><button class="mini" type="button" data-play="assets/audio/ava/w/19-train.mp3" aria-label="播放 train">▶</button></td>
+<td class="ipa">/treɪn/</td>
+<td class="pos">v. / n.</td>
+<td class="zh">训练；火车<div class="tform"><b>train</b><i>整体记忆（古法语 trainer「拖、拉」，一路带出来）</i></div><div class="tinf"><b>变形</b> 过去式 trained；过去分词 trained；现在分词 training；三单 trains</div></td>
+<td class="ex"><span class="en">He trained to be a teacher.</span><span class="zh">他受过当老师的训练。</span></td>
+</tr>
+<tr>
+<td class="num">20</td>
+<td class="word"><b>engineer</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/20-engineer.mp3" aria-label="播放 engineer">▶</button></td>
+<td class="ipa">/ˌendʒɪˈnɪr/</td>
+<td class="pos">n.</td>
+<td class="zh">工程师<div class="tform"><b>engine</b><i>发动机</i><span class="tplus">+</span><b>-eer</b><i>表人的名词后缀</i></div></td>
+<td class="ex"><span class="en">My uncle is an engineer.</span><span class="zh">我叔叔是工程师。</span></td>
+</tr>
+<tr>
+<td class="num">21</td>
+<td class="word"><b>technology</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/21-technology.mp3" aria-label="播放 technology">▶</button></td>
+<td class="ipa">/tekˈnɑːlədʒi/</td>
+<td class="pos">n.</td>
+<td class="zh">技术，科技<div class="tform"><b>techno</b><i>技艺（希腊 techne）</i><span class="tplus">+</span><b>-logy</b><i>…学，…术</i></div></td>
+<td class="ex"><span class="en">Technology makes our life easier.</span><span class="zh">技术让我们的生活更方便。</span></td>
+</tr>
+<tr>
+<td class="num">22</td>
+<td class="word"><b>part</b><button class="mini" type="button" data-play="assets/audio/ava/w/22-part.mp3" aria-label="播放 part">▶</button></td>
+<td class="ipa">/pɑːrt/</td>
+<td class="pos">n. / v.</td>
+<td class="zh">部分；角色；分开<div class="tform"><b>part</b><i>整体记忆（拉丁 pars「一份」）</i></div></td>
+<td class="ex"><span class="en">This is part of my job.</span><span class="zh">这是我工作的一部分。</span></td>
+</tr>
+<tr>
+<td class="num">23</td>
+<td class="word"><b>solution</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/23-solution.mp3" aria-label="播放 solution">▶</button></td>
+<td class="ipa">/səˈluːʃn/</td>
+<td class="pos">n.</td>
+<td class="zh">解决办法；溶液<div class="tform"><b>solut</b><i>解开（动词 solve 解决）</i><span class="tplus">+</span><b>-ion</b><i>名词后缀</i></div></td>
+<td class="ex"><span class="en">We found a solution to the problem.</span><span class="zh">我们找到了这个问题的解决办法。</span></td>
+</tr>
+<tr>
+<td class="num">24</td>
+<td class="word"><b>fight</b><button class="mini" type="button" data-play="assets/audio/ava/w/24-fight.mp3" aria-label="播放 fight">▶</button></td>
+<td class="ipa">/faɪt/</td>
+<td class="pos">n. / v.</td>
+<td class="zh">斗争，战斗；打架<div class="tform"><b>fight</b><i>整体记忆（古英语 feohtan）</i></div><div class="tinf"><b>变形</b> 过去式 fought；过去分词 fought；现在分词 fighting；三单 fights</div></td>
+<td class="ex"><span class="en">They fight against pollution.</span><span class="zh">他们与污染作斗争。</span></td>
+</tr>
+<tr>
+<td class="num">25</td>
+<td class="word"><b>against</b><button class="mini" type="button" data-play="assets/audio/ava/w/25-against.mp3" aria-label="播放 against">▶</button></td>
+<td class="ipa">/əˈɡenst/</td>
+<td class="pos">prep.</td>
+<td class="zh">反对，与…对抗；靠着<div class="tform"><b>again</b><i>反，再</i><span class="tplus">+</span><b>-st</b><i>副词性词尾</i></div></td>
+<td class="ex"><span class="en">He put the bike against the wall.</span><span class="zh">他把自行车靠在墙上。</span></td>
+</tr>
+<tr>
+<td class="num">26</td>
+<td class="word"><b>noisy</b><button class="mini" type="button" data-play="assets/audio/ava/w/26-noisy.mp3" aria-label="播放 noisy">▶</button></td>
+<td class="ipa">/ˈnɔɪzi/</td>
+<td class="pos">adj.</td>
+<td class="zh">吵闹的，嘈杂的<div class="tform"><b>noise</b><i>噪音</i><span class="tplus">+</span><b>-y</b><i>形容词后缀</i></div><div class="tinf"><b>变形</b> 比较级 noisier；最高级 noisiest</div></td>
+<td class="ex"><span class="en">The street is very noisy at night.</span><span class="zh">这条街晚上很吵。</span></td>
+</tr>
+<tr>
+<td class="num">27</td>
+<td class="word"><b>reporter</b><button class="mini" type="button" data-play="assets/audio/ava/w/27-reporter.mp3" aria-label="播放 reporter">▶</button></td>
+<td class="ipa">/rɪˈpɔːrtər/</td>
+<td class="pos">n.</td>
+<td class="zh">记者<div class="tform"><b>report</b><i>报道</i><span class="tplus">+</span><b>-er</b><i>表人的名词后缀</i></div></td>
+<td class="ex"><span class="en">The reporter asked him a question.</span><span class="zh">记者问了他一个问题。</span></td>
+</tr>
+<tr>
+<td class="num">28</td>
+<td class="word"><b>strike</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/28-strike.mp3" aria-label="播放 strike">▶</button></td>
+<td class="ipa">/straɪk/</td>
+<td class="pos">v. / n.</td>
+<td class="zh">使突然想到；打，撞；罢工<div class="tform"><b>strike</b><i>整体记忆（古英语 strican「划过」）</i></div><div class="tinf"><b>变形</b> 过去式 struck；过去分词 struck；现在分词 striking；三单 strikes</div></td>
+<td class="ex"><span class="en">It struck me that I had left my keys at home.</span><span class="zh">我突然想到我把钥匙忘在家里了。</span></td>
+</tr>
+<tr>
+<td class="num">29</td>
+<td class="word"><b>create</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/29-create.mp3" aria-label="播放 create">▶</button></td>
+<td class="ipa">/kriˈeɪt/</td>
+<td class="pos">v.</td>
+<td class="zh">创造，制作<div class="tform"><b>cre</b><i>产生、生长（拉丁 creare）</i><span class="tplus">+</span><b>-ate</b><i>动词后缀</i></div><div class="tinf"><b>变形</b> 过去式 created；过去分词 created；现在分词 creating；三单 creates</div></td>
+<td class="ex"><span class="en">They created a new app for students.</span><span class="zh">他们为学生做了一个新应用。</span></td>
+</tr>
+<tr>
+<td class="num">30</td>
+<td class="word"><b>piece</b><button class="mini" type="button" data-play="assets/audio/ava/w/30-piece.mp3" aria-label="播放 piece">▶</button></td>
+<td class="ipa">/piːs/</td>
+<td class="pos">n.</td>
+<td class="zh">一件，一块，一片<div class="tform"><b>piece</b><i>整体记忆（古法语 piece「部分」）</i></div></td>
+<td class="ex"><span class="en">He gave me a piece of paper.</span><span class="zh">他给了我一张纸。</span></td>
+</tr>
+<tr>
+<td class="num">31</td>
+<td class="word"><b>warning</b><button class="mini" type="button" data-play="assets/audio/ava/w/31-warning.mp3" aria-label="播放 warning">▶</button></td>
+<td class="ipa">/ˈwɔːrnɪŋ/</td>
+<td class="pos">n. / adj.</td>
+<td class="zh">警报，警告；警告的<div class="tform"><b>warn</b><i>警告</i><span class="tplus">+</span><b>-ing</b><i>名词后缀</i></div></td>
+<td class="ex"><span class="en">The machine gave a warning sound.</span><span class="zh">这台机器发出了警报声。</span></td>
+</tr>
+<tr>
+<td class="num">32</td>
+<td class="word"><b>equipment</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/32-equipment.mp3" aria-label="播放 equipment">▶</button></td>
+<td class="ipa">/ɪˈkwɪpmənt/</td>
+<td class="pos">n.</td>
+<td class="zh">设备，装备<div class="tform"><b>equip</b><i>装备</i><span class="tplus">+</span><b>-ment</b><i>名词后缀（表事物）</i></div></td>
+<td class="ex"><span class="en">The lab has a lot of new equipment.</span><span class="zh">实验室里有很多新设备。</span></td>
+</tr>
+<tr>
+<td class="num">33</td>
+<td class="word"><b>fix</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/33-fix.mp3" aria-label="播放 fix">▶</button></td>
+<td class="ipa">/fɪks/</td>
+<td class="pos">v.</td>
+<td class="zh">固定；修理<div class="tform"><b>fix</b><i>整体记忆（拉丁 figere「钉住」）</i></div><div class="tinf"><b>变形</b> 过去式 fixed；过去分词 fixed；现在分词 fixing；三单 fixes</div></td>
+<td class="ex"><span class="en">He fixed the photo on the wall.</span><span class="zh">他把照片固定在墙上。</span></td>
+</tr>
+<tr>
+<td class="num">34</td>
+<td class="word"><b>treetop</b><button class="mini" type="button" data-play="assets/audio/ava/w/34-treetop.mp3" aria-label="播放 treetop">▶</button></td>
+<td class="ipa">/ˈtriːtɑːp/</td>
+<td class="pos">n.</td>
+<td class="zh">树顶，树梢<div class="tform"><b>tree</b><i>树</i><span class="tplus">+</span><b>top</b><i>顶部</i></div></td>
+<td class="ex"><span class="en">A bird is singing on the treetop.</span><span class="zh">一只鸟在树顶唱歌。</span></td>
+</tr>
+<tr>
+<td class="num">35</td>
+<td class="word"><b>sound</b><button class="mini" type="button" data-play="assets/audio/ava/w/35-sound.mp3" aria-label="播放 sound">▶</button></td>
+<td class="ipa">/saʊnd/</td>
+<td class="pos">n. / v.</td>
+<td class="zh">声音；听起来<div class="tform"><b>sound</b><i>整体记忆（拉丁 sonus「声音」）</i></div></td>
+<td class="ex"><span class="en">I heard the sound of a car.</span><span class="zh">我听见了汽车的声音。</span></td>
+</tr>
+<tr>
+<td class="num">36</td>
+<td class="word"><b>machine</b><button class="mini" type="button" data-play="assets/audio/ava/w/36-machine.mp3" aria-label="播放 machine">▶</button></td>
+<td class="ipa">/məˈʃiːn/</td>
+<td class="pos">n.</td>
+<td class="zh">机器<div class="tform"><b>machine</b><i>整体记忆（希腊 mekhane「装置」）</i></div></td>
+<td class="ex"><span class="en">This machine can cut wood.</span><span class="zh">这台机器能切木头。</span></td>
+</tr>
+<tr>
+<td class="num">37</td>
+<td class="word"><b>mile</b><button class="mini" type="button" data-play="assets/audio/ava/w/37-mile.mp3" aria-label="播放 mile">▶</button></td>
+<td class="ipa">/maɪl/</td>
+<td class="pos">n.</td>
+<td class="zh">英里<div class="tform"><b>mile</b><i>整体记忆（拉丁 milia「一千步」）</i></div></td>
+<td class="ex"><span class="en">The school is a mile away from my home.</span><span class="zh">学校离我家一英里远。</span></td>
+</tr>
+<tr>
+<td class="num">38</td>
+<td class="word"><b>catch</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/38-catch.mp3" aria-label="播放 catch">▶</button></td>
+<td class="ipa">/kætʃ/</td>
+<td class="pos">v.</td>
+<td class="zh">听见，捕捉；抓住；赶上<div class="tform"><b>catch</b><i>整体记忆（古法语 cachier「追」）</i></div><div class="tinf"><b>变形</b> 过去式 caught；过去分词 caught；现在分词 catching；三单 catches</div></td>
+<td class="ex"><span class="en">I caught a cold last week.</span><span class="zh">我上周感冒了。</span></td>
+</tr>
+<tr>
+<td class="num">39</td>
+<td class="word"><b>alarm</b><button class="mini" type="button" data-play="assets/audio/ava/w/39-alarm.mp3" aria-label="播放 alarm">▶</button></td>
+<td class="ipa">/əˈlɑːrm/</td>
+<td class="pos">n. / v.</td>
+<td class="zh">警报，警报器；使惊恐<div class="tform"><b>al-</b><i>朝向（ad- 的变体）</i><span class="tplus">+</span><b>arm</b><i>武器（拉丁 arma），本义「拿起武器」</i></div></td>
+<td class="ex"><span class="en">The alarm woke everyone up.</span><span class="zh">警报把大家都吵醒了。</span></td>
+</tr>
+<tr>
+<td class="num">40</td>
+<td class="word"><b>indicate</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/40-indicate.mp3" aria-label="播放 indicate">▶</button></td>
+<td class="ipa">/ˈɪndɪkeɪt/</td>
+<td class="pos">v.</td>
+<td class="zh">表明，指示<div class="tform"><b>in-</b><i>向，朝</i><span class="tplus">+</span><b>dic</b><i>说（同 dict 说、dictionary 词典）</i><span class="tplus">+</span><b>-ate</b><i>动词后缀</i></div><div class="tinf"><b>变形</b> 过去式 indicated；过去分词 indicated；现在分词 indicating；三单 indicates</div></td>
+<td class="ex"><span class="en">The sign indicates the way to the park.</span><span class="zh">这个标志指出了去公园的路。</span></td>
+</tr>
+<tr>
+<td class="num">41</td>
+<td class="word"><b>set</b><button class="mini" type="button" data-play="assets/audio/ava/w/41-set.mp3" aria-label="播放 set">▶</button></td>
+<td class="ipa">/set/</td>
+<td class="pos">v.</td>
+<td class="zh">放置，安放；设置<div class="tform"><b>set</b><i>整体记忆（三态同形：set–set–set）</i></div><div class="tinf"><b>变形</b> 过去式 set；过去分词 set；现在分词 setting；三单 sets</div></td>
+<td class="ex"><span class="en">She set the cup on the table.</span><span class="zh">她把杯子放在桌上。</span></td>
+</tr>
+<tr>
+<td class="num">42</td>
+<td class="word"><b>respond</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/ava/w/42-respond.mp3" aria-label="播放 respond">▶</button></td>
+<td class="ipa">/rɪˈspɑːnd/</td>
+<td class="pos">v.</td>
+<td class="zh">回答，回应，作出反应<div class="tform"><b>re-</b><i>回</i><span class="tplus">+</span><b>spond</b><i>承诺，保证（拉丁 spondere）</i></div><div class="tinf"><b>变形</b> 过去式 responded；过去分词 responded；现在分词 responding；三单 responds</div></td>
+<td class="ex"><span class="en">He responded to my question at once.</span><span class="zh">他立刻回答了我的问题。</span></td>
+</tr>
+<tr>
+<td class="num">43</td>
+<td class="word"><b>non-profit</b><button class="mini" type="button" data-play="assets/audio/ava/w/43-non-profit.mp3" aria-label="播放 non-profit">▶</button></td>
+<td class="ipa">/ˌnɑːnˈprɑːfɪt/</td>
+<td class="pos">adj.</td>
+<td class="zh">非营利的<div class="tform"><b>non-</b><i>不，非</i><span class="tplus">+</span><b>profit</b><i>利润</i></div></td>
+<td class="ex"><span class="en">He works for a non-profit group.</span><span class="zh">他在一个非营利团体工作。</span></td>
+</tr>
+<tr>
+<td class="num">44</td>
+<td class="word"><b>group</b><button class="mini" type="button" data-play="assets/audio/ava/w/44-group.mp3" aria-label="播放 group">▶</button></td>
+<td class="ipa">/ɡruːp/</td>
+<td class="pos">n.</td>
+<td class="zh">团体，小组，群<div class="tform"><b>group</b><i>整体记忆（法语 groupe）</i></div></td>
+<td class="ex"><span class="en">They started a group to help others.</span><span class="zh">他们成立了一个帮助别人的团体。</span></td>
+</tr>
+</tbody></table></div>
+</section>
+<section id="how">
+<h2><span class="no">五</span>建议学习顺序</h2>
+<ol class="steps">
+<li>先听全文音频 1—2 遍，不看书，抓大意（谁、做了什么、为什么）。</li>
+<li>切到“逐句对照”，点每句左边的 ▶ 一句一句跟读；橙黄色的是生词，点一下看音标和例句，再点一下关掉。</li>
+<li>句子下方的浅绿注解是重点短语：释义、例句、译文都在里面，点小 ▶ 可以单独听。</li>
+<li>默认只显示英文，最适合跟读；想看中文，就打开右上“显示译文与注解”（一键全开），或者点某句右边的“译”只放这一行。</li>
+<li>只看中文译文，尝试口头把每一段“译回”英文，再与原文比对。</li>
+<li>做题，用“依据句”核对答案出处；错题标出是细节题、猜词题还是主旨题。</li>
+<li>睡前再听一遍全文，不看文字，检验理解是否顺。</li>
+</ol>
+</section>
+<footer>
+<span>原文来源：阅读9（原卷未给答案）</span>
+<span>词汇标准：初中一年级</span>
+<span id="voiceLine">朗读：全文/逐句 Ava Multilingual · 单词 Ava Multilingual · 短语 Ava Multilingual</span>
+<span>本页可直接打印 / 存为 PDF</span>
+<span class="build" title="生成这一版网页的时间">更新于 2026-12-03 19:50</span>
+</footer>
+</div>
+<div id="card" role="tooltip"></div>
+<script>window.DOC = {"words":[{"w":"protect","ipa":"/prəˈtekt/","pos":"v.","zh":"保护","ex":"We should protect wild animals.","exZh":"我们应该保护野生动物。","form":[["pro-","向前，在前面"],["tect","遮盖（同 detect 察觉）"]],"infl":"过去式 protected；过去分词 protected；现在分词 protecting；三单 protects","note":"protect sb / sth from sth 保护…免受…；名词 protection 保护（wildlife protection 野生动物保护）","audio":"assets/audio/ava/w/01-protect.mp3"},{"w":"area","ipa":"/ˈeriə/","pos":"n.","zh":"地区，区域；领域","ex":"This is a quiet area of the city.","exZh":"这是城里一个安静的区域。","form":[["area","整体记忆（拉丁 area「空地」）"]],"infl":"","note":"a protected area 保护区；an area of 一片…；reception area 接待区","audio":"assets/audio/ava/w/02-area.mp3"},{"w":"wildlife","ipa":"/ˈwaɪldlaɪf/","pos":"n.","zh":"野生动物","ex":"The forest is full of wildlife.","exZh":"这片森林里到处是野生动物。","form":[["wild","野生的"],["life","生命"]],"infl":"","note":"不可数名词，不能说 a wildlife；wild 野生的 + life 生命 → 野生动物","audio":"assets/audio/ava/w/03-wildlife.mp3"},{"w":"rainforest","ipa":"/ˈreɪnfɔːrɪst/","pos":"n.","zh":"雨林","ex":"Rainforests are home to many animals.","exZh":"雨林是许多动物的家。","form":[["rain","雨"],["forest","森林"]],"infl":"","note":"rain 雨 + forest 森林；复数 rainforests；同类的 grassland 草原","audio":"assets/audio/ava/w/04-rainforest.mp3"},{"w":"huge","ipa":"/hjuːdʒ/","pos":"adj.","zh":"巨大的，庞大的","ex":"There is a huge tree near my house.","exZh":"我家附近有一棵大树。","form":[["huge","整体记忆（古法语 ahuge「极大」）"]],"infl":"比较级 huger；最高级 hugest","note":"= very big；比 big 更「大得夸张」；a huge tree 一棵大树","audio":"assets/audio/ava/w/05-huge.mp3"},{"w":"illegal","ipa":"/ɪˈliːɡl/","pos":"adj.","zh":"非法的，不合法的","ex":"Cutting trees here is illegal.","exZh":"在这里砍树是违法的。","form":[["il-","不（in- 用在 l 前的变化）"],["legal","合法的"]],"infl":"比较级 more illegal；最高级 most illegal","note":"原卷在词后印了中文夹注「非法的」，本页把它移到这张卡片里；反义 legal 合法的；名词 law 法律","audio":"assets/audio/ava/w/06-illegal.mp3"},{"w":"activity","ipa":"/ækˈtɪvəti/","pos":"n.","zh":"活动","ex":"We do many activities after class.","exZh":"课后我们做很多活动。","form":[["act","做，行动"],["-ivity","名词后缀（表状态）"]],"infl":"","note":"复数 activities；outdoor activities 户外活动；形容词 active 积极的、活跃的","audio":"assets/audio/ava/w/07-activity.mp3"},{"w":"climate","ipa":"/ˈklaɪmət/","pos":"n.","zh":"气候","ex":"Climate change is a big problem for the world.","exZh":"气候变化是世界的一大问题。","form":[["climate","整体记忆（希腊 klima「倾斜」，古人按阳光倾斜分气候带）"]],"infl":"","note":"climate change 气候变化；weather 是短期的「天气」，climate 是长期的「气候」","audio":"assets/audio/ava/w/08-climate.mp3"},{"w":"destroy","ipa":"/dɪˈstrɔɪ/","pos":"v.","zh":"破坏，毁掉","ex":"The fire destroyed the old house.","exZh":"大火烧毁了那栋老房子。","form":[["de-","向下、相反"],["stroy","建造（同 structure 结构）"]],"infl":"过去式 destroyed；过去分词 destroyed；现在分词 destroying；三单 destroys","note":"destroy 是「彻底毁掉」，damage 是「损坏（多半还能修）」；名词 destruction 破坏","audio":"assets/audio/ava/w/09-destroy.mp3"},{"w":"natural","ipa":"/ˈnætʃrəl/","pos":"adj.","zh":"自然的，天然的","ex":"We should keep the river natural.","exZh":"我们应该让这条河保持自然。","form":[["natur(e)","自然"],["-al","形容词后缀"]],"infl":"比较级 more natural；最高级 most natural","note":"nature 自然 → natural 自然的 → naturally 自然地；natural living environments 自然生存环境","audio":"assets/audio/ava/w/10-natural.mp3"},{"w":"environment","ipa":"/ɪnˈvaɪrənmənt/","pos":"n.","zh":"环境","ex":"Animals need a clean environment.","exZh":"动物需要干净的环境。","form":[["environ","环绕"],["-ment","名词后缀"]],"infl":"","note":"复数 environments；protect the environment 保护环境；形容词 environmental 环境的","audio":"assets/audio/ava/w/11-environment.mp3"},{"w":"plant","ipa":"/plænt/","pos":"n. / v.","zh":"植物；种植","ex":"We planted trees last year.","exZh":"我们去年种了树。","form":[["plant","整体记忆（拉丁 planta「幼苗」）"]],"infl":"过去式 planted；过去分词 planted；现在分词 planting；三单 plants","note":"作名词是「植物」（可数），作动词是「种植」；animal and plant 动物和植物","audio":"assets/audio/ava/w/12-plant.mp3"},{"w":"report","ipa":"/rɪˈpɔːrt/","pos":"v. / n.","zh":"报告，举报；报告，报道","ex":"He reported the accident to the police.","exZh":"他把这起事故报告给了警察。","form":[["re-","回"],["port","拿、运（同 transport 运输）"]],"infl":"过去式 reported；过去分词 reported；现在分词 reporting；三单 reports","note":"report sth to sb 把某事报告给某人；reporter 记者","audio":"assets/audio/ava/w/13-report.mp3"},{"w":"guard","ipa":"/ɡɑːrd/","pos":"n. / v.","zh":"卫兵，守卫；守卫","ex":"The guard opened the gate for us.","exZh":"卫兵为我们打开了大门。","form":[["guard","整体记忆（古法语 garde「看守」）"]],"infl":"","note":"forest guard 护林员；guard against sth 提防某事；名词 security guard 保安","audio":"assets/audio/ava/w/14-guard.mp3"},{"w":"scene","ipa":"/siːn/","pos":"n.","zh":"现场，场面，场景","ex":"The police were at the scene.","exZh":"警察在现场。","form":[["scene","整体记忆（希腊 skene「舞台背景」）"]],"infl":"","note":"at the scene 在现场；the scene of the accident 事故现场","audio":"assets/audio/ava/w/15-scene.mp3"},{"w":"arrive","ipa":"/əˈraɪv/","pos":"v.","zh":"到达","ex":"They arrived in Beijing at ten.","exZh":"他们十点到达北京。","form":[["ar-","朝向（ad- 的变体）"],["rive","河岸（拉丁 ripa，本义「靠岸」）"]],"infl":"过去式 arrived；过去分词 arrived；现在分词 arriving；三单 arrives","note":"arrive at + 小地方（车站、学校）；arrive in + 大地方（城市、国家）；reach 后面不加介词","audio":"assets/audio/ava/w/16-arrive.mp3"},{"w":"experience","ipa":"/ɪkˈspɪriəns/","pos":"n. / v.","zh":"经历；经验；经历，体验","ex":"That was a great experience for me.","exZh":"那对我来说是一次很棒的经历。","form":[["ex-","向外"],["peri","尝试（拉丁 periri）"],["-ence","名词后缀"]],"infl":"","note":"作「经验」不可数，作「经历」可数（an experience）；形容词 experienced 有经验的","audio":"assets/audio/ava/w/17-experience.mp3"},{"w":"worried","ipa":"/ˈwɜːrid/","pos":"adj.","zh":"担心的，发愁的","ex":"She is worried about the exam.","exZh":"她担心考试。","form":[["worry","担心"],["-ied","形容词词尾（-ed，y 变 i）"]],"infl":"比较级 more worried；最高级 most worried","note":"be worried about sth 担心某事；动词 worry 担心；make sb worried 让某人担心","audio":"assets/audio/ava/w/18-worried.mp3"},{"w":"train","ipa":"/treɪn/","pos":"v. / n.","zh":"训练；火车","ex":"He trained to be a teacher.","exZh":"他受过当老师的训练。","form":[["train","整体记忆（古法语 trainer「拖、拉」，一路带出来）"]],"infl":"过去式 trained；过去分词 trained；现在分词 training；三单 trains","note":"a trained engineer 受过训练的工程师；train 作名词是「火车」，by train 坐火车","audio":"assets/audio/ava/w/19-train.mp3"},{"w":"engineer","ipa":"/ˌendʒɪˈnɪr/","pos":"n.","zh":"工程师","ex":"My uncle is an engineer.","exZh":"我叔叔是工程师。","form":[["engine","发动机"],["-eer","表人的名词后缀"]],"infl":"","note":"engine 发动机 + -eer 人 → 摆弄机器的人；同后缀 volunteer 志愿者","audio":"assets/audio/ava/w/20-engineer.mp3"},{"w":"technology","ipa":"/tekˈnɑːlədʒi/","pos":"n.","zh":"技术，科技","ex":"Technology makes our life easier.","exZh":"技术让我们的生活更方便。","form":[["techno","技艺（希腊 techne）"],["-logy","…学，…术"]],"infl":"","note":"不可数；technology 是「技术」，technique 是「技巧」；形容词 technological 技术的","audio":"assets/audio/ava/w/21-technology.mp3"},{"w":"part","ipa":"/pɑːrt/","pos":"n. / v.","zh":"部分；角色；分开","ex":"This is part of my job.","exZh":"这是我工作的一部分。","form":[["part","整体记忆（拉丁 pars「一份」）"]],"infl":"","note":"part of … 的一部分；take part in 参加；play a part in 在…中起作用","audio":"assets/audio/ava/w/22-part.mp3"},{"w":"solution","ipa":"/səˈluːʃn/","pos":"n.","zh":"解决办法；溶液","ex":"We found a solution to the problem.","exZh":"我们找到了这个问题的解决办法。","form":[["solut","解开（动词 solve 解决）"],["-ion","名词后缀"]],"infl":"","note":"a solution to sth 某事的解决办法（用 to，不用 of）；动词 solve 解决","audio":"assets/audio/ava/w/23-solution.mp3"},{"w":"fight","ipa":"/faɪt/","pos":"n. / v.","zh":"斗争，战斗；打架","ex":"They fight against pollution.","exZh":"他们与污染作斗争。","form":[["fight","整体记忆（古英语 feohtan）"]],"infl":"过去式 fought；过去分词 fought；现在分词 fighting；三单 fights","note":"the fight against sth 与…的斗争；fight for 为…而战；fight against 与…作斗争","audio":"assets/audio/ava/w/24-fight.mp3"},{"w":"against","ipa":"/əˈɡenst/","pos":"prep.","zh":"反对，与…对抗；靠着","ex":"He put the bike against the wall.","exZh":"他把自行车靠在墙上。","form":[["again","反，再"],["-st","副词性词尾"]],"infl":"","note":"fight against 与…斗争；be against 反对；against the wall 靠着墙","audio":"assets/audio/ava/w/25-against.mp3"},{"w":"noisy","ipa":"/ˈnɔɪzi/","pos":"adj.","zh":"吵闹的，嘈杂的","ex":"The street is very noisy at night.","exZh":"这条街晚上很吵。","form":[["noise","噪音"],["-y","形容词后缀"]],"infl":"比较级 noisier；最高级 noisiest","note":"noise 噪音 → noisy 吵闹的；反义 quiet 安静的","audio":"assets/audio/ava/w/26-noisy.mp3"},{"w":"reporter","ipa":"/rɪˈpɔːrtər/","pos":"n.","zh":"记者","ex":"The reporter asked him a question.","exZh":"记者问了他一个问题。","form":[["report","报道"],["-er","表人的名词后缀"]],"infl":"","note":"report 报道 + -er → 记者；a newspaper reporter 报社记者","audio":"assets/audio/ava/w/27-reporter.mp3"},{"w":"strike","ipa":"/straɪk/","pos":"v. / n.","zh":"使突然想到；打，撞；罢工","ex":"It struck me that I had left my keys at home.","exZh":"我突然想到我把钥匙忘在家里了。","form":[["strike","整体记忆（古英语 strican「划过」）"]],"infl":"过去式 struck；过去分词 struck；现在分词 striking；三单 strikes","note":"It struck me that … 我突然想到…；strike 还有「打、撞」和「罢工」的意思","audio":"assets/audio/ava/w/28-strike.mp3"},{"w":"create","ipa":"/kriˈeɪt/","pos":"v.","zh":"创造，制作","ex":"They created a new app for students.","exZh":"他们为学生做了一个新应用。","form":[["cre","产生、生长（拉丁 creare）"],["-ate","动词后缀"]],"infl":"过去式 created；过去分词 created；现在分词 creating；三单 creates","note":"create 是从无到有地「创造」，make 只是「做」；名词 creation 创造，creative 有创造力的","audio":"assets/audio/ava/w/29-create.mp3"},{"w":"piece","ipa":"/piːs/","pos":"n.","zh":"一件，一块，一片","ex":"He gave me a piece of paper.","exZh":"他给了我一张纸。","form":[["piece","整体记忆（古法语 piece「部分」）"]],"infl":"","note":"a piece of equipment 一件设备（equipment 不可数）；a piece of paper 一张纸；pieces of","audio":"assets/audio/ava/w/30-piece.mp3"},{"w":"warning","ipa":"/ˈwɔːrnɪŋ/","pos":"n. / adj.","zh":"警报，警告；警告的","ex":"The machine gave a warning sound.","exZh":"这台机器发出了警报声。","form":[["warn","警告"],["-ing","名词后缀"]],"infl":"","note":"warning equipment 警报设备；动词 warn 警告；warn sb about sth 提醒某人注意某事","audio":"assets/audio/ava/w/31-warning.mp3"},{"w":"equipment","ipa":"/ɪˈkwɪpmənt/","pos":"n.","zh":"设备，装备","ex":"The lab has a lot of new equipment.","exZh":"实验室里有很多新设备。","form":[["equip","装备"],["-ment","名词后缀（表事物）"]],"infl":"","note":"不可数名词：要说 a piece of equipment，不说 equipments；动词 equip 装备","audio":"assets/audio/ava/w/32-equipment.mp3"},{"w":"fix","ipa":"/fɪks/","pos":"v.","zh":"固定；修理","ex":"He fixed the photo on the wall.","exZh":"他把照片固定在墙上。","form":[["fix","整体记忆（拉丁 figere「钉住」）"]],"infl":"过去式 fixed；过去分词 fixed；现在分词 fixing；三单 fixes","note":"fix sth on sth 把…固定在…上；口语里 fix 也常表示「修理」","audio":"assets/audio/ava/w/33-fix.mp3"},{"w":"treetop","ipa":"/ˈtriːtɑːp/","pos":"n.","zh":"树顶，树梢","ex":"A bird is singing on the treetop.","exZh":"一只鸟在树顶唱歌。","form":[["tree","树"],["top","顶部"]],"infl":"","note":"复数 treetops；on the treetops 在树顶上；mountaintop 山顶也是这样造的","audio":"assets/audio/ava/w/34-treetop.mp3"},{"w":"sound","ipa":"/saʊnd/","pos":"n. / v.","zh":"声音；听起来","ex":"I heard the sound of a car.","exZh":"我听见了汽车的声音。","form":[["sound","整体记忆（拉丁 sonus「声音」）"]],"infl":"","note":"the sound of sth …的声音；sound 作动词时后面接形容词：It sounds good.","audio":"assets/audio/ava/w/35-sound.mp3"},{"w":"machine","ipa":"/məˈʃiːn/","pos":"n.","zh":"机器","ex":"This machine can cut wood.","exZh":"这台机器能切木头。","form":[["machine","整体记忆（希腊 mekhane「装置」）"]],"infl":"","note":"a cutting machine 切割机；washing machine 洗衣机；machinery 是「机械」（总称）","audio":"assets/audio/ava/w/36-machine.mp3"},{"w":"mile","ipa":"/maɪl/","pos":"n.","zh":"英里","ex":"The school is a mile away from my home.","exZh":"学校离我家一英里远。","form":[["mile","整体记忆（拉丁 milia「一千步」）"]],"infl":"","note":"1 mile ≈ 1.6 公里；two-thirds of a mile 三分之二英里；分数＋of＋名词，谓语看后面的名词","audio":"assets/audio/ava/w/37-mile.mp3"},{"w":"catch","ipa":"/kætʃ/","pos":"v.","zh":"听见，捕捉；抓住；赶上","ex":"I caught a cold last week.","exZh":"我上周感冒了。","form":[["catch","整体记忆（古法语 cachier「追」）"]],"infl":"过去式 caught；过去分词 caught；现在分词 catching；三单 catches","note":"catch a sound 听到声音；catch a bus 赶公交车；catch a cold 感冒；三态 catch–caught–caught","audio":"assets/audio/ava/w/38-catch.mp3"},{"w":"alarm","ipa":"/əˈlɑːrm/","pos":"n. / v.","zh":"警报，警报器；使惊恐","ex":"The alarm woke everyone up.","exZh":"警报把大家都吵醒了。","form":[["al-","朝向（ad- 的变体）"],["arm","武器（拉丁 arma），本义「拿起武器」"]],"infl":"","note":"send an alarm to sb 向某人发出警报；alarm clock 闹钟；动词 alarm 使惊慌","audio":"assets/audio/ava/w/39-alarm.mp3"},{"w":"indicate","ipa":"/ˈɪndɪkeɪt/","pos":"v.","zh":"表明，指示","ex":"The sign indicates the way to the park.","exZh":"这个标志指出了去公园的路。","form":[["in-","向，朝"],["dic","说（同 dict 说、dictionary 词典）"],["-ate","动词后缀"]],"infl":"过去式 indicated；过去分词 indicated；现在分词 indicating；三单 indicates","note":"indicate that … 表明…；indicate where / how 指出在哪里 / 怎样","audio":"assets/audio/ava/w/40-indicate.mp3"},{"w":"set","ipa":"/set/","pos":"v.","zh":"放置，安放；设置","ex":"She set the cup on the table.","exZh":"她把杯子放在桌上。","form":[["set","整体记忆（三态同形：set–set–set）"]],"infl":"过去式 set；过去分词 set；现在分词 setting；三单 sets","note":"set sth on / in 把…放在…；set off 出发；set up 建立；三态同形","audio":"assets/audio/ava/w/41-set.mp3"},{"w":"respond","ipa":"/rɪˈspɑːnd/","pos":"v.","zh":"回答，回应，作出反应","ex":"He responded to my question at once.","exZh":"他立刻回答了我的问题。","form":[["re-","回"],["spond","承诺，保证（拉丁 spondere）"]],"infl":"过去式 responded；过去分词 responded；现在分词 responding；三单 responds","note":"respond to sth 对…作出反应（to 不能省）；名词 response 回应","audio":"assets/audio/ava/w/42-respond.mp3"},{"w":"non-profit","ipa":"/ˌnɑːnˈprɑːfɪt/","pos":"adj.","zh":"非营利的","ex":"He works for a non-profit group.","exZh":"他在一个非营利团体工作。","form":[["non-","不，非"],["profit","利润"]],"infl":"","note":"non- 不 + profit 利润 → 非营利的；profit 也可作名词「利润」；同前缀 nonsense 胡说","audio":"assets/audio/ava/w/43-non-profit.mp3"},{"w":"group","ipa":"/ɡruːp/","pos":"n.","zh":"团体，小组，群","ex":"They started a group to help others.","exZh":"他们成立了一个帮助别人的团体。","form":[["group","整体记忆（法语 groupe）"]],"infl":"","note":"a non-profit group 非营利团体；a group of 一组…；group 作主语时谓语随意义单复数","audio":"assets/audio/ava/w/44-group.mp3"}],"phrases":[{"p":"a protected area for wildlife","zh":"野生动物保护区","note":"注意介词 for：为野生动物设立的保护区","ex":"They visited a protected area for wildlife.","exZh":"他们参观了一处野生动物保护区。","audio":"assets/audio/ava/p/01-a-protected-area-for-wildlife.mp3"},{"p":"come across","zh":"偶然遇到，碰见","note":"across 是介词，后面直接接人 / 物；碰见人是 come across sb","ex":"I came across an old friend yesterday.","exZh":"我昨天偶然遇到一位老朋友。","audio":"assets/audio/ava/p/02-come-across.mp3"},{"p":"cut down","zh":"砍倒","note":"代词要放中间：cut it down；cut down on 还有「减少」的意思","ex":"They cut down the big tree.","exZh":"他们砍倒了那棵大树。","audio":"assets/audio/ava/p/03-cut-down.mp3"},{"p":"run away from","zh":"从…逃走","note":"run 的三态是 run–ran–run；from 后面接逃走的地方或人","ex":"The dog ran away from home.","exZh":"那条狗从家里跑了。","audio":"assets/audio/ava/p/04-run-away-from.mp3"},{"p":"make sb worried","zh":"使某人担心","note":"make + 人 + 形容词，worried 是形容词，不是动词","ex":"The news made her worried.","exZh":"这消息让她很担心。","audio":"assets/audio/ava/p/05-make-sb-worried.mp3"},{"p":"part of the solution","zh":"解决办法的一部分","note":"","ex":"Everyone can be part of the solution.","exZh":"每个人都可以成为解决办法的一部分。","audio":"assets/audio/ava/p/06-part-of-the-solution.mp3"},{"p":"the fight against sth","zh":"与…的斗争","note":"against 是介词，后面接名词或 doing","ex":"It is a fight against pollution.","exZh":"这是一场与污染的斗争。","audio":"assets/audio/ava/p/07-the-fight-against-sth.mp3"},{"p":"a piece of equipment","zh":"一件（警报）设备","note":"equipment 不可数，计量用 piece；同理 a piece of news 一条消息","ex":"He bought a piece of equipment for the lab.","exZh":"他为实验室买了一件设备。","audio":"assets/audio/ava/p/08-a-piece-of-equipment.mp3"},{"p":"pick up","zh":"接收到（声音）；捡起；接人","note":"本句是「（设备）接收到声音」；pick up 还有「捡起、顺路接人、学会」等义","ex":"The radio can pick up a weak signal.","exZh":"这台收音机能接收到微弱的信号。","audio":"assets/audio/ava/p/09-pick-up.mp3"},{"p":"as far as","zh":"远达，一直到","note":"as far as + 地点「远到…」；as far as I know 是「据我所知」","ex":"You can see the sea as far as the hill.","exZh":"一直到那座小山你都能看见海。","audio":"assets/audio/ava/p/10-as-far-as.mp3"},{"p":"send an alarm to sb","zh":"向某人发出警报","note":"send sth to sb 结构；alarm 是可数名词，这里用 a","ex":"The machine sends an alarm to the guards.","exZh":"这台机器向护林员发出警报。","audio":"assets/audio/ava/p/11-send-an-alarm-to-sb.mp3"},{"p":"come from","zh":"来自","note":"这里是现在分词短语作定语 / 状语，说明声音来自哪里","ex":"The sound is coming from the kitchen.","exZh":"声音来自厨房。","audio":"assets/audio/ava/p/12-come-from.mp3"},{"p":"set off","zh":"出发，动身","note":"set off for + 地方「出发去某地」；set off 还有「引爆」的意思","ex":"They set off for the forest early.","exZh":"他们一早就出发去森林了。","audio":"assets/audio/ava/p/13-set-off.mp3"},{"p":"in time","zh":"及时","note":"in time 及时（赶上）；on time 准时（按时间表），别混","ex":"We got to the station in time.","exZh":"我们及时赶到了车站。","audio":"assets/audio/ava/p/14-in-time.mp3"},{"p":"work well","zh":"效果很好，管用","note":"work 在这里是「起作用」，不是「工作」","ex":"The new plan worked well.","exZh":"新方案效果很好。","audio":"assets/audio/ava/p/15-work-well.mp3"},{"p":"all over the world","zh":"全世界","note":"all over 遍布；all over the world = around the world","ex":"People all over the world love music.","exZh":"全世界的人都爱音乐。","audio":"assets/audio/ava/p/16-all-over-the-world.mp3"},{"p":"a non-profit group","zh":"非营利组织","note":"","ex":"She works for a non-profit group.","exZh":"她在一个非营利组织工作。","audio":"assets/audio/ava/p/17-a-non-profit-group.mp3"}],"sets":[{"key":"ava","label":"女声 Ava","base":"assets/audio/ava/","durFull":95,"voiceLine":"全文/逐句 Ava Multilingual · 单词 Ava Multilingual · 短语 Ava Multilingual"}],"voiceDefault":"ava","readGap":0.05};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

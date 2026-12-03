@@ -35,10 +35,13 @@ d.phrases.forEach((p, i) => {
 });
 
 // 3. 生词 forms 是否真的出现（统计没找到的）
+// 五选五 / 七选五的句子都印在选项里，这些词也应该算“出现过”
 const fullText = d.paragraphs.join(' ');
+const optionText = (d.questions || []).map((q) => (q.options || []).map((o) => o.t).join(' ')).join(' ');
+const vocabText = fullText + ' ' + optionText;
 d.vocab.forEach((v, i) => {
   const forms = (d.forms && d.forms[v.w]) || [v.w];
-  const hit = forms.some((f) => new RegExp('\\b' + escRe(f) + '\\b', 'i').test(fullText));
+  const hit = forms.some((f) => new RegExp('\\b' + escRe(f) + '\\b', 'i').test(vocabText));
   if (!hit) problems.push(`生词 #${i} ${v.w} 的 forms ${JSON.stringify(forms)} 在原文里都没出现`);
   if (!v.ipa || !v.pos || !v.zh) problems.push(`生词 ${v.w} 缺 ipa/pos/zh`);
   if (!v.form || !v.form.length) problems.push(`生词 ${v.w} 缺 form 拆解`);
@@ -74,16 +77,16 @@ d.vocab.forEach((v) => {
   last = Math.max(last, pos);
 });
 
-// 5. 题目
-const letters = ['A', 'B', 'C', 'D'];
+// 5. 题目（四选一；五选五 / 七选五也走这里，选项按 A、B、C… 顺序排）
+const letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
 d.questions.forEach((q, i) => {
   if (!q.qZh) problems.push(`题目 ${i + 1} 缺 qZh`);
-  if (q.options.length !== 4) problems.push(`题目 ${i + 1} 选项数不是 4`);
+  if (q.options.length < 4 || q.options.length > 7) problems.push(`题目 ${i + 1} 选项数 ${q.options.length} 不是 4–7`);
   q.options.forEach((o, j) => {
     if (o.k !== letters[j]) problems.push(`题目 ${i + 1} 选项字母顺序错：${o.k}`);
     if (!o.tZh) problems.push(`题目 ${i + 1} 选项 ${o.k} 缺中文`);
   });
-  if (!letters.includes(q.answer)) problems.push(`题目 ${i + 1} answer 非法：${q.answer}`);
+  if (!letters.slice(0, q.options.length).includes(q.answer)) problems.push(`题目 ${i + 1} answer 非法：${q.answer}`);
   if (!q.evidence) problems.push(`题目 ${i + 1} 缺 evidence`);
   if (q.evidence) {
     q.evidence.split(' / ').forEach((e) => {
