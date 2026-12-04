@@ -108,8 +108,13 @@ async function synth(voice, text, file, rate) {
     const v = d.vocab[i];
     const n = String(i + 1).padStart(2, '0');
     const file = path.join(W, `${n}-${slug(v.w)}.mp3`);
+    // 个别单词单独处理：多语种音色（Ava Multilingual）读孤立的单词会按“外语”发音
+    // （2026-12-04：occasion 被读成法语），这时在数据里给该词写 voice: 'en-US-AvaNeural'
+    // 换成英文专用音色（同一个人 Ava），写 say 可覆盖朗读文本。
+    const wordVoice = v.voice || WORD_VOICE;
+    const wordText = clean(v.say || v.w).replace(/-/g, ' ');
     try {
-      total += await synth(WORD_VOICE, clean(v.w).replace(/-/g, ' '), file, WORD_RATE);
+      total += await synth(wordVoice, wordText, file, WORD_RATE);
       wdone += 1;
       process.stdout.write(`w${n} `);
     } catch (e) {

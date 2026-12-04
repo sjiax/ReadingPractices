@@ -43,10 +43,17 @@ if (skipped.length) console.warn('警告：以下音色套音频不全，已跳�
 
 const cur = sets[0];
 const AUD = path.join(webDir, baseOf(cur));
-const wordAudio = (i) => `${baseOf(cur)}w/${pad2(i + 1)}-${slug(d.vocab[i].w)}.mp3`;
-const phraseAudio = (i) => `${baseOf(cur)}p/${pad2(i + 1)}-${slug(d.phrases[i].p)}.mp3`;
-const sentAudio = (i) => `${baseOf(cur)}s/${pad2(i + 1)}.mp3`;
-const titleAudio = `${baseOf(cur)}title.mp3`;
+// 重录过音频要破缓存：数据里写 audioVersion（如 '2'），页面上所有音频 URL 带 ?v=…；
+// 文件系统检查/时长统计走不带参数的 *Path 版本，别拿带 ?v= 的字符串去 existsSync。
+const AUDIO_V = d.audioVersion ? '?v=' + encodeURIComponent(d.audioVersion) : '';
+const wordPath = (i) => `${baseOf(cur)}w/${pad2(i + 1)}-${slug(d.vocab[i].w)}.mp3`;
+const phrasePath = (i) => `${baseOf(cur)}p/${pad2(i + 1)}-${slug(d.phrases[i].p)}.mp3`;
+const sentPath = (i) => `${baseOf(cur)}s/${pad2(i + 1)}.mp3`;
+const titlePath = `${baseOf(cur)}title.mp3`;
+const wordAudio = (i) => wordPath(i) + AUDIO_V;
+const phraseAudio = (i) => phrasePath(i) + AUDIO_V;
+const sentAudio = (i) => sentPath(i) + AUDIO_V;
+const titleAudio = titlePath + AUDIO_V;
 
 function dur(file) {
   if (!fs.existsSync(file)) return 0;
@@ -313,7 +320,7 @@ H.push('<div class="txbar"><span class="txhint"><b>金色下划线</b> = 生词 
   + '<button class="printbtn" type="button" id="printText" title="只打印这一节的原文">打印原文</button>'
   + '<label class="switch"><input type="checkbox" id="txZh" checked> 显示生词注</label></div>');
 H.push('<div class="txtitle tx-flowp">');
-const titleReady = fs.existsSync(path.join(webDir, titleAudio));
+const titleReady = fs.existsSync(path.join(webDir, titlePath));
 H.push(`<h3><span class="titletext"${titleReady ? ` data-say="${titleAudio}"` : ''}>${annotateText(d.titleEn, null)}</span></h3>`);
 H.push(`<p>${esc(d.titleZh)}</p>`);
 H.push('</div>');

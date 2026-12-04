@@ -21,6 +21,8 @@ module.exports = {
     { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'Ava Multilingual', phrase: 'Ava Multilingual' },
     { key: 'sonia', label: '女声 Sonia（英式）', sent: 'Sonia（英式）', word: 'Sonia（英式）', phrase: 'Sonia（英式）' },
   ],
+  // 重录过单词音频（occasion），URL 加 ?v= 破 Cloudflare 缓存
+  audioVersion: '2',
 
   leadZh:
     '一篇「五选五」还原句子：说明文，讲怎样表达感激，五段各留一个空（41–45），从 A–E 五句里挑一句填进去。按你的要求，本页原文已经按答案补全——补进去的五句印成青色，整篇可以直接当完整课文连读、跟读。下面的题目留着做对照和自我检测（想练手就先盖住青色句子）。答案顺序是 C、E、D、B、A，原卷给的，每题都按原答案展开解析。全文 22 句、5 段；原卷没有给标题，本页标题是按内容自拟的。',
@@ -204,7 +206,8 @@ module.exports = {
       form: [['letter', '整体记忆（拉丁 littera「字母」）']],
       note: 'send a letter 寄信；write a letter to sb 给某人写信',
       ex: 'I wrote a letter to my friend.', exZh: '我给朋友写了封信。' },
-    { w: 'occasion', ipa: '/əˈkeɪʒn/', pos: 'n.', zh: '场合，时机', gloss: '场合',
+    // occasion 孤立朗读时 Ava Multilingual 会按法语读（2026-12-04 用户指出），单词音频改用英文专用 Ava
+    { w: 'occasion', ipa: '/əˈkeɪʒn/', pos: 'n.', zh: '场合，时机', gloss: '场合', voice: 'en-US-AvaNeural',
       form: [['oc-', '朝向（ob- 的变体）'], ['cas', '落下（同 case）'], ['-ion', '名词后缀']],
       note: 'on some occasions 在某些场合；on this occasion 这一次；occasional 偶尔的',
       ex: 'We wear new clothes on this occasion.', exZh: '这个场合我们穿新衣服。' },

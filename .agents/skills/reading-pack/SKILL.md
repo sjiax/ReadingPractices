@@ -190,4 +190,5 @@ node check-links.cjs        "<站点根>"      # 链接完整性
 - PowerShell 的 `Get-Content` / `Set-Content` 会把中文 UTF-8 弄成乱码——改文件只用 `edit` / `write` 工具。
 - `msedge-tts` 复用一条连接连续合成，会在第 4、5 个请求处断流：每个音频新建实例、失败重试、已存在跳过。
 - 无头 Chrome 截图：滚动后可能全白、JS 设的样式可能截不到——用 `--dump-dom` 验证 DOM 状态，别拿截图当唯一证据。**Chrome 158 实测 `--headless=new` 的 `--dump-dom` 和 `--screenshot` 都不出内容**：改用 `--headless`（旧无头）截图，或把结果画到页面上再截；无头窗口有约 500px 的最小宽度，量 390px 版式要用 iframe 套宽。
+- **多语种音色读孤立单词会误判语种**（Ava Multilingual 把 `occasion` 读成法语，2026-12 用户指出）：数据里给该词写 `voice: 'en-US-AvaNeural'`（同一个人 Ava，但英文专用），`build-audio-assets.cjs` 按词取 `v.voice`、文本取 `v.say || v.w`；重录后加 `audioVersion` 破缓存。整句有上下文，不用管。
 - 网慢时首次播放只响前半段：`<audio preload="none">` 下直接 `play()` 会在缓冲没好时开声；等 `canplaythrough`（见"视觉与交互"）再播即可。
