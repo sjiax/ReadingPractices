@@ -353,7 +353,7 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
 
   <footer>
     <span>共 ${items.length} 篇</span>
-    <span>朗读：英语篇用 Ava；安琪对话篇用 Ava + Andrew 双人声；古诗文篇用男声云健（正常语速）</span>
+    <span>朗读：英语篇默认 Ava（wenwen08 另有 Sonia 英式版）；安琪对话篇用 Ava + Andrew 双人声；古诗文篇用男声云健（正常语速）</span>
     <span>纯静态页面，无外部依赖</span>
     <span style="color:#7d8794">更新于 ${stamp()}</span>
   </footer>

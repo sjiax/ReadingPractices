@@ -1,5 +1,7 @@
 // 文文 · 第 08 篇（原 阅读8 · 五选五：表达感激）
-// 音色：全文 / 逐句 / 单词 / 短语全部 Ava Multilingual（女声）
+// 音色：两套并存（2026-12 用户要求「保留 Ava，再加一个 Sonia 英式版」）
+//   ava  ：全文 / 逐句 / 单词 / 短语全部 Ava Multilingual（女声，默认）
+//   sonia：全文 / 逐句 / 单词 / 短语全部 Sonia（女声 · 英式 en-GB-SoniaNeural）
 //
 // 这一篇是「五选五」还原句子：正文 5 段，每段留一个空（41–45），从 A–E 五句里各挑一句填进去。
 // 按用户要求（2026-12）：原文按答案补全，补进去的五句在数据里写 gap: 题号，页面用青色印出来，
@@ -17,6 +19,7 @@ module.exports = {
   source: '阅读8（五选五 · 答案 C E D B A）',
   audios: [
     { key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'Ava Multilingual', phrase: 'Ava Multilingual' },
+    { key: 'sonia', label: '女声 Sonia（英式）', sent: 'Sonia（英式）', word: 'Sonia（英式）', phrase: 'Sonia（英式）' },
   ],
 
   leadZh:

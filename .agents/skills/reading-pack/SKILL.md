@@ -29,7 +29,9 @@ whenToUse: 用户给出英语阅读短文/练习卷，要求翻译成中文、�
       p/01-xxx.mp3            #   逐短语音频
 ```
 
-**音色**：只做女声 **Ava 一套**，句子、单词、短语全部同一个音色。页面播放条的「音色」菜单保留，但只有「女声 Ava」一个选项。数据里仍用 `audios: [{ key, label, sent, word, phrase }]` 声明，`key` 就是 `assets/audio/` 下的子目录名；不写 `audios` 的老数据按单套处理（音频直接放 `assets/audio/` 下，菜单仍显示单套）。男声 `andrew/` 目录已删除，不再生成、不再保留。
+**音色**：默认只做女声 **Ava 一套**，句子、单词、短语全部同一个音色。页面播放条的「音色」菜单保留，但只有「女声 Ava」一个选项。数据里仍用 `audios: [{ key, label, sent, word, phrase }]` 声明，`key` 就是 `assets/audio/` 下的子目录名；不写 `audios` 的老数据按单套处理（音频直接放 `assets/audio/` 下，菜单仍显示单套）。男声 `andrew/` 目录已删除，不再生成、不再保留。
+
+**按用户要求可以给单篇加第二套人声**（`wenwen08` 2026-12-04 首例：保留 Ava，另生成「女声 Sonia · 英式」）：`audios` 里多写一条（`key: 'sonia'`，`label: '女声 Sonia（英式）'`，`sent`/`word`/`phrase` 写展示名），音频整组装进 `assets/audio/sonia/`。生成时 `build-tts.cjs` 的目录参数给 `<web>/assets/audio/sonia`，`build-audio-assets.cjs` 第 8 个参数给 `sonia`；`build-html` 只登记整套齐全的套，`app.js` 在有两套以上时才启用切换（默认仍排 `ava` 第一、并优先用它）。**第二套一律用新目录**，别覆盖 `ava/` 同名文件（缓存）。
 
 共享的好处：改一次版式/交互，三篇同时生效，站点里不再有三份 `app.js` 各自漂移。代价是页面必须正好在站点根下一层（`../assets/` 才成立），与"篇目必须是一层目录"的约定一致；**拷到 U 盘/手机时要连站点根一起拷**（或整站拷），只拷单篇目录会丢样式和交互。
 
@@ -121,7 +123,7 @@ node check-links.cjs        "<站点根>"      # 链接完整性
 - **单篇语速覆盖**：数据里写 `rate: { sent, word, phrase }`（如全篇 `-26%`）即可，`build-tts` / `build-audio-assets` 依次取「命令行参数 → 数据里的 rate → 默认 -6% / -8%」。放慢幅度大时句子、单词、短语一起放慢，否则句间听感不统一。
 - **语速对比样音**：`tools/make-rate-compare.cjs <data.cjs> <段落号> <输出目录> [-6% -14% ...]` 一次生成多档语速的同一段音频并附对比页，给学生/家长挑语速时用。
 - **只做一套 Ava**：数据里 `audios` 只登记 `{ key: 'ava', label: '女声 Ava', sent: 'Ava Multilingual', word: 'Ava Multilingual', phrase: 'Ava Multilingual' }`；页脚和播放条都显示这一个女声。
-- 头部「音色」菜单**保留**，但只有「女声 Ava」一个选项；没有男声或其他音色。`andrew/` 目录已删除。
+- 头部「音色」菜单**保留**，但只有「女声 Ava」一个选项；没有男声或其他音色。`andrew/` 目录已删除。（按用户要求另加第二套的篇目见上文「加第二套人声」。）
 - 生成命令（句子/单词/短语同一个 Ava）：
 
   ```powershell
@@ -141,7 +143,7 @@ node check-links.cjs        "<站点根>"      # 链接完整性
 5. `build-catalog` 输出篇数要与目录实际篇数一致；点开首页卡片能进到对应篇目，篇目顶部 `← 所有篇目` 能回到首页（本地按 `file://` 与大屏都要试）。
 5.1 **原文自检（连续段落版）**：`#text .tx-para` 是段落、`.sent` 数等于句数，`#text .zh` 为 0（没有整句译文）；`.gl/.pnh` 的注不互相压、不压到上一行文字（用脚本量 `getBoundingClientRect` 交叉）；双击 `.sent` 后 class 含 `playing`、底色为粉，触发 `ended` 后移除；划词选英文时注不会被选进去。
 5.2 **打印自检**：点「打印原文」或给 `body` 加 `print-text` 后 `Page.printToPDF`，检查页数、标题、注齐全，正文/注没有底色只有下划线，页首没有注被裁掉；打印 A4 宽度比屏幕窄，换行更多的篇目要重新量注是否重叠。
-5.3 **音色**：所有篇 `audios` 只有 `ava` 一套；头部「音色」菜单保留，但只有「女声 Ava」一个选项，没有男声；`andrew/` 目录已删除。
+5.3 **音色**：默认所有篇 `audios` 只有 `ava` 一套，头部「音色」菜单只有「女声 Ava」，没有男声；`andrew/` 目录已删除。按用户要求单篇另加第二套时（如 `wenwen08` 的 `sonia`），确认两套都齐全、默认仍是 Ava、切换后句子/单词/短语/页脚都跟着换。
 5.4 **自动朗读**：点「▶ 自动朗读」先播标题 `title.mp3`，再播 `s/01.mp3`；空格暂停/继续；一句播完约 0.05s 后自动接下一句；←/→ 与「上一句/下一句」在标题和句子间切换、边界禁用；点生词/其他播放键退出；最后一句播完按钮回到「▶ 自动朗读」。
 6. 无头 Chrome 截图看首屏、生词表与题目（注意事项见 `references/troubleshooting.md`）：
    ```powershell
@@ -187,5 +189,5 @@ node check-links.cjs        "<站点根>"      # 链接完整性
 
 - PowerShell 的 `Get-Content` / `Set-Content` 会把中文 UTF-8 弄成乱码——改文件只用 `edit` / `write` 工具。
 - `msedge-tts` 复用一条连接连续合成，会在第 4、5 个请求处断流：每个音频新建实例、失败重试、已存在跳过。
-- 无头 Chrome 截图：滚动后可能全白、JS 设的样式可能截不到——用 `--dump-dom` 验证 DOM 状态，别拿截图当唯一证据。
+- 无头 Chrome 截图：滚动后可能全白、JS 设的样式可能截不到——用 `--dump-dom` 验证 DOM 状态，别拿截图当唯一证据。**Chrome 158 实测 `--headless=new` 的 `--dump-dom` 和 `--screenshot` 都不出内容**：改用 `--headless`（旧无头）截图，或把结果画到页面上再截；无头窗口有约 500px 的最小宽度，量 390px 版式要用 iframe 套宽。
 - 网慢时首次播放只响前半段：`<audio preload="none">` 下直接 `play()` 会在缓冲没好时开声；等 `canplaythrough`（见"视觉与交互"）再播即可。
