@@ -210,11 +210,18 @@ footer .build::before { content: "· "; }
   font-family: var(--f-ui);
 }
 
-.pn-toggle {
+.pn-rail {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+}
+
+.pn-btn {
   display: flex;
   align-items: center;
-  gap: 5px;
-  padding: 12px 9px 12px 11px;
+  gap: 6px;
+  padding: 11px 9px 11px 12px;
   border: 1px solid var(--line);
   border-right: 0;
   border-radius: 11px 0 0 11px;
@@ -226,11 +233,17 @@ footer .build::before { content: "· "; }
   cursor: pointer;
   box-shadow: -3px 2px 12px rgba(20, 38, 58, .1);
   touch-action: manipulation;
+  text-decoration: none;
+  white-space: nowrap;
 }
 
-.pn-toggle:hover { background: var(--navy-soft); }
+.pn-btn:hover { background: var(--navy-soft); }
+
+.pn-ico { font-size: 16px; line-height: 1; }
 
 .pn-bars { font-size: 16px; line-height: 1; letter-spacing: -.06em; }
+
+.pn-menu { position: relative; }
 
 .pn-list {
   position: absolute;
@@ -261,24 +274,6 @@ footer .build::before { content: "· "; }
 
 .pn-list a:hover { background: var(--navy-soft); color: var(--navy); }
 .pn-list a.on { background: var(--navy-soft); color: var(--navy); font-weight: 700; }
-
-.pn-list .pn-edge-top { border-bottom: 1px solid var(--line); margin-bottom: 5px; padding-bottom: 5px; }
-.pn-list .pn-edge-bottom { border-top: 1px solid var(--line); margin-top: 5px; padding-top: 5px; }
-.pn-list .pn-back { color: var(--navy); font-weight: 600; }
-.pn-list .pn-top {
-  display: block;
-  width: 100%;
-  padding: 9px 15px;
-  border: 0;
-  background: none;
-  color: var(--navy);
-  font: inherit;
-  font-size: 14.5px;
-  text-align: left;
-  white-space: nowrap;
-  cursor: pointer;
-}
-.pn-list .pn-top:hover { background: var(--navy-soft); }
 
 /* 锚点跳转时给吸顶播放条留位置（宽??zoom 下同比例放大，配??scrollIntoView 用） */
 section { scroll-margin-top: 112px; }
@@ -1256,9 +1251,9 @@ footer {
 @media (max-width: 620px) {
   body { padding: 0 14px 60px; font-size: 19px; }
   header.top { padding: 30px 0 18px; }
-  .pn-toggle { padding: 10px 7px 10px 9px; font-size: 13px; }
+  .pn-btn { padding: 10px 7px 10px 9px; font-size: 13px; }
   .pn-list { min-width: 124px; }
-  .pn-list a, .pn-list .pn-top { padding: 8px 12px; font-size: 14px; }
+  .pn-list a { padding: 8px 12px; font-size: 14px; }
   section { scroll-margin-top: 96px; }
   .s { grid-template-columns: 30px 1fr auto; column-gap: 8px; padding-right: 4px; }
   .s .play { width: 30px; height: 30px; }

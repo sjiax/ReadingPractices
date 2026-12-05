@@ -11,6 +11,9 @@ if (!dataPath || !webDir) {
 }
 const d = require(path.resolve(dataPath));
 
+// 返回目录页时落到对应的 Tab（首页用 #wenwen / #anqi / #guwen 深链切换）
+const homeTab = d.student === 'anqi' ? 'anqi' : 'wenwen';
+
 // ---------- 音色套 ----------
 // audios: [{ key, label, sent, word, phrase }]，每套音频放 assets/audio/<key>/{full,words,s,w,p}。
 // 没写 audios 的旧数据按单套处理（音频直接放 assets/audio/ 下，页面不显示切换器）。
@@ -246,7 +249,7 @@ H.push('<link rel="stylesheet" href="../assets/style.css">');
 H.push('</head>');
 H.push('<body>');
 H.push('<div class="wrap">');
-H.push('<a class="back" href="../index.html">← 所有篇目</a>');
+H.push(`<a class="back" href="../index.html#${homeTab}">← 所有篇目</a>`);
 
 // 头部
 H.push('<header class="top">');
@@ -270,16 +273,20 @@ H.push('</p>');
 H.push(`<p class="lead">${esc(d.leadZh)}</p>`);
 H.push('</header>');
 
-// 右侧悬浮站内导航（默认收起；顶部回所有篇目、中间五个区块、底部返回顶部）
+// 右侧悬浮导航：三个同级按钮（所有篇目 / 目录 / 返回顶部），目录展开站内锚点列表
 H.push('<nav class="pagenav" id="pagenav" aria-label="本页导航">');
-H.push('<button class="pn-toggle" type="button" aria-expanded="false" aria-controls="pn-list">'
+H.push('<div class="pn-rail">');
+H.push(`<a class="pn-btn pn-home" href="../index.html#${homeTab}" title="返回所有篇目"><span class="pn-ico" aria-hidden="true">←</span>所有篇目</a>`);
+H.push('<div class="pn-menu">');
+H.push('<button class="pn-btn pn-toggle" type="button" aria-expanded="false" aria-controls="pn-list">'
   + '<span class="pn-bars" aria-hidden="true">≡</span>目录</button>');
 H.push('<ul class="pn-list" id="pn-list">');
-H.push('<li class="pn-edge pn-edge-top"><a class="pn-back" href="../index.html">← 所有篇目</a></li>');
 [['text', '原文'], ['quiz', '阅读理解题'], ['read', '逐句对照'], ['words', '重点生词'], ['how', '学习顺序']]
   .forEach(([id, label]) => H.push(`<li><a href="#${id}" data-sec="${id}">${label}</a></li>`));
-H.push('<li class="pn-edge pn-edge-bottom"><button class="pn-top" id="pnTop" type="button">↑ 返回顶部</button></li>');
 H.push('</ul>');
+H.push('</div>');
+H.push('<button class="pn-btn pn-top" id="pnTop" type="button" title="返回顶部"><span class="pn-ico" aria-hidden="true">↑</span>返回顶部</button>');
+H.push('</div>');
 H.push('</nav>');
 
 // 播放条

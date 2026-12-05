@@ -83,7 +83,7 @@ H.push('<link rel="stylesheet" href="../assets/style.css">');
 H.push('</head>');
 H.push('<body class="gwpage">');
 H.push('<div class="wrap">');
-H.push('<a class="back" href="../index.html">← 所有篇目</a>');
+H.push('<a class="back" href="../index.html#guwen">← 所有篇目</a>');
 
 H.push('<header class="top">');
 H.push(`<p class="kicker">古诗文 · ${esc(d.gradeZh || '八年级')} · ${esc(d.unitLabel || '')} · ${esc(d.book || '')} ${esc(d.chapter || '')}</p>`);
@@ -99,12 +99,16 @@ H.push(`<p class="lead">${esc(d.lead || '')}</p>`);
 H.push('</header>');
 
 H.push('<nav class="pagenav" id="pagenav" aria-label="本页导航">');
-H.push('<button class="pn-toggle" type="button" aria-expanded="false" aria-controls="pn-list"><span class="pn-bars" aria-hidden="true">≡</span>目录</button>');
+H.push('<div class="pn-rail">');
+H.push('<a class="pn-btn pn-home" href="../index.html#guwen" title="返回所有篇目"><span class="pn-ico" aria-hidden="true">←</span>所有篇目</a>');
+H.push('<div class="pn-menu">');
+H.push('<button class="pn-btn pn-toggle" type="button" aria-expanded="false" aria-controls="pn-list"><span class="pn-bars" aria-hidden="true">≡</span>目录</button>');
 H.push('<ul class="pn-list" id="pn-list">');
-H.push('<li class="pn-edge pn-edge-top"><a class="pn-back" href="../index.html">← 所有篇目</a></li>');
 H.push('<li><a href="#text" data-sec="text">原文解析</a></li>');
-H.push('<li class="pn-edge pn-edge-bottom"><button class="pn-top" id="pnTop" type="button">↑ 返回顶部</button></li>');
 H.push('</ul>');
+H.push('</div>');
+H.push('<button class="pn-btn pn-top" id="pnTop" type="button" title="返回顶部"><span class="pn-ico" aria-hidden="true">↑</span>返回顶部</button>');
+H.push('</div>');
 H.push('</nav>');
 
 H.push('<div class="bar">');

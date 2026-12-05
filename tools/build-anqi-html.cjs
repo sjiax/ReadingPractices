@@ -224,7 +224,7 @@ H.push('<link rel="stylesheet" href="../assets/anqi.css">');
 H.push('</head>');
 H.push('<body class="anqi-page">');
 H.push('<div class="wrap">');
-H.push('<a class="back" href="../index.html">← 所有篇目</a>');
+H.push('<a class="back" href="../index.html#anqi">← 所有篇目</a>');
 
 // 页头
 H.push('<header class="top">');
@@ -253,14 +253,18 @@ if (d.mode === 'dialogue') {
 }
 H.push('</header>');
 
-// 右侧站内导航（只有一个区块）
+// 右侧悬浮导航：三个同级按钮（所有篇目 / 目录 / 返回顶部），目录展开站内锚点列表
 H.push('<nav class="pagenav" id="pagenav" aria-label="本页导航">');
-H.push('<button class="pn-toggle" type="button" aria-expanded="false" aria-controls="pn-list"><span class="pn-bars" aria-hidden="true">≡</span>目录</button>');
+H.push('<div class="pn-rail">');
+H.push('<a class="pn-btn pn-home" href="../index.html#anqi" title="返回所有篇目"><span class="pn-ico" aria-hidden="true">←</span>所有篇目</a>');
+H.push('<div class="pn-menu">');
+H.push('<button class="pn-btn pn-toggle" type="button" aria-expanded="false" aria-controls="pn-list"><span class="pn-bars" aria-hidden="true">≡</span>目录</button>');
 H.push('<ul class="pn-list" id="pn-list">');
-H.push('<li class="pn-edge pn-edge-top"><a class="pn-back" href="../index.html">← 所有篇目</a></li>');
 H.push('<li><a href="#text" data-sec="text">原文注释</a></li>');
-H.push('<li class="pn-edge pn-edge-bottom"><button class="pn-top" id="pnTop" type="button">↑ 返回顶部</button></li>');
 H.push('</ul>');
+H.push('</div>');
+H.push('<button class="pn-btn pn-top" id="pnTop" type="button" title="返回顶部"><span class="pn-ico" aria-hidden="true">↑</span>返回顶部</button>');
+H.push('</div>');
 H.push('</nav>');
 
 // 播放条
