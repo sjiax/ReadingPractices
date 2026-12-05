@@ -128,7 +128,7 @@ audios: [{ key: 'yunjian', label: '男声 云健',
 - `key` 决定音频目录名；换音色要换 key（或清空 `assets/audio/`），否则旧音频会被跳过。
 - `pitch` 可选（云健不需要）；Edge 没有原生的中年女声，女声方案是用 `-12%`～`-20%` 降调模拟。
 - 语速用 `0%`（正常）；如果用户要更慢再给负值。
-- 想比较音色：`node make-voice-test.cjs` 生成 `tools/shots/voice-test/index.html`。
+- 想比较音色：`node D:\_文文安琪\文文\_试听\make-voice-test.cjs` 生成 `D:\_文文安琪\文文\_试听\voice-test\index.html`。
 
 ## 构建时校验（不通过直接退出）
 

@@ -55,7 +55,7 @@ node "$skill\scripts\install-style.cjs" "<站点根>"   # 把 guwen.css 追加�
   - 古今异义：`池，护城河。`（只读古义，不读今义）
   - 通假字：`畔，通假字，畔通叛，背叛。`
   - 词类活用：`箕畚，名词作状语，用箕畚装。`（**音频里不念“词类活用”这几个字**，只念活用类型）
-- **音色** `audios[]`：默认 `{ key: 'yunjian', label: '男声 云健', voice: 'zh-CN-YunjianNeural', rate: '0%' }`（正常语速，实测比 -12% 更合适）。要换音色先用 `make-voice-test.cjs` 出一页对比给用户听。
+- **音色** `audios[]`：默认 `{ key: 'yunjian', label: '男声 云健', voice: 'zh-CN-YunjianNeural', rate: '0%' }`（正常语速，实测比 -12% 更合适）。要换音色先用 `D:\_文文安琪\文文\_试听\make-voice-test.cjs` 出一页对比给用户听。
 
 ## 步骤 2 · 先出朗读脚本给用户审（**必做**）
 
