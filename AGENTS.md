@@ -45,7 +45,7 @@ Practices/                     # 仓库根 + 站点根
 
 **目录首页**（`Practices/index.html`）只做导航：**三个 Tab**——「文文 · 中职三年级」「安琪 · 八年级」「古诗文 · 八年级」，**默认显示文文**；每个 Tab 里是一行一张卡片（序号、中文名、英文标题、统计标签、「开始学习 →」），课本篇目的卡片前面带「Unit 6 · Section B 1b」这样的单元标签，右上「排序」可切换**按单元**（默认，无单元的后置）/ **按编号**，Tab 上标本篇数，切换用内联 JS（支持 `#wenwen` / `#anqi` / `#guwen` 深链）。首页**不放**原文和题目。
 
-卡片右侧还有一个圆形「＋」：点一下把这篇加入「循环播放」列表（按点击先后排序，序号显示在按钮上），底部出现播放条（上一首 / 播放暂停 / 下一首 / 清空），一篇播完自动接下一篇、循环播放，不显示原文，适合手机上听。**古诗文篇播整篇 mp3**：`assets/audio/yunjian/single.mp3` 是把「标题 → 每句原句 → 该句词条 → 译文」拼成一整段文本**一次合成**的完整讲解（不是拼接每句的小 mp3），卡片上的「⬇ 音频」直接下载它；英文篇播整篇朗读——旧版在 `assets/audio/ava/full.mp3`，安琪 03 起在 `assets/audio/full.mp3`。列表和当前篇序存在 `localStorage`（`rp.playlist.v1`），刷新后自动恢复。
+卡片右侧还有一个圆形「＋」：点一下把这篇加入「循环播放」列表（按点击先后排序，序号显示在按钮上），底部出现播放条（上一首 / 播放暂停 / 下一首 / 清空），一篇播完自动接下一篇、循环播放，不显示原文，适合手机上听。**古诗文篇播整篇 mp3**：`assets/audio/yunjian/single.mp3` 是把「标题 → 每句原句 → 该句词条 → 译文」这些**小段 mp3 按顺序拼接**的完整讲解（原文是男声、词条与译文是女声，所以一篇里两个声音，见 §4 古诗文音色），卡片上的「⬇ 音频」直接下载它；英文篇播整篇朗读——旧版在 `assets/audio/ava/full.mp3`，安琪 03 起在 `assets/audio/full.mp3`。列表和当前篇序存在 `localStorage`（`rp.playlist.v1`），刷新后自动恢复。
 
 **文文篇 / 安琪 01–02**（旧版五板块，`reading-pack`）：
 
@@ -128,6 +128,7 @@ node check-links.cjs      ".."
 - **旧版也可按用户要求加第二套人声（2026-12-04 起，`wenwen08` 首例）**：数据里 `audios` 写多条（如 `{ key: 'sonia', label: '女声 Sonia（英式）', sent/word/phrase: 'Sonia（英式）' }`），音频各自放 `assets/audio/<key>/{title,full}.mp3 + s/w/p`，默认仍是 `ava`（`defaultVoice` 不写就是 ava）。生成时 `build-audio-assets.cjs` 的第 8 个参数就是套目录名（`sonia`），`build-tts.cjs` 的目录参数给 `<web>/assets/audio/sonia`；`build-html` 只登记整套齐全的套，`app.js` 在有多套时才启用「音色」切换（存 `localStorage.rp.voice`），句子 `data-say`、生词/短语卡、播放条时长、页脚说明都会跟着换。新增的第二套一律换目录（`sonia/` 这种新路径），不要覆盖 `ava/` 的同名文件，省得踩缓存。
 - **安琪 03 起（默认 -18%）**：句子、单词、短语默认全部 `-18%`；**按用户指定可单篇覆盖**（如 anqi03 在 2026-12 按要求改为 `-6%`）。音频平铺在 `assets/audio/{title,full}.mp3 + s/w/p`。独白篇默认全用 Ava；**情景对话默认 Ava（女声 Host）+ Andrew（男声 Dr Lu）**，同一篇内按 `lines[].voice` 分配，`full.mp3` 是标题 + 各句 mp3 的顺序拼接。**音色也可按用户指定单篇覆盖**：改数据里的 `voices.female/male`，单词/短语跟随 `female`（anqi03 在 2026-12 改为 Sonia / Ryan 英式）。不要因为旧约定“只有 Ava”而把对话读成单声。
 - **重录音频后必须破缓存**：在数据里加/改 `audioVersion`（如 `audioVersion: '6pct'`），`build-anqi-html`、`build-html`（旧版）和 `build-catalog` 会自动给音频 URL 加 `?v=…`；只换 mp3 文件而 URL 不变时，Cloudflare 可能继续返回旧音频。
+- **古诗文篇（2026-12-13 起）两套音色**：**原文**（`title.mp3`、`full.mp3`、`s/NN.mp3`、`single.mp3` 里的原句段）用**男声 云健** `zh-CN-YunjianNeural`；**词条解析 `c/` 和译文 `z/`** 用**女声 晓晓** `zh-CN-XiaoxiaoNeural`，均正常语速 `0%`。数据里 `audios[0]` 写原文音色，新增的 `audios[0].explain` 写讲解音色；音频分别落在 `assets/audio/yunjian/`（title/full/single/s）和 `assets/audio/xiaoxiao/`（z/c）。`single.mp3` 不再“一次合成”，而是把小段按 `title →（s → c… → z）` **顺序拼接**（同格式 MP3 帧相接），所以整篇讲解里男声原文、女声讲解交替。重录后改数据里的 `audioVersion`（现在是 `xiaoxiao1`），`build-guwen` 会给所有音频 URL 加 `?v=…` 破缓存。
 - **孤立单词可能被多语种音色按外语读**（2026-12-04 用户指出 `occasion` 听成像法语）：`Ava Multilingual` 只看一个词的拼写会误判语种。数据里给该词写 `voice: 'en-US-AvaNeural'`（还是 Ava 本人，但英文专用、不会切成法语），`build-audio-assets.cjs` 会用它单独合成这个词（也可用 `say` 覆盖朗读文本）；重录后记得加/改 `audioVersion` 破缓存。整句/整段有上下文，不用处理。
 
 ## 5. 内容约定

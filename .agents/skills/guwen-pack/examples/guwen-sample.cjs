@@ -1,5 +1,5 @@
 // 古诗文朗读 · 第 01 篇（统编版八年级上册 第六单元）
-// 音色：晓晓（zh-CN-XiaoxiaoNeural）低沉化（pitch -12%）；古今异义只读古义，通假/活用带类型。
+// 音色：原文 男声 云健（正常语速）；词条解析与译文 女声 晓晓。古今异义只读古义，通假/活用带类型。
 module.exports = {
   "kind": "guwen",
   "no": 1,
@@ -16,13 +16,19 @@ module.exports = {
   "source": "统编版八年级上册 第六单元 第23课",
   "audios": [
     {
-      "key": "xiaoxiao",
-      "label": "女声 晓晓·低沉",
-      "voice": "zh-CN-XiaoxiaoNeural",
-      "rate": "-12%",
-      "pitch": "-12%"
+      "key": "yunjian",
+      "label": "男声 云健",
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "0%",
+      "explain": {
+        "key": "xiaoxiao",
+        "label": "女声 晓晓",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "rate": "0%"
+      }
     }
   ],
+  "audioVersion": "xiaoxiao1",
   "lead": "孟子用攻城、守城两个例子说明“天时不如地利，地利不如人和”，最后落到“得道者多助，失道寡助”。4 段 9 句，句子短、多对举，适合跟读。",
   "paragraphs": [
     "天时不如地利，地利不如人和。",

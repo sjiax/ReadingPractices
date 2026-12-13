@@ -1,5 +1,5 @@
 // 古诗文朗读 · 第 23 篇 · 如梦令（常记溪亭日暮）
-// 音色：男声 云健（正常语速）；古今异义只读古义，通假/活用/词义带类型。
+// 音色：原文 男声 云健；词条解析与译文 女声 晓晓（均正常语速）。古今异义只读古义，通假/活用/词义带类型。
 module.exports = {
   "kind": "guwen",
   "no": 23,
@@ -19,9 +19,16 @@ module.exports = {
       "key": "yunjian",
       "label": "男声 云健",
       "voice": "zh-CN-YunjianNeural",
-      "rate": "0%"
+      "rate": "0%",
+      "explain": {
+        "key": "xiaoxiao",
+        "label": "女声 晓晓",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "rate": "0%"
+      }
     }
   ],
+  "audioVersion": "xiaoxiao1",
   "lead": "李清照早年小令。溪亭日暮、沉醉忘归、误入藕花深处，争渡惊起鸥鹭，画面轻快活泼。",
   "paragraphs": [
     "常记溪亭日暮，沉醉不知归路。兴尽晚回舟，误入藕花深处。争渡，争渡，惊起一滩鸥鹭。"

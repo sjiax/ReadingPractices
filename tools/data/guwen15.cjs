@@ -1,5 +1,5 @@
 // 古诗文朗读 · 第 15 篇 · 饮酒（其五）
-// 音色：男声 云健（正常语速）；古今异义只读古义，通假/活用/词义带类型。
+// 音色：原文 男声 云健；词条解析与译文 女声 晓晓（均正常语速）。古今异义只读古义，通假/活用/词义带类型。
 module.exports = {
   "kind": "guwen",
   "no": 15,
@@ -19,9 +19,16 @@ module.exports = {
       "key": "yunjian",
       "label": "男声 云健",
       "voice": "zh-CN-YunjianNeural",
-      "rate": "0%"
+      "rate": "0%",
+      "explain": {
+        "key": "xiaoxiao",
+        "label": "女声 晓晓",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "rate": "0%"
+      }
     }
   ],
+  "audioVersion": "xiaoxiao1",
   "lead": "陶渊明归隐后的名作。“结庐在人境，而无车马喧”写心远自偏，“采菊东篱下，悠然见南山”是千古名句，末句“欲辨已忘言”点出真意难言。",
   "paragraphs": [
     "结庐在人境，而无车马喧。问君何能尔？心远地自偏。采菊东篱下，悠然见南山。山气日夕佳，飞鸟相与还。此中有真意，欲辨已忘言。"

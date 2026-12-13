@@ -18,12 +18,20 @@ const esc = (s) => String(s == null ? '' : s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const pad2 = (n) => String(n).padStart(2, '0');
 
-const SET = (d.audios && d.audios[0] && d.audios[0].key) || 'xiaoxiao';
-const VOICE_LABEL = (d.audios && d.audios[0] && d.audios[0].label) || '女声 晓晓';
+// 两套音色：原文（男声 云健）+ 讲解（女声 晓晓，读词条和译文）
+const SET0 = (d.audios && d.audios[0]) || {};
+const EXPL = SET0.explain || {};
+const SET = SET0.key || 'yunjian';
+const EXPL_SET = EXPL.key || 'xiaoxiao';
+const VOICE_LABEL = SET0.label || '男声 云健';
+const EXPL_LABEL = EXPL.label || '女声 晓晓';
+// 重录音频后改数据里的 audioVersion，给所有音频 URL 加 ?v=… 破缓存
+const VER = d.audioVersion ? '?v=' + encodeURIComponent(d.audioVersion) : '';
 const A = 'assets/audio/' + SET + '/';
-const sAudio = (i) => A + 's/' + pad2(i + 1) + '.mp3';
-const zAudio = (i) => A + 'z/' + pad2(i + 1) + '.mp3';
-const cAudio = (i, k) => A + 'c/' + pad2(i + 1) + '-' + (k + 1) + '.mp3';
+const E = 'assets/audio/' + EXPL_SET + '/';
+const sAudio = (i) => A + 's/' + pad2(i + 1) + '.mp3' + VER;
+const zAudio = (i) => E + 'z/' + pad2(i + 1) + '.mp3' + VER;
+const cAudio = (i, k) => E + 'c/' + pad2(i + 1) + '-' + (k + 1) + '.mp3' + VER;
 
 // ---------- 校验 ----------
 const norm = (s) => String(s).replace(/\s+/g, '');
@@ -83,7 +91,7 @@ H.push('<link rel="stylesheet" href="../assets/style.css">');
 H.push('</head>');
 H.push('<body class="gwpage">');
 H.push('<div class="wrap">');
-H.push('<a class="back" href="../index.html">← 所有篇目</a>');
+H.push('<a class="back" href="../index.html#guwen">← 所有篇目</a>');
 
 H.push('<header class="top">');
 H.push(`<p class="kicker">古诗文 · ${esc(d.gradeZh || '八年级')} · ${esc(d.unitLabel || '')} · ${esc(d.book || '')} ${esc(d.chapter || '')}</p>`);
@@ -93,18 +101,22 @@ H.push('<p class="chips">');
 H.push(`<span class="chip">${d.paragraphs.length} 段 · ${d.lines.length} 句</span>`);
 H.push(`<span class="chip">${d.notes.length} 条词注</span>`);
 H.push(`<span class="chip">原文 ${totalChars} 字</span>`);
-H.push(`<span class="chip">朗读 ${esc(VOICE_LABEL)}</span>`);
+H.push(`<span class="chip">朗读 原文 ${esc(VOICE_LABEL)} · 讲解 ${esc(EXPL_LABEL)}</span>`);
 H.push('</p>');
 H.push(`<p class="lead">${esc(d.lead || '')}</p>`);
 H.push('</header>');
 
 H.push('<nav class="pagenav" id="pagenav" aria-label="本页导航">');
-H.push('<button class="pn-toggle" type="button" aria-expanded="false" aria-controls="pn-list"><span class="pn-bars" aria-hidden="true">≡</span>目录</button>');
+H.push('<div class="pn-rail">');
+H.push('<a class="pn-btn pn-home" href="../index.html#guwen" title="返回所有篇目"><span class="pn-ico" aria-hidden="true">←</span>所有篇目</a>');
+H.push('<div class="pn-menu">');
+H.push('<button class="pn-btn pn-toggle" type="button" aria-expanded="false" aria-controls="pn-list"><span class="pn-bars" aria-hidden="true">≡</span>目录</button>');
 H.push('<ul class="pn-list" id="pn-list">');
-H.push('<li class="pn-edge pn-edge-top"><a class="pn-back" href="../index.html">← 所有篇目</a></li>');
 H.push('<li><a href="#text" data-sec="text">原文解析</a></li>');
-H.push('<li class="pn-edge pn-edge-bottom"><button class="pn-top" id="pnTop" type="button">↑ 返回顶部</button></li>');
 H.push('</ul>');
+H.push('</div>');
+H.push('<button class="pn-btn pn-top" id="pnTop" type="button" title="返回顶部"><span class="pn-ico" aria-hidden="true">↑</span>返回顶部</button>');
+H.push('</div>');
 H.push('</nav>');
 
 H.push('<div class="bar">');
@@ -138,7 +150,7 @@ H.push('<div class="txbar">'
   + '<span class="txhint">' + legend.join(' · ') + '</span>'
   + '<button class="printbtn" type="button" id="printText" title="只打印这一节">打印原文</button>'
   + '</div>');
-H.push(`<div class="txtitle"><h3><span class="titletext" data-say="${A}title.mp3">${esc(d.title)}</span></h3><p>［${esc(d.dynasty)}］${esc(d.author)}</p></div>`);
+H.push(`<div class="txtitle"><h3><span class="titletext" data-say="${A}title.mp3${VER}">${esc(d.title)}</span></h3><p>［${esc(d.dynasty)}］${esc(d.author)}</p></div>`);
 H.push('<div class="tx tx-flowp gw" id="gw">');
 d.lines.forEach((l, li) => {
   const cls = 'gw-line' + (notesOf(li).length ? ' has-note' : '');
@@ -152,7 +164,7 @@ H.push('</section>');
 
 H.push('<footer>');
 H.push(`<span>原文来源：${esc(d.source)}</span>`);
-H.push(`<span>朗读：${esc(VOICE_LABEL)}</span>`);
+H.push(`<span>朗读：原文 ${esc(VOICE_LABEL)}（正常语速），词条与译文 ${esc(EXPL_LABEL)}</span>`);
 H.push('<span>本页可直接打印 / 存为 PDF</span>');
 H.push(`<span class="build">更新于 ${new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 16).replace('T', ' ')}</span>`);
 H.push('</footer>');
@@ -188,12 +200,12 @@ fs.writeFileSync(path.join(webDir, 'index.html'), H.join('\n'), 'utf8');
 // 目录首页用的元数据
 // clips：目录页“循环播放”的完整顺序——标题 → 每句（原句 → 该句词条… → 译文）
 const dirName = path.basename(path.resolve(webDir));
-const clipPrefix = './' + encodeURIComponent(dirName) + '/' + A;
-const clips = [clipPrefix + 'title.mp3'];
+const clipDir = './' + encodeURIComponent(dirName) + '/';
+const clips = [clipDir + A + 'title.mp3' + VER];
 d.lines.forEach((l, li) => {
-  clips.push(clipPrefix + 's/' + pad2(li + 1) + '.mp3');
-  notesOf(li).forEach((x, k) => clips.push(clipPrefix + 'c/' + pad2(li + 1) + '-' + (k + 1) + '.mp3'));
-  clips.push(clipPrefix + 'z/' + pad2(li + 1) + '.mp3');
+  clips.push(clipDir + sAudio(li));
+  notesOf(li).forEach((x, k) => clips.push(clipDir + cAudio(li, k)));
+  clips.push(clipDir + zAudio(li));
 });
 
 const meta = {
@@ -204,12 +216,16 @@ const meta = {
   student: d.student || 'guwen',
   studentZh: d.studentZh || '古诗文',
   gradeZh: d.gradeZh || '八年级',
-  unit: 0,
-  unitLabel: d.unitLabel || '',
-  part: d.no || 0,
-  sectionLabel: d.sectionLabel || '',
-  chips: [`${d.paragraphs.length} 段 · ${d.lines.length} 句`, `${d.notes.length} 条词注`, `朗读 ${VOICE_LABEL}`],
+  unit: d.unit || 0,
+  unitLabel: d.unitName || d.unitLabel || '',
+  lesson: d.lesson || '',
+  lessonOrder: d.lessonOrder || 0,
+  part: d.lessonOrder || d.no || 0,
+  sectionLabel: [d.lesson, d.book && (d.book + (d.chapter ? ' ' + d.chapter : ''))].filter(Boolean).join(' · '),
+  chips: [`${d.paragraphs.length} 段 · ${d.lines.length} 句`, `${d.notes.length} 条词注`, `朗读 原文 ${VOICE_LABEL} · 讲解 ${EXPL_LABEL}`],
   stats: { words: totalChars, paragraphs: d.paragraphs.length, sentences: d.lines.length, vocab: d.notes.length, phrases: 0, questions: 0 },
+  single: clipDir + A + 'single.mp3' + VER,
+  audioVersion: d.audioVersion || '',
   clips
 };
 fs.mkdirSync(path.join(webDir, 'assets'), { recursive: true });

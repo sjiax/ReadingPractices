@@ -58,7 +58,7 @@ function measure(no, width) {
 function load(no) { return require(path.join(__dirname, 'data', `guwen${no}.cjs`)); }
 function save(no, d) {
   const header = `// 古诗文朗读 · 第 ${no} 篇（统编版八年级上册 第六单元）\n` +
-    '// 音色：晓晓（zh-CN-XiaoxiaoNeural）低沉化（pitch -12%）；古今异义只读古义，通假/活用带类型。\n';
+    '// 音色：原文 男声 云健；词条解析与译文 女声 晓晓（均正常语速）。古今异义只读古义，通假/活用/词义带类型。\n';
   fs.writeFileSync(path.join(__dirname, 'data', `guwen${no}.cjs`), header + 'module.exports = ' + JSON.stringify(d, null, 2) + ';\n', 'utf8');
 }
 

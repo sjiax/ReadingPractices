@@ -1,5 +1,5 @@
 // 古诗文朗读 · 第 13 篇 · 赠从弟（其二）
-// 音色：男声 云健（正常语速）；古今异义只读古义，通假/活用/词义带类型。
+// 音色：原文 男声 云健；词条解析与译文 女声 晓晓（均正常语速）。古今异义只读古义，通假/活用/词义带类型。
 module.exports = {
   "kind": "guwen",
   "no": 13,
@@ -19,9 +19,16 @@ module.exports = {
       "key": "yunjian",
       "label": "男声 云健",
       "voice": "zh-CN-YunjianNeural",
-      "rate": "0%"
+      "rate": "0%",
+      "explain": {
+        "key": "xiaoxiao",
+        "label": "女声 晓晓",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "rate": "0%"
+      }
     }
   ],
+  "audioVersion": "xiaoxiao1",
   "lead": "借松柏喻人。狂风、冰霜都压不倒山上的松树，最后一句点明“松柏有本性”，是勉励堂弟的话。",
   "paragraphs": [
     "亭亭山上松，瑟瑟谷中风。风声一何盛，松枝一何劲！冰霜正惨凄，终岁常端正。岂不罹凝寒？松柏有本性。"

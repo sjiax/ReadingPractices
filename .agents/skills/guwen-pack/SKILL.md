@@ -1,13 +1,15 @@
 ---
 name: guwen-pack
-description: 把中学古诗文（文言文、古诗词）做成可直接用的朗读精读网页：一句一行「原文＋译文」、行内彩色词条注（古今异义 / 通假字 / 词类活用 / 词义，注的字体颜色同英文页「重点短语」）、点词弹卡、按「原句 → 词条解析 → 译文」逐句朗读（男声 云健、正常语速），整页只保留「原文解析」一个区块，可打印。
+description: 把中学古诗文（文言文、古诗词）做成可直接用的朗读精读网页：一句一行「原文＋译文」、行内彩色词条注（古今异义 / 通假字 / 词类活用 / 词义，注的字体颜色同英文页「重点短语」）、点词弹卡、按「原句 → 词条解析 → 译文」逐句朗读（原文男声 云健、词条解析与译文女声 晓晓，均正常语速），整页只保留「原文解析」一个区块，可打印。
 whenToUse: 用户给出古诗文/文言文/古诗词原文，要求做朗读、注释、译文、逐句讲解的网页学习材料时；或要往「中学生古诗文」这个类别里加新篇目时。
 ---
 
 # 古诗文朗读学习包（guwen-pack）
 
-一次输出 **一篇一个目录**：`index.html` + `assets/practice.json` + `assets/audio/<音色>/{title,full,s,z,c}/*.mp3`。
+一次输出 **一篇一个目录**：`index.html` + `assets/practice.json` + `assets/audio/<原文音色>/{title,full,single,s}/*.mp3` + `assets/audio/<讲解音色>/{z,c}/*.mp3`。
 页面只有一个内容区块「原文解析」，其他一律不做（没有选择题、没有逐句对照、没有生词表、没有学习顺序）。
+
+音色分两套（2026-12-13 起）：**原文（s、full、title、单句连读）用男声云健，词条解析和译文用女声晓晓**，`single.mp3` 由各小段顺序拼接（男声女声混排）。
 
 站点层面的约定（目录名、首页 Tab、部署）不写在本技能里，见工作区的 `AGENTS.md`。
 
@@ -19,10 +21,11 @@ whenToUse: 用户给出古诗文/文言文/古诗词原文，要求做朗读、�
   assets/guwen.js             # 古文页交互（全站共用一份）
   guwenNN/                    # 一篇一个目录，NN 是该类别的序号
     index.html
-    assets/practice.json      # 目录首页用
-    assets/audio/yunjian/
-      title.mp3  full.mp3  single.mp3   # single.mp3 = 整篇一次合成（含词条和译文）
+    assets/practice.json      # 目录首页用（含 audioVersion）
+    assets/audio/yunjian/     # 原文这一套（男声 云健）
+      title.mp3  full.mp3  single.mp3   # single.mp3 = 整篇连续版（各小段顺序拼接，含词条和译文）
       s/01.mp3 …              # 每句原文
+    assets/audio/xiaoxiao/    # 讲解这一套（女声 晓晓）
       z/01.mp3 …              # 每句译文
       c/01-1.mp3 …            # 每句的词条解析
 ```
@@ -55,7 +58,12 @@ node "$skill\scripts\install-style.cjs" "<站点根>"   # 把 guwen.css 追加�
   - 古今异义：`池，护城河。`（只读古义，不读今义）
   - 通假字：`畔，通假字，畔通叛，背叛。`
   - 词类活用：`箕畚，名词作状语，用箕畚装。`（**音频里不念“词类活用”这几个字**，只念活用类型）
-- **音色** `audios[]`：默认 `{ key: 'yunjian', label: '男声 云健', voice: 'zh-CN-YunjianNeural', rate: '0%' }`（正常语速，实测比 -12% 更合适）。要换音色先用 `D:\_文文安琪\文文\_试听\make-voice-test.cjs` 出一页对比给用户听。
+- **音色** `audios[0]` 是原文音色，`audios[0].explain` 是讲解音色（读词条和译文）：
+  - 原文：`{ key: 'yunjian', label: '男声 云健', voice: 'zh-CN-YunjianNeural', rate: '0%' }`（正常语速，实测比 -12% 更合适）
+  - 讲解：`explain: { key: 'xiaoxiao', label: '女声 晓晓', voice: 'zh-CN-XiaoxiaoNeural', rate: '0%' }`
+  - 音频分别落在 `assets/audio/yunjian/`（title / full / single / s）和 `assets/audio/xiaoxiao/`（z / c）；`single.mp3` 由这些**小段顺序拼接**，所以一篇里男声女声混排。
+  - 改过音色或重录后，把数据里的 `audioVersion`（如 `'xiaoxiao1'`）改一下——`build-guwen` 会给所有音频 URL 加 `?v=…`，否则 Cloudflare 可能继续返回旧音频。
+  - 要换音色先用 `D:\_文文安琪\文文\_试听\make-voice-test.cjs` 出一页对比给用户听。
 
 ## 步骤 2 · 先出朗读脚本给用户审（**必做**）
 
@@ -72,11 +80,11 @@ node build-guwen-script.cjs .\data\guwenNN.cjs ..\source\古诗文朗读脚本-�
 node build-guwen-audio.cjs .\data\guwenNN.cjs ..\guwenNN
 ```
 
-- 每请求新实例、失败重试 10 次、已存在且 >2KB 就跳过，可反复重跑续传。
-- `title.mp3` 读「篇名。朝代，作者。」（例：`得道多助，失道寡助。战国，孟子。`），`full.mp3` 在它后面接着读全文原文。
-- 改了 `read` 或换了音色，**必须删掉对应的 `c/`（或整个 `assets/audio/`）再重跑**，否则旧文件会被跳过。
+- 每请求新实例、失败重试 10 次、已存在且 >2KB 就跳过，可反复重跑续传（**注意：想重录时必须删掉对应的 `s/`、`z/`、`c/`，否则旧文件会被跳过**；`single.mp3` 每次都会重新拼接）。
+- `title.mp3` 读「篇名。朝代，作者。」（例：`得道多助，失道寡助。战国，孟子。`），`full.mp3` 在它后面接着读全文原文（都是男声）。
+- `z/`（译文）和 `c/`（词条）用讲解音色（女声晓晓）。
 - 生成后核对：`s/` 数量 = 句数、`z/` = 句数、`c/` = 词条数，另有 `title.mp3`、`full.mp3`、`single.mp3`；每个文件 >3KB。
-- `single.mp3` 是整篇连续版：把「标题 → 每句原句 → 该句词条 → 译文」拼成一段文本**一次合成**，不做 mp3 拼接。目录首页的「⬇ 音频」下载它、循环播放也播它。
+- `single.mp3` 是整篇连续版：把 `title →（每句 s → 该句 c… → z）` 这些**已生成的小段 mp3 直接顺序拼接**（同格式 MP3 帧相接，不做转码）。它由目录首页的「⬇ 音频」下载、循环播放也播它；改了任何小段，重跑脚本就会重新拼。
 
 ## 步骤 4 · 生成页面
 
@@ -137,7 +145,8 @@ node auto-nudge.cjs 6                  # 自动量 820/1280 两个宽度，来�
 | 行高 | 原文 2.35；折行译文 1.37（比 1.55 少 3px）；行框 `.gw-line` 1.15 |
 | 朗读高亮 | `.gw-line.playing .gw-body` 金底 `#ffe19a`，原文和译文同一块，跨行连续 |
 | 标题 | 屏幕上也显示正文里的居中标题（`.txtitle`），朗读时标题块加浅金底 `#fff8e0` |
-| 音频 | 男声 云健 `zh-CN-YunjianNeural`、语速 `0%`；`title.mp3` 读「篇名。朝代，作者。」 |
+| 音频 | **原文**：男声 云健 `zh-CN-YunjianNeural`、语速 `0%`（`assets/audio/yunjian/`）<br>**词条与译文**：女声 晓晓 `zh-CN-XiaoxiaoNeural`、语速 `0%`（`assets/audio/xiaoxiao/`）；`title.mp3` 读「篇名。朝代，作者。」 |
+| 整篇连续版 | `single.mp3` = `title →（s → c… → z）` 小段顺序拼接，男声女声混排；页内自动朗读与目录循环播放同序 |
 | 朗读顺序 | 标题 → 每句（原句 → 该句词条逐个 → 译文）→ 下一句；目录循环播放同理 |
 | 词条朗读 | **不念“词类活用”四个字**，只念活用类型；通假读「X，通假字，X通Y…」；古今异义只读古义 |
 | 多音字 | 用 `lines[].say` / `notes[].say` 换同音字，表见 `references/data-schema.md`（夫/说/曾/荷/亡/邪/女/被/塞/长/骑/革…） |

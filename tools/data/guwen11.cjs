@@ -1,5 +1,5 @@
 // 古诗文朗读 · 第 11 篇 · 庭中有奇树
-// 音色：男声 云健（正常语速）；古今异义只读古义，通假/活用/词义带类型。
+// 音色：原文 男声 云健；词条解析与译文 女声 晓晓（均正常语速）。古今异义只读古义，通假/活用/词义带类型。
 module.exports = {
   "kind": "guwen",
   "no": 11,
@@ -19,9 +19,16 @@ module.exports = {
       "key": "yunjian",
       "label": "男声 云健",
       "voice": "zh-CN-YunjianNeural",
-      "rate": "0%"
+      "rate": "0%",
+      "explain": {
+        "key": "xiaoxiao",
+        "label": "女声 晓晓",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "rate": "0%"
+      }
     }
   ],
+  "audioVersion": "xiaoxiao1",
   "lead": "《古诗十九首》之一。由庭院里的佳树花开，写到折花赠远、路远难达，最后点出“但感别经时”。四联八句。",
   "paragraphs": [
     "庭中有奇树，绿叶发华滋。攀条折其荣，将以遗所思。馨香盈怀袖，路远莫致之。此物何足贵？但感别经时。"

@@ -1,5 +1,5 @@
 // 古诗文朗读 · 第 20 篇 · 浣溪沙（一曲新词酒一杯）
-// 音色：男声 云健（正常语速）；古今异义只读古义，通假/活用/词义带类型。
+// 音色：原文 男声 云健；词条解析与译文 女声 晓晓（均正常语速）。古今异义只读古义，通假/活用/词义带类型。
 module.exports = {
   "kind": "guwen",
   "no": 20,
@@ -19,9 +19,16 @@ module.exports = {
       "key": "yunjian",
       "label": "男声 云健",
       "voice": "zh-CN-YunjianNeural",
-      "rate": "0%"
+      "rate": "0%",
+      "explain": {
+        "key": "xiaoxiao",
+        "label": "女声 晓晓",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "rate": "0%"
+      }
     }
   ],
+  "audioVersion": "xiaoxiao1",
   "lead": "伤春怀旧的小令。“无可奈何花落去，似曾相识燕归来”对仗工整，是千古名句。",
   "paragraphs": [
     "一曲新词酒一杯，去年天气旧亭台。夕阳西下几时回？",

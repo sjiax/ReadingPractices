@@ -16,9 +16,10 @@ module.exports = {
   source: '统编版八年级上册 第六单元 第23课',
   lead: '一句话导读：讲了什么、几段几句、朗读时注意什么。',
   audios: [{
-    key: 'xiaoxiao', label: '女声 晓晓·低沉',
-    voice: 'zh-CN-YunjianNeural', rate: '0%'
+    key: 'yunjian', label: '男声 云健', voice: 'zh-CN-YunjianNeural', rate: '0%',
+    explain: { key: 'xiaoxiao', label: '女声 晓晓', voice: 'zh-CN-XiaoxiaoNeural', rate: '0%' }
   }],
+  audioVersion: 'xiaoxiao1',
 
   paragraphs: [                            // 按课本分段，保留原标点
     '天时不如地利，地利不如人和。',
@@ -61,7 +62,8 @@ module.exports = {
 | `paragraphs` | 分段原文；只用于校验和目录 | 是 |
 | `lines` | 逐句：`p` 段号、`text` 原文、`zh` 译文、`say` 可选 | 是 |
 | `notes` | 行间注 + 词条卡 + 词条音频 | 是（可空数组） |
-| `audios` | 音色声明，`key` 即 `assets/audio/<key>/` | 是 |
+| `audios` | 音色声明：`key` 即原文音频目录 `assets/audio/<key>/`，`explain.key` 即讲解音频目录 | 是 |
+| `audioVersion` | 重录音频后改它，页面给所有音频 URL 加 `?v=…` 破缓存 | 重录时必填 |
 | `scriptNotes` | 可选：朗读脚本末尾给用户确认的条目 | 否 |
 
 ## 切句规则
@@ -118,16 +120,23 @@ TTS 会读错的多音字，用**同音字**替换，只在音频里生效，页
 | 骑（jì） | 计 | 将以下计送迎 |
 | 革（gé） | 格 | 兵格非不坚利也（TTS 会误读成 jí） |
 
-## 音色 audios
+## 音色 audios（两套：原文 + 讲解）
 
 ```js
-audios: [{ key: 'yunjian', label: '男声 云健',
-           voice: 'zh-CN-YunjianNeural', rate: '0%' }]
+audios: [{
+  key: 'yunjian', label: '男声 云健',
+  voice: 'zh-CN-YunjianNeural', rate: '0%',        // 原文（title / full / s / single）
+  explain: {
+    key: 'xiaoxiao', label: '女声 晓晓',
+    voice: 'zh-CN-XiaoxiaoNeural', rate: '0%'      // 词条解析 c/ 和译文 z/
+  }
+}],
+audioVersion: 'xiaoxiao1'                          // 重录后改一下，页面给音频 URL 加 ?v=…
 ```
 
-- `key` 决定音频目录名；换音色要换 key（或清空 `assets/audio/`），否则旧音频会被跳过。
-- `pitch` 可选（云健不需要）；Edge 没有原生的中年女声，女声方案是用 `-12%`～`-20%` 降调模拟。
-- 语速用 `0%`（正常）；如果用户要更慢再给负值。
+- `key` 决定原文音频目录名（`assets/audio/yunjian/`），`explain.key` 决定讲解音频目录名（`assets/audio/xiaoxiao/`）；目录里已经有的 **整套** 音频会被跳过，所以要重录得先删掉对应的子目录（`s/`、`z/`、`c/`；`single.mp3` 每次重拼）。
+- `single.mp3`（整篇连续版）由各小段按 `title →（s → c… → z）` 顺序拼接，所以一篇里男声女声混排；不再用“一整个文本一次合成”。
+- `pitch` 可选（云健、晓晓都不需要）；语速用 `0%`（正常），用户要更慢再给负值（原文和讲解可以给不同的 rate）。
 - 想比较音色：`node D:\_文文安琪\文文\_试听\make-voice-test.cjs` 生成 `D:\_文文安琪\文文\_试听\voice-test\index.html`。
 
 ## 构建时校验（不通过直接退出）
