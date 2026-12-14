@@ -1,0 +1,182 @@
+{
+ "no": 10,
+ "titleEn": "My Little Free Library",
+ "titleZh": "前院的小小图书馆",
+ "lead": "一篇记叙文：作者是四个孩子的妈妈，家门前放了一个「小小免费图书馆」（Little Free Library）——一本书共享架，路过的人可以拿走一本，不用还、也不用留东西交换。她从一位陌生女士抽书时夸她「图书馆真好」写起，讲到这份生日礼物怎么来的、童年爱读书的经历，以及书架开放后邻居们的支持和她自己上网宣传。全文 18 句、5 段，第 37 题考猜测词义，第 40 题考写作意图。原卷没有给标题，本页标题是按内容自拟的；原卷未给答案，本页答案为依据原文推断，仅供参考。",
+ "student": "wenwen",
+ "studentZh": "文文",
+ "gradeZh": "中职三年级",
+ "unit": 0,
+ "unitLabel": "",
+ "part": 0,
+ "sectionLabel": "",
+ "chips": [
+  "原文 289 词",
+  "5 段 · 18 句",
+  "50 个生词",
+  "17 个短语",
+  "5 道题"
+ ],
+ "stats": {
+  "words": 289,
+  "paragraphs": 5,
+  "sentences": 18,
+  "vocab": 50,
+  "phrases": 17,
+  "questions": 5
+ },
+ "paragraphs": [
+  "It was a warm fall day as I pulled open my front door, hurrying to pick up someone from somewhere, which is my daily existence as a mother of four kids. As I rushed toward my car, there was a car parked in front of my house and a woman was pulling a book from my Little Free Library, a sort of public bookcase in my front yard.",
+  "Not wanting to scare her off, I didn't move. She looked up and spotted me. \"I just love your library,\" she said. It's like a stranger telling you how lovely your kid is. A big smile spread across my face. \"Take as many as you want,\" I replied.",
+  "I've always loved to read. When I was a little girl, my parents wrote to all my favorite writers to tell them what a fan I was—and they sent back thank-you cards and signed books. I've been a member of a book club for at least 14 years, and heavy boxes of books have followed me on every move.",
+  "This library was a special gift for me. Last February, my family members \"surprised me\" with a Little Free Library for my birthday. It is actually a booksharing shelf, where visitors can take a book and don't have to return it or leave anything in exchange.",
+  "The library, standing between my mailbox and my neighbor's, officially opened on April 26, 2021. On that day a lot of my neighbors came, excited and supportive. Encouraged by this, I wanted it to attract more attention. I took pictures of the library, posted them online, and mentioned it to everyone I came across, basically hoping for more and more visitors to come and have fun in reading."
+ ],
+ "questions": [
+  {
+   "q": "What can we learn from Paragraph 1?",
+   "qZh": "从第一段我们能了解到什么？",
+   "options": [
+    {
+     "k": "A",
+     "t": "A woman stole a book.",
+     "tZh": "一名女子偷了一本书。"
+    },
+    {
+     "k": "B",
+     "t": "A woman was driving away.",
+     "tZh": "一名女子正开车离开。"
+    },
+    {
+     "k": "C",
+     "t": "The author was a busy mother.",
+     "tZh": "作者是一位忙碌的妈妈。"
+    },
+    {
+     "k": "D",
+     "t": "The author worked in a library.",
+     "tZh": "作者在一家图书馆工作。"
+    }
+   ],
+   "answer": "C",
+   "evidence": "It was a warm fall day as I pulled open my front door, hurrying to pick up someone from somewhere, which is my daily existence as a mother of four kids.",
+   "evidenceZh": "细节题：第一段说她「急着去接人」，还说自己「作为四个孩子妈妈的日常」，说明她是位忙碌的妈妈，选 C。A 项错在把「从公共书架拿书」当成了偷书（这个书架就是让人免费拿书的）；B 项那辆车只是停着，不是开走；D 项原文没说她在那儿工作。"
+  },
+  {
+   "q": "What does the underlined word \"spotted\" in Paragraph 2 mean?",
+   "qZh": "第二段画线词 “spotted” 是什么意思？",
+   "options": [
+    {
+     "k": "A",
+     "t": "Noticed.",
+     "tZh": "注意到了，看见了。"
+    },
+    {
+     "k": "B",
+     "t": "Met.",
+     "tZh": "遇见了（互相见面）。"
+    },
+    {
+     "k": "C",
+     "t": "Joined.",
+     "tZh": "加入了。"
+    },
+    {
+     "k": "D",
+     "t": "Recognized.",
+     "tZh": "认出了（原来就认识）。"
+    }
+   ],
+   "answer": "A",
+   "evidence": "She looked up and spotted me.",
+   "evidenceZh": "猜词题：她正在看别人家前院的共享书架，一抬头「看见」了我，所以 spot = notice / see（看见、注意到），选 A。B 项 met 是双方碰面招呼；D 项 recognized 是「认出以前认识的人」，可她和作者并不认识，只是路过；C 项 joined 完全不沾边。"
+  },
+  {
+   "q": "Whenever the author moves, she will surely ______.",
+   "qZh": "每当作者搬家，她一定会 ______。",
+   "options": [
+    {
+     "k": "A",
+     "t": "write to her family",
+     "tZh": "给家人写信"
+    },
+    {
+     "k": "B",
+     "t": "join the local book club",
+     "tZh": "加入当地的读书俱乐部"
+    },
+    {
+     "k": "C",
+     "t": "take her books with her",
+     "tZh": "把她的书一起带走"
+    },
+    {
+     "k": "D",
+     "t": "send cards to new neighbors",
+     "tZh": "给新邻居寄卡片"
+    }
+   ],
+   "answer": "C",
+   "evidence": "I've been a member of a book club for at least 14 years, and heavy boxes of books have followed me on every move.",
+   "evidenceZh": "细节题：原句说「一箱箱沉甸甸的书每次搬家都跟着我」，也就是说她搬家一定把书带走，选 C。A 项把小时候父母给作家写信的事套到她身上；B 项原文只说她当了至少 14 年读书俱乐部会员，没说每到一个地方都去加入；D 项原文没提。"
+  },
+  {
+   "q": "What do we know about the bookcase?",
+   "qZh": "关于这个书架，我们能知道什么？",
+   "options": [
+    {
+     "k": "A",
+     "t": "It was a present to the author.",
+     "tZh": "它是给作者的礼物。"
+    },
+    {
+     "k": "B",
+     "t": "It was made by the author herself.",
+     "tZh": "它是作者自己做的。"
+    },
+    {
+     "k": "C",
+     "t": "It was a surprise from a book club.",
+     "tZh": "它是读书俱乐部送的惊喜。"
+    },
+    {
+     "k": "D",
+     "t": "It was bought from a famous writer.",
+     "tZh": "它是从一位著名作家那里买的。"
+    }
+   ],
+   "answer": "A",
+   "evidence": "Last February, my family members \"surprised me\" with a Little Free Library for my birthday.",
+   "evidenceZh": "细节题：原句说去年二月「家人」在她生日时用一座小小免费图书馆给了她一个惊喜，所以它是家人送的生日礼物，选 A。C 项错在送礼的是 family members（家人），不是 book club（文中只说她当过读书俱乐部会员）；B、D 原文都没提。"
+  },
+  {
+   "q": "The author ran the library to ______.",
+   "qZh": "作者经营（张罗）这个图书馆是为了 ______。",
+   "options": [
+    {
+     "k": "A",
+     "t": "sell old books",
+     "tZh": "卖旧书"
+    },
+    {
+     "k": "B",
+     "t": "make new friends",
+     "tZh": "交新朋友"
+    },
+    {
+     "k": "C",
+     "t": "share reading pleasure",
+     "tZh": "分享阅读的乐趣"
+    },
+    {
+     "k": "D",
+     "t": "earn respect from neighbors",
+     "tZh": "赢得邻居的尊重"
+    }
+   ],
+   "answer": "C",
+   "evidence": "I took pictures of the library, posted them online, and mentioned it to everyone I came across, basically hoping for more and more visitors to come and have fun in reading.",
+   "evidenceZh": "主旨/目的题：最后一句点明她的目的——「希望越来越多的访客来这儿，在阅读中找到乐趣」，也就是分享阅读的快乐，选 C。A 项错在共享书架不卖书、也不要人拿东西交换；B、D 原文没提，邻居来支持是图书馆开放后的结果，不是她办图书馆的目的。"
+  }
+ ]
+}

@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Little Free Library · 学习包</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html#wenwen">← 所有篇目</a>
+<header class="top">
+<p class="kicker">文文 · 中职三年级 · 英语阅读精读 · 第 10 篇</p>
+<h1>My Little Free Library</h1>
+<p class="sub">前院的小小图书馆</p>
+<p class="chips">
+<span class="chip">原文 289 词</span>
+<span class="chip">5 段 · 18 句</span>
+<span class="chip">50 个生词</span>
+<span class="chip">17 个短语</span>
+<span class="chip">5 道题</span>
+</p>
+<p class="lead">一篇记叙文：作者是四个孩子的妈妈，家门前放了一个「小小免费图书馆」（Little Free Library）——一本书共享架，路过的人可以拿走一本，不用还、也不用留东西交换。她从一位陌生女士抽书时夸她「图书馆真好」写起，讲到这份生日礼物怎么来的、童年爱读书的经历，以及书架开放后邻居们的支持和她自己上网宣传。全文 18 句、5 段，第 37 题考猜测词义，第 40 题考写作意图。原卷没有给标题，本页标题是按内容自拟的；原卷未给答案，本页答案为依据原文推断，仅供参考。</p>
+</header>
+<nav class="pagenav" id="pagenav" aria-label="本页导航">
+<div class="pn-rail">
+<a class="pn-btn pn-home" href="../index.html#wenwen" title="返回所有篇目"><span class="pn-ico" aria-hidden="true">←</span>所有篇目</a>
+<div class="pn-menu">
+<button class="pn-btn pn-toggle" type="button" aria-expanded="false" aria-controls="pn-list"><span class="pn-bars" aria-hidden="true">≡</span>目录</button>
+<ul class="pn-list" id="pn-list">
+<li><a href="#text" data-sec="text">原文</a></li>
+<li><a href="#quiz" data-sec="quiz">阅读理解题</a></li>
+<li><a href="#read" data-sec="read">逐句对照</a></li>
+<li><a href="#words" data-sec="words">重点生词</a></li>
+<li><a href="#how" data-sec="how">学习顺序</a></li>
+</ul>
+</div>
+<button class="pn-btn pn-top" id="pnTop" type="button" title="返回顶部"><span class="pn-ico" aria-hidden="true">↑</span>返回顶部</button>
+</div>
+</nav>
+<div class="bar">
+<div class="bar-row">
+<button class="btn" id="autoRead" type="button" data-dur="full" title="自动逐句朗读；按空格暂停 / 继续"><span class="alabel">▶ 自动朗读</span><small>111s</small></button>
+<button class="btn ghost readstep" id="readPrev" type="button" title="上一句（←）">◀ 上一句</button>
+<button class="btn ghost readstep" id="readNext" type="button" title="下一句（→）">下一句 ▶</button>
+<div class="rate"><span>语速</span>
+<button type="button" data-rate="0.8">0.8×</button>
+<button type="button" data-rate="0.9">0.9×</button>
+<button type="button" data-rate="1" class="on">1×</button>
+</div>
+<label class="vsel"><span>音色</span><select id="voiceSel" aria-label="选择朗读音色">
+<option value="sonia">女声 Sonia（英式）</option>
+</select></label>
+<label class="switch"><input type="checkbox" id="autoSound" checked> 点词自动发音</label>
+</div>
+<audio id="main" controls preload="none"></audio>
+</div>
+<section id="text">
+<h2><span class="no">一</span>原文<small>双击句子听整句，双击生词或短语听发音；空格暂停 / 继续自动朗读</small></h2>
+<div class="txbar"><span class="txhint"><b>金色下划线</b> = 生词 · <b class="p">绿色下划线</b> = 重点短语 · 上方小字是中文+音标 / 短语原型 · 点开看卡片</span><button class="printbtn" type="button" id="printText" title="只打印这一节的原文">打印原文</button><label class="switch"><input type="checkbox" id="txZh" checked> 显示生词注</label></div>
+<div class="txtitle tx-flowp">
+<h3><span class="titletext" data-say="assets/audio/sonia/title.mp3">My Little Free Library</span></h3>
+<p>前院的小小图书馆</p>
+</div>
+<div class="tx tx-flowp" id="tx">
+<p class="tx-para">
+<span class="sent" data-say="assets/audio/sonia/s/01.mp3">It was a warm <span class="w" data-w="0" data-audio="assets/audio/sonia/w/01-fall.mp3" tabindex="0"><span class="gl"><span class="gz">秋天</span><span class="gi">/fɔːl/</span></span>fall</span> day as I <span class="w" data-w="1" data-audio="assets/audio/sonia/w/02-pull.mp3" tabindex="0"><span class="gl"><span class="gz">拉</span><span class="gi">/pʊl/</span></span>pulled</span> open my front door, <span class="w" data-w="2" data-audio="assets/audio/sonia/w/03-hurry.mp3" tabindex="0"><span class="gl"><span class="gz">赶紧</span><span class="gi">/ˈhɜːri/</span></span>hurrying</span> to <span class="ph" data-p="0" tabindex="0"><span class="pnh"><span class="pz">接某人</span><span class="pe">pick sb up</span></span>pick up someone</span> from <span class="w" data-w="3" data-audio="assets/audio/sonia/w/04-somewhere.mp3" tabindex="0"><span class="gl"><span class="gz">某个地方</span><span class="gi">/ˈsʌmweə(r)/</span></span>somewhere</span>, which is my <span class="w" data-w="4" data-audio="assets/audio/sonia/w/05-daily.mp3" tabindex="0"><span class="gl"><span class="gz">日常的</span><span class="gi">/ˈdeɪli/</span></span>daily</span> <span class="w" data-w="5" data-audio="assets/audio/sonia/w/06-existence.mp3" tabindex="0"><span class="gl"><span class="gz">生活状态</span><span class="gi">/ɪɡˈzɪstəns/</span></span>existence</span> as a mother of four kids.</span> 
+<span class="sent" data-say="assets/audio/sonia/s/02.mp3">As I <span class="w" data-w="6" data-audio="assets/audio/sonia/w/07-rush.mp3" tabindex="0"><span class="gl"><span class="gz">冲</span><span class="gi">/rʌʃ/</span></span>rushed</span> <span class="w" data-w="7" data-audio="assets/audio/sonia/w/08-toward.mp3" tabindex="0"><span class="gl"><span class="gz">朝向</span><span class="gi">/təˈwɔːd/</span></span>toward</span> my car, there was a car <span class="w" data-w="8" data-audio="assets/audio/sonia/w/09-park.mp3" tabindex="0"><span class="gl"><span class="gz">停车</span><span class="gi">/pɑːk/</span></span>parked</span> <span class="ph" data-p="1" tabindex="0"><span class="pnh"><span class="pz">在…前面</span><span class="pe">in front of</span></span>in front of</span> my house and a woman was <span class="w" data-w="1" data-audio="assets/audio/sonia/w/02-pull.mp3" tabindex="0"><span class="gl"><span class="gz">拉</span><span class="gi">/pʊl/</span></span>pulling</span> a book from my Little Free Library, <span class="ph" data-p="2" tabindex="0"><span class="pnh"><span class="pz">一种</span><span class="pe">a sort of</span></span>a sort of</span> <span class="w" data-w="9" data-audio="assets/audio/sonia/w/10-public.mp3" tabindex="0"><span class="gl"><span class="gz">公共的</span><span class="gi">/ˈpʌblɪk/</span></span>public</span> <span class="w" data-w="10" data-audio="assets/audio/sonia/w/11-bookcase.mp3" tabindex="0"><span class="gl"><span class="gz">书柜</span><span class="gi">/ˈbʊkkeɪs/</span></span>bookcase</span> in my front <span class="w" data-w="11" data-audio="assets/audio/sonia/w/12-yard.mp3" tabindex="0"><span class="gl"><span class="gz">院子</span><span class="gi">/jɑːd/</span></span>yard</span>.</span> 
+</p>
+<p class="tx-para">
+<span class="sent" data-say="assets/audio/sonia/s/03.mp3">Not wanting to <span class="ph" data-p="3" tabindex="0"><span class="pnh"><span class="pz">把某人吓跑</span><span class="pe">scare sb off</span></span>scare her off</span>, I didn't <span class="w" data-w="12" data-audio="assets/audio/sonia/w/13-move.mp3" tabindex="0"><span class="gl"><span class="gz">动；搬家</span><span class="gi">/muːv/</span></span>move</span>.</span> 
+<span class="sent" data-say="assets/audio/sonia/s/04.mp3">She <span class="ph" data-p="4" tabindex="0"><span class="pnh"><span class="pz">抬头</span><span class="pe">look up</span></span>looked up</span> and <span class="w" data-w="13" data-audio="assets/audio/sonia/w/14-spot.mp3" tabindex="0"><span class="gl"><span class="gz">看见</span><span class="gi">/spɒt/</span></span>spotted</span> me.</span> 
+<span class="sent" data-say="assets/audio/sonia/s/05.mp3">"I just love your library," she said.</span> 
+<span class="sent" data-say="assets/audio/sonia/s/06.mp3">It's like a <span class="w" data-w="14" data-audio="assets/audio/sonia/w/15-stranger.mp3" tabindex="0"><span class="gl"><span class="gz">陌生人</span><span class="gi">/ˈstreɪndʒə(r)/</span></span>stranger</span> telling you how <span class="w" data-w="15" data-audio="assets/audio/sonia/w/16-lovely.mp3" tabindex="0"><span class="gl"><span class="gz">可爱</span><span class="gi">/ˈlʌvli/</span></span>lovely</span> your kid is.</span> 
+<span class="sent" data-say="assets/audio/sonia/s/07.mp3">A big <span class="w" data-w="16" data-audio="assets/audio/sonia/w/17-smile.mp3" tabindex="0"><span class="gl"><span class="gz">笑容</span><span class="gi">/smaɪl/</span></span>smile</span> <span class="w" data-w="17" data-audio="assets/audio/sonia/w/18-spread.mp3" tabindex="0"><span class="gl"><span class="gz">散开</span><span class="gi">/spred/</span></span>spread</span> across my face.</span> 
+<span class="sent" data-say="assets/audio/sonia/s/08.mp3">"Take <span class="ph" data-p="5" tabindex="0"><span class="pnh"><span class="pz">想拿多少就多少</span><span class="pe">as many as you want</span></span>as many as you want</span>," I <span class="w" data-w="18" data-audio="assets/audio/sonia/w/19-reply.mp3" tabindex="0"><span class="gl"><span class="gz">回答</span><span class="gi">/rɪˈplaɪ/</span></span>replied</span>.</span> 
+</p>
+<p class="tx-para">
+<span class="sent" data-say="assets/audio/sonia/s/09.mp3">I've always loved to read.</span> 
+<span class="sent" data-say="assets/audio/sonia/s/10.mp3">When I was a little girl, my <span class="w" data-w="19" data-audio="assets/audio/sonia/w/20-parent.mp3" tabindex="0"><span class="gl"><span class="gz">家长</span><span class="gi">/ˈpeərənt/</span></span>parents</span> <span class="ph" data-p="6" tabindex="0"><span class="pnh" style="--shift:18px"><span class="pz">给…写信</span><span class="pe">write to sb</span></span>wrote to</span> all my <span class="w" data-w="20" data-audio="assets/audio/sonia/w/21-favorite.mp3" tabindex="0"><span class="gl"><span class="gz">最喜欢的</span><span class="gi">/ˈfeɪvərɪt/</span></span>favorite</span> <span class="w" data-w="21" data-audio="assets/audio/sonia/w/22-writer.mp3" tabindex="0"><span class="gl"><span class="gz">作家</span><span class="gi">/ˈraɪtə(r)/</span></span>writers</span> to tell them what a <span class="w" data-w="22" data-audio="assets/audio/sonia/w/23-fan.mp3" tabindex="0"><span class="gl"><span class="gz">粉丝</span><span class="gi">/fæn/</span></span>fan</span> I was—and they <span class="ph" data-p="7" tabindex="0"><span class="pnh"><span class="pz">寄回</span><span class="pe">send back</span></span>sent back</span> thank-you cards and <span class="w" data-w="23" data-audio="assets/audio/sonia/w/24-sign.mp3" tabindex="0"><span class="gl"><span class="gz">签名</span><span class="gi">/saɪn/</span></span>signed</span> books.</span> 
+<span class="sent" data-say="assets/audio/sonia/s/11.mp3">I've been a <span class="w" data-w="24" data-audio="assets/audio/sonia/w/25-member.mp3" tabindex="0"><span class="gl"><span class="gz">成员</span><span class="gi">/ˈmembə(r)/</span></span>member</span> of a book <span class="w" data-w="25" data-audio="assets/audio/sonia/w/26-club.mp3" tabindex="0"><span class="gl"><span class="gz">俱乐部</span><span class="gi">/klʌb/</span></span>club</span> for <span class="ph" data-p="8" tabindex="0"><span class="pnh"><span class="pz">至少</span><span class="pe">at least</span></span>at least</span> 14 years, and <span class="w" data-w="26" data-audio="assets/audio/sonia/w/27-heavy.mp3" tabindex="0"><span class="gl"><span class="gz">沉的</span><span class="gi">/ˈhevi/</span></span>heavy</span> <span class="w" data-w="27" data-audio="assets/audio/sonia/w/28-box.mp3" tabindex="0"><span class="gl"><span class="gz">箱子</span><span class="gi">/bɒks/</span></span>boxes</span> of books have <span class="w" data-w="28" data-audio="assets/audio/sonia/w/29-follow.mp3" tabindex="0"><span class="gl"><span class="gz">跟随</span><span class="gi">/ˈfɒləʊ/</span></span>followed</span> me <span class="ph" data-p="9" tabindex="0"><span class="pnh"><span class="pz">每次搬家</span><span class="pe">on every move</span></span>on every <span class="w" data-w="12" data-audio="assets/audio/sonia/w/13-move.mp3" tabindex="0">move</span></span>.</span> 
+</p>
+<p class="tx-para">
+<span class="sent" data-say="assets/audio/sonia/s/12.mp3">This library was a <span class="w" data-w="29" data-audio="assets/audio/sonia/w/30-special.mp3" tabindex="0"><span class="gl"><span class="gz">特别的</span><span class="gi">/ˈspeʃl/</span></span>special</span> <span class="w" data-w="30" data-audio="assets/audio/sonia/w/31-gift.mp3" tabindex="0"><span class="gl"><span class="gz">礼物</span><span class="gi">/ɡɪft/</span></span>gift</span> for me.</span> 
+<span class="sent" data-say="assets/audio/sonia/s/13.mp3">Last February, my family members "<span class="w" data-w="31" data-audio="assets/audio/sonia/w/32-surprise.mp3" tabindex="0"><span class="gl"><span class="gz">给…惊喜</span><span class="gi">/səˈpraɪz/</span></span>surprised</span> me" with a Little Free Library for my <span class="w" data-w="32" data-audio="assets/audio/sonia/w/33-birthday.mp3" tabindex="0"><span class="gl"><span class="gz">生日</span><span class="gi">/ˈbɜːθdeɪ/</span></span>birthday</span>.</span> 
+<span class="sent" data-say="assets/audio/sonia/s/14.mp3">It is <span class="w" data-w="33" data-audio="assets/audio/sonia/w/34-actually.mp3" tabindex="0"><span class="gl"><span class="gz">其实</span><span class="gi">/ˈæktʃuəli/</span></span>actually</span> a <span class="w" data-w="34" data-audio="assets/audio/sonia/w/35-booksharing.mp3" tabindex="0"><span class="gl"><span class="gz">图书共享</span><span class="gi">/ˈbʊkʃeərɪŋ/</span></span>booksharing</span> <span class="w" data-w="35" data-audio="assets/audio/sonia/w/36-shelf.mp3" tabindex="0"><span class="gl"><span class="gz">架子</span><span class="gi">/ʃelf/</span></span>shelf</span>, where <span class="w" data-w="36" data-audio="assets/audio/sonia/w/37-visitor.mp3" tabindex="0"><span class="gl"><span class="gz">访客</span><span class="gi">/ˈvɪzɪtə(r)/</span></span>visitors</span> can take a book and <span class="ph" data-p="10" tabindex="0"><span class="pnh"><span class="pz">不必</span><span class="pe">don't have to</span></span>don't have to</span> <span class="w" data-w="37" data-audio="assets/audio/sonia/w/38-return.mp3" tabindex="0"><span class="gl"><span class="gz">归还</span><span class="gi">/rɪˈtɜːn/</span></span>return</span> it or <span class="w" data-w="38" data-audio="assets/audio/sonia/w/39-leave.mp3" tabindex="0"><span class="gl"><span class="gz">留下</span><span class="gi">/liːv/</span></span>leave</span> anything <span class="ph" data-p="11" tabindex="0"><span class="pnh"><span class="pz">作为交换</span><span class="pe">in exchange</span></span>in exchange</span>.</span> 
+</p>
+<p class="tx-para">
+<span class="sent" data-say="assets/audio/sonia/s/15.mp3">The library, <span class="ph" data-p="12" tabindex="0"><span class="pnh"><span class="pz">立在…之间</span><span class="pe">stand between</span></span><span class="w" data-w="39" data-audio="assets/audio/sonia/w/40-stand.mp3" tabindex="0">standing</span> between</span> my <span class="w" data-w="40" data-audio="assets/audio/sonia/w/41-mailbox.mp3" tabindex="0"><span class="gl"><span class="gz">信箱</span><span class="gi">/ˈmeɪlbɒks/</span></span>mailbox</span> and my <span class="w" data-w="41" data-audio="assets/audio/sonia/w/42-neighbor.mp3" tabindex="0"><span class="gl"><span class="gz">邻居</span><span class="gi">/ˈneɪbə(r)/</span></span>neighbor's</span>, <span class="w" data-w="42" data-audio="assets/audio/sonia/w/43-officially.mp3" tabindex="0"><span class="gl"><span class="gz">正式地</span><span class="gi">/əˈfɪʃəli/</span></span>officially</span> opened on April 26, 2021.</span> 
+<span class="sent" data-say="assets/audio/sonia/s/16.mp3">On that day a lot of my <span class="w" data-w="41" data-audio="assets/audio/sonia/w/42-neighbor.mp3" tabindex="0"><span class="gl"><span class="gz">邻居</span><span class="gi">/ˈneɪbə(r)/</span></span>neighbors</span> came, <span class="w" data-w="43" data-audio="assets/audio/sonia/w/44-excited.mp3" tabindex="0"><span class="gl"><span class="gz">兴奋的</span><span class="gi">/ɪkˈsaɪtɪd/</span></span>excited</span> and <span class="w" data-w="44" data-audio="assets/audio/sonia/w/45-supportive.mp3" tabindex="0"><span class="gl"><span class="gz">支持的</span><span class="gi">/səˈpɔːtɪv/</span></span>supportive</span>.</span> 
+<span class="sent" data-say="assets/audio/sonia/s/17.mp3"><span class="ph" data-p="13" tabindex="0"><span class="pnh"><span class="pz">受到…的鼓舞</span><span class="pe">be encouraged by</span></span><span class="w" data-w="45" data-audio="assets/audio/sonia/w/46-encourage.mp3" tabindex="0">Encouraged</span> by</span> this, I wanted it to <span class="w" data-w="46" data-audio="assets/audio/sonia/w/47-attract.mp3" tabindex="0"><span class="gl"><span class="gz">吸引</span><span class="gi">/əˈtrækt/</span></span>attract</span> more <span class="w" data-w="47" data-audio="assets/audio/sonia/w/48-attention.mp3" tabindex="0"><span class="gl"><span class="gz">注意</span><span class="gi">/əˈtenʃn/</span></span>attention</span>.</span> 
+<span class="sent" data-say="assets/audio/sonia/s/18.mp3">I <span class="ph" data-p="14" tabindex="0"><span class="pnh"><span class="pz">给…拍照</span><span class="pe">take pictures of</span></span>took pictures of</span> the library, posted them online, and <span class="w" data-w="48" data-audio="assets/audio/sonia/w/49-mention.mp3" tabindex="0"><span class="gl"><span class="gz">提到</span><span class="gi">/ˈmenʃn/</span></span>mentioned</span> it to everyone I <span class="ph" data-p="15" tabindex="0"><span class="pnh"><span class="pz">遇到</span><span class="pe">come across</span></span>came across</span>, <span class="w" data-w="49" data-audio="assets/audio/sonia/w/50-basically.mp3" tabindex="0"><span class="gl"><span class="gz">说白了</span><span class="gi">/ˈbeɪsɪkli/</span></span>basically</span> hoping for more and more <span class="w" data-w="36" data-audio="assets/audio/sonia/w/37-visitor.mp3" tabindex="0"><span class="gl"><span class="gz">访客</span><span class="gi">/ˈvɪzɪtə(r)/</span></span>visitors</span> to come and <span class="ph" data-p="16" tabindex="0"><span class="pnh"><span class="pz">找到乐趣</span><span class="pe">have fun</span></span>have fun</span> in reading.</span> 
+</p>
+</div>
+</section>
+<section id="quiz">
+<h2><span class="no">二</span>阅读理解题<small>先自己做，再展开答案</small></h2>
+<div class="q">
+<h3><span class="qn">1.</span>What can we learn from Paragraph 1?</h3>
+<p class="qzh">从第一段我们能了解到什么？</p>
+<ul class="opts">
+<li><b>A.</b>A woman stole a book.<span class="ozh">（一名女子偷了一本书。）</span></li>
+<li><b>B.</b>A woman was driving away.<span class="ozh">（一名女子正开车离开。）</span></li>
+<li class="ok"><b>C.</b>The author was a busy mother.<span class="ozh">（作者是一位忙碌的妈妈。）</span></li>
+<li><b>D.</b>The author worked in a library.<span class="ozh">（作者在一家图书馆工作。）</span></li>
+</ul>
+<details><summary>看答案与依据</summary>
+<p class="ans">答案：C</p>
+<p class="ev">依据句：<i>It was a warm fall day as I pulled open my front door, hurrying to pick up someone from somewhere, which is my daily existence as a mother of four kids.</i></p>
+<p class="ana">解析：细节题：第一段说她「急着去接人」，还说自己「作为四个孩子妈妈的日常」，说明她是位忙碌的妈妈，选 C。A 项错在把「从公共书架拿书」当成了偷书（这个书架就是让人免费拿书的）；B 项那辆车只是停着，不是开走；D 项原文没说她在那儿工作。</p>
+</details>
+</div>
+<div class="q">
+<h3><span class="qn">2.</span>What does the underlined word "spotted" in Paragraph 2 mean?</h3>
+<p class="qzh">第二段画线词 “spotted” 是什么意思？</p>
+<ul class="opts">
+<li class="ok"><b>A.</b>Noticed.<span class="ozh">（注意到了，看见了。）</span></li>
+<li><b>B.</b>Met.<span class="ozh">（遇见了（互相见面）。）</span></li>
+<li><b>C.</b>Joined.<span class="ozh">（加入了。）</span></li>
+<li><b>D.</b>Recognized.<span class="ozh">（认出了（原来就认识）。）</span></li>
+</ul>
+<details><summary>看答案与依据</summary>
+<p class="ans">答案：A</p>
+<p class="ev">依据句：<i>She looked up and spotted me.</i></p>
+<p class="ana">解析：猜词题：她正在看别人家前院的共享书架，一抬头「看见」了我，所以 spot = notice / see（看见、注意到），选 A。B 项 met 是双方碰面招呼；D 项 recognized 是「认出以前认识的人」，可她和作者并不认识，只是路过；C 项 joined 完全不沾边。</p>
+</details>
+</div>
+<div class="q">
+<h3><span class="qn">3.</span>Whenever the author moves, she will surely ______.</h3>
+<p class="qzh">每当作者搬家，她一定会 ______。</p>
+<ul class="opts">
+<li><b>A.</b>write to her family<span class="ozh">（给家人写信）</span></li>
+<li><b>B.</b>join the local book club<span class="ozh">（加入当地的读书俱乐部）</span></li>
+<li class="ok"><b>C.</b>take her books with her<span class="ozh">（把她的书一起带走）</span></li>
+<li><b>D.</b>send cards to new neighbors<span class="ozh">（给新邻居寄卡片）</span></li>
+</ul>
+<details><summary>看答案与依据</summary>
+<p class="ans">答案：C</p>
+<p class="ev">依据句：<i>I've been a member of a book club for at least 14 years, and heavy boxes of books have followed me on every move.</i></p>
+<p class="ana">解析：细节题：原句说「一箱箱沉甸甸的书每次搬家都跟着我」，也就是说她搬家一定把书带走，选 C。A 项把小时候父母给作家写信的事套到她身上；B 项原文只说她当了至少 14 年读书俱乐部会员，没说每到一个地方都去加入；D 项原文没提。</p>
+</details>
+</div>
+<div class="q">
+<h3><span class="qn">4.</span>What do we know about the bookcase?</h3>
+<p class="qzh">关于这个书架，我们能知道什么？</p>
+<ul class="opts">
+<li class="ok"><b>A.</b>It was a present to the author.<span class="ozh">（它是给作者的礼物。）</span></li>
+<li><b>B.</b>It was made by the author herself.<span class="ozh">（它是作者自己做的。）</span></li>
+<li><b>C.</b>It was a surprise from a book club.<span class="ozh">（它是读书俱乐部送的惊喜。）</span></li>
+<li><b>D.</b>It was bought from a famous writer.<span class="ozh">（它是从一位著名作家那里买的。）</span></li>
+</ul>
+<details><summary>看答案与依据</summary>
+<p class="ans">答案：A</p>
+<p class="ev">依据句：<i>Last February, my family members "surprised me" with a Little Free Library for my birthday.</i></p>
+<p class="ana">解析：细节题：原句说去年二月「家人」在她生日时用一座小小免费图书馆给了她一个惊喜，所以它是家人送的生日礼物，选 A。C 项错在送礼的是 family members（家人），不是 book club（文中只说她当过读书俱乐部会员）；B、D 原文都没提。</p>
+</details>
+</div>
+<div class="q">
+<h3><span class="qn">5.</span>The author ran the library to ______.</h3>
+<p class="qzh">作者经营（张罗）这个图书馆是为了 ______。</p>
+<ul class="opts">
+<li><b>A.</b>sell old books<span class="ozh">（卖旧书）</span></li>
+<li><b>B.</b>make new friends<span class="ozh">（交新朋友）</span></li>
+<li class="ok"><b>C.</b>share reading pleasure<span class="ozh">（分享阅读的乐趣）</span></li>
+<li><b>D.</b>earn respect from neighbors<span class="ozh">（赢得邻居的尊重）</span></li>
+</ul>
+<details><summary>看答案与依据</summary>
+<p class="ans">答案：C</p>
+<p class="ev">依据句：<i>I took pictures of the library, posted them online, and mentioned it to everyone I came across, basically hoping for more and more visitors to come and have fun in reading.</i></p>
+<p class="ana">解析：主旨/目的题：最后一句点明她的目的——「希望越来越多的访客来这儿，在阅读中找到乐趣」，也就是分享阅读的快乐，选 C。A 项错在共享书架不卖书、也不要人拿东西交换；B、D 原文没提，邻居来支持是图书馆开放后的结果，不是她办图书馆的目的。</p>
+</details>
+</div>
+</section>
+<section id="read">
+<h2><span class="no">三</span>逐句对照<small>点左边的 ▶ 朗读，点生词看释义</small></h2>
+<div class="legend">
+<span class="k-w"><i></i>生词 · 点一下看音标与例句</span>
+<label class="switch inline"><input type="checkbox" id="showNotes" checked> 显示译文与注解</label>
+</div>
+<div class="para">
+<div class="ptag">第 1 段</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/01.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">It was a warm <span class="w" data-w="0" data-audio="assets/audio/sonia/w/01-fall.mp3" tabindex="0">fall</span> day as I <span class="w" data-w="1" data-audio="assets/audio/sonia/w/02-pull.mp3" tabindex="0">pulled</span> open my front door, <span class="w" data-w="2" data-audio="assets/audio/sonia/w/03-hurry.mp3" tabindex="0">hurrying</span> to pick up someone from <span class="w" data-w="3" data-audio="assets/audio/sonia/w/04-somewhere.mp3" tabindex="0">somewhere</span>, which is my <span class="w" data-w="4" data-audio="assets/audio/sonia/w/05-daily.mp3" tabindex="0">daily</span> <span class="w" data-w="5" data-audio="assets/audio/sonia/w/06-existence.mp3" tabindex="0">existence</span> as a mother of four kids.</div>
+<div class="zh">那是一个温暖的秋日，我拉开前门，急着去某个地方接人——这就是我作为四个孩子妈妈的日常。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/01-pick-sb-up.mp3" aria-label="播放短语">▶</button>
+<b>pick sb up</b>
+<span class="pz">接某人</span>
+<span class="psep">·</span>
+<span class="px">I'll pick you up at six.</span>
+<span class="pz2">（我六点来接你。）</span>
+<span class="puse">用法：代词要放中间：pick me up / pick him up；句中拆开写成 pick up someone 也是可以的</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/02.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">As I <span class="w" data-w="6" data-audio="assets/audio/sonia/w/07-rush.mp3" tabindex="0">rushed</span> <span class="w" data-w="7" data-audio="assets/audio/sonia/w/08-toward.mp3" tabindex="0">toward</span> my car, there was a car <span class="w" data-w="8" data-audio="assets/audio/sonia/w/09-park.mp3" tabindex="0">parked</span> in front of my house and a woman was <span class="w" data-w="1" data-audio="assets/audio/sonia/w/02-pull.mp3" tabindex="0">pulling</span> a book from my Little Free Library, a sort of <span class="w" data-w="9" data-audio="assets/audio/sonia/w/10-public.mp3" tabindex="0">public</span> <span class="w" data-w="10" data-audio="assets/audio/sonia/w/11-bookcase.mp3" tabindex="0">bookcase</span> in my front <span class="w" data-w="11" data-audio="assets/audio/sonia/w/12-yard.mp3" tabindex="0">yard</span>.</div>
+<div class="zh">我朝车子冲过去时，看见我家门前停着一辆车，一位女士正从我的「小小免费图书馆」里抽出一本书；那是我家前院里的一种公共书架。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/02-in-front-of.mp3" aria-label="播放短语">▶</button>
+<b>in front of</b>
+<span class="pz">在…前面</span>
+<span class="psep">·</span>
+<span class="px">A car is parked in front of our house.</span>
+<span class="pz2">（一辆车停在我们家前面。）</span>
+<span class="puse">用法：in front of 在外部的前面；in the front of 在内部的前部，别混</span>
+</div>
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/03-a-sort-of.mp3" aria-label="播放短语">▶</button>
+<b>a sort of</b>
+<span class="pz">一种，可以说是…</span>
+<span class="psep">·</span>
+<span class="px">It is a sort of small library.</span>
+<span class="pz2">（它是一种小小的图书馆。）</span>
+<span class="puse">用法：sort 是 kind 的口语说法：a sort of public bookcase 一种公共书架</span>
+</div>
+</div>
+</div>
+</div>
+<div class="para">
+<div class="ptag">第 2 段</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/03.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">Not wanting to scare her off, I didn't <span class="w" data-w="12" data-audio="assets/audio/sonia/w/13-move.mp3" tabindex="0">move</span>.</div>
+<div class="zh">我不想把她吓跑，就没有动。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/04-scare-sb-off.mp3" aria-label="播放短语">▶</button>
+<b>scare sb off</b>
+<span class="pz">把某人吓跑</span>
+<span class="psep">·</span>
+<span class="px">Don't make noise, or you will scare the birds off.</span>
+<span class="pz2">（别出声，不然会把鸟吓跑。）</span>
+<span class="puse">用法：scare 使害怕，off 表离开；代词放中间：scare her off 把她吓跑</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/04.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">She looked up and <span class="w" data-w="13" data-audio="assets/audio/sonia/w/14-spot.mp3" tabindex="0">spotted</span> me.</div>
+<div class="zh">她抬起头，看见了我。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/05-look-up.mp3" aria-label="播放短语">▶</button>
+<b>look up</b>
+<span class="pz">抬起头；查找</span>
+<span class="psep">·</span>
+<span class="px">She looked up and smiled at me.</span>
+<span class="pz2">（她抬起头，朝我笑了笑。）</span>
+<span class="puse">用法：look up 有「抬头向上看」和「（在词典里）查找」两个意思；这里是她正在抽书，抬头看</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/05.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">"I just love your library," she said.</div>
+<div class="zh">「我太喜欢你的图书馆了，」她说。</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/06.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">It's like a <span class="w" data-w="14" data-audio="assets/audio/sonia/w/15-stranger.mp3" tabindex="0">stranger</span> telling you how <span class="w" data-w="15" data-audio="assets/audio/sonia/w/16-lovely.mp3" tabindex="0">lovely</span> your kid is.</div>
+<div class="zh">这就像一个陌生人夸你的孩子多可爱一样。</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/07.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">A big <span class="w" data-w="16" data-audio="assets/audio/sonia/w/17-smile.mp3" tabindex="0">smile</span> <span class="w" data-w="17" data-audio="assets/audio/sonia/w/18-spread.mp3" tabindex="0">spread</span> across my face.</div>
+<div class="zh">一个大大的笑容在我脸上散开。</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/08.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">"Take as many as you want," I <span class="w" data-w="18" data-audio="assets/audio/sonia/w/19-reply.mp3" tabindex="0">replied</span>.</div>
+<div class="zh">「你想拿多少就拿多少，」我回答。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/06-as-many-as-you-want.mp3" aria-label="播放短语">▶</button>
+<b>as many as you want</b>
+<span class="pz">你想拿多少就（拿多少）</span>
+<span class="psep">·</span>
+<span class="px">You can take as many as you want.</span>
+<span class="pz2">（你想拿多少就可以拿多少。）</span>
+<span class="puse">用法：as … as you want 你想…就…（要多少）；many 接可数名词复数</span>
+</div>
+</div>
+</div>
+</div>
+<div class="para">
+<div class="ptag">第 3 段</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/09.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">I've always loved to read.</div>
+<div class="zh">我一直都爱读书。</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/10.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">When I was a little girl, my <span class="w" data-w="19" data-audio="assets/audio/sonia/w/20-parent.mp3" tabindex="0">parents</span> wrote to all my <span class="w" data-w="20" data-audio="assets/audio/sonia/w/21-favorite.mp3" tabindex="0">favorite</span> <span class="w" data-w="21" data-audio="assets/audio/sonia/w/22-writer.mp3" tabindex="0">writers</span> to tell them what a <span class="w" data-w="22" data-audio="assets/audio/sonia/w/23-fan.mp3" tabindex="0">fan</span> I was—and they sent back thank-you cards and <span class="w" data-w="23" data-audio="assets/audio/sonia/w/24-sign.mp3" tabindex="0">signed</span> books.</div>
+<div class="zh">我还是个小女孩的时候，父母给我最喜欢的作家们都写了信，告诉他们我是多么忠实的粉丝——作家们还寄回了感谢卡和签名的书。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/07-write-to-sb.mp3" aria-label="播放短语">▶</button>
+<b>write to sb</b>
+<span class="pz">给某人写信</span>
+<span class="psep">·</span>
+<span class="px">I wrote to my favorite writer last year.</span>
+<span class="pz2">（去年我给我最喜欢的作家写了信。）</span>
+<span class="puse">用法：write to sb = write a letter to sb；write–wrote–written</span>
+</div>
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/08-send-back.mp3" aria-label="播放短语">▶</button>
+<b>send back</b>
+<span class="pz">寄回，回寄</span>
+<span class="psep">·</span>
+<span class="px">They sent back a thank-you card.</span>
+<span class="pz2">（他们寄回了一张感谢卡。）</span>
+<span class="puse">用法：send–sent–sent；send sth back 把…寄回；代词放中间：send it back</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/11.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">I've been a <span class="w" data-w="24" data-audio="assets/audio/sonia/w/25-member.mp3" tabindex="0">member</span> of a book <span class="w" data-w="25" data-audio="assets/audio/sonia/w/26-club.mp3" tabindex="0">club</span> for at least 14 years, and <span class="w" data-w="26" data-audio="assets/audio/sonia/w/27-heavy.mp3" tabindex="0">heavy</span> <span class="w" data-w="27" data-audio="assets/audio/sonia/w/28-box.mp3" tabindex="0">boxes</span> of books have <span class="w" data-w="28" data-audio="assets/audio/sonia/w/29-follow.mp3" tabindex="0">followed</span> me on every <span class="w" data-w="12" data-audio="assets/audio/sonia/w/13-move.mp3" tabindex="0">move</span>.</div>
+<div class="zh">我加入一个读书俱乐部至少 14 年了，每次搬家，一箱箱沉甸甸的书都跟着我。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/09-at-least.mp3" aria-label="播放短语">▶</button>
+<b>at least</b>
+<span class="pz">至少</span>
+<span class="psep">·</span>
+<span class="px">It takes at least two hours.</span>
+<span class="pz2">（这至少要两个小时。）</span>
+<span class="puse">用法：反义 at most 至多；for at least 14 years 至少 14 年</span>
+</div>
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/10-on-every-move.mp3" aria-label="播放短语">▶</button>
+<b>on every move</b>
+<span class="pz">每次搬家</span>
+<span class="psep">·</span>
+<span class="px">The old box went with us on every move.</span>
+<span class="pz2">（那个旧箱子每次搬家都跟着我们。）</span>
+<span class="puse">用法：move 在这里作名词「搬家」；on 表示「在…的时候/场合」</span>
+</div>
+</div>
+</div>
+</div>
+<div class="para">
+<div class="ptag">第 4 段</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/12.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">This library was a <span class="w" data-w="29" data-audio="assets/audio/sonia/w/30-special.mp3" tabindex="0">special</span> <span class="w" data-w="30" data-audio="assets/audio/sonia/w/31-gift.mp3" tabindex="0">gift</span> for me.</div>
+<div class="zh">这个图书馆是给我的特别礼物。</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/13.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">Last February, my family members "<span class="w" data-w="31" data-audio="assets/audio/sonia/w/32-surprise.mp3" tabindex="0">surprised</span> me" with a Little Free Library for my <span class="w" data-w="32" data-audio="assets/audio/sonia/w/33-birthday.mp3" tabindex="0">birthday</span>.</div>
+<div class="zh">去年二月，我的家人用一座「小小免费图书馆」给我过生日，给了我一个「惊喜」。</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/14.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">It is <span class="w" data-w="33" data-audio="assets/audio/sonia/w/34-actually.mp3" tabindex="0">actually</span> a <span class="w" data-w="34" data-audio="assets/audio/sonia/w/35-booksharing.mp3" tabindex="0">booksharing</span> <span class="w" data-w="35" data-audio="assets/audio/sonia/w/36-shelf.mp3" tabindex="0">shelf</span>, where <span class="w" data-w="36" data-audio="assets/audio/sonia/w/37-visitor.mp3" tabindex="0">visitors</span> can take a book and don't have to <span class="w" data-w="37" data-audio="assets/audio/sonia/w/38-return.mp3" tabindex="0">return</span> it or <span class="w" data-w="38" data-audio="assets/audio/sonia/w/39-leave.mp3" tabindex="0">leave</span> anything in exchange.</div>
+<div class="zh">它其实是一个图书共享架：来访者可以拿走一本书，不必还回来，也不必留下任何东西作为交换。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/11-don-t-have-to.mp3" aria-label="播放短语">▶</button>
+<b>don't have to</b>
+<span class="pz">不必，不用</span>
+<span class="psep">·</span>
+<span class="px">You don't have to bring any food.</span>
+<span class="pz2">（你不必带任何食物。）</span>
+<span class="puse">用法：don't have to 不必（可做可不做）；mustn't 千万不要（不能做），两个别混</span>
+</div>
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/12-in-exchange.mp3" aria-label="播放短语">▶</button>
+<b>in exchange</b>
+<span class="pz">作为交换</span>
+<span class="psep">·</span>
+<span class="px">They gave us books in exchange for old toys.</span>
+<span class="pz2">（他们给我们书，用来交换旧玩具。）</span>
+<span class="puse">用法：in exchange for sth 作为对…的交换；leave anything in exchange 留下东西作交换</span>
+</div>
+</div>
+</div>
+</div>
+<div class="para">
+<div class="ptag">第 5 段</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/15.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">The library, <span class="w" data-w="39" data-audio="assets/audio/sonia/w/40-stand.mp3" tabindex="0">standing</span> between my <span class="w" data-w="40" data-audio="assets/audio/sonia/w/41-mailbox.mp3" tabindex="0">mailbox</span> and my <span class="w" data-w="41" data-audio="assets/audio/sonia/w/42-neighbor.mp3" tabindex="0">neighbor's</span>, <span class="w" data-w="42" data-audio="assets/audio/sonia/w/43-officially.mp3" tabindex="0">officially</span> opened on April 26, 2021.</div>
+<div class="zh">这个图书馆立在我的信箱和邻居家的信箱之间，于 2021 年 4 月 26 日正式开放。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/13-stand-between.mp3" aria-label="播放短语">▶</button>
+<b>stand between</b>
+<span class="pz">立在…之间</span>
+<span class="psep">·</span>
+<span class="px">The shelf stands between the two doors.</span>
+<span class="pz2">（那个架子立在两扇门之间。）</span>
+<span class="puse">用法：between 用于「两者之间」；among 用于三者以上；这里是书架立在我的信箱和邻居信箱之间</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/16.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">On that day a lot of my <span class="w" data-w="41" data-audio="assets/audio/sonia/w/42-neighbor.mp3" tabindex="0">neighbors</span> came, <span class="w" data-w="43" data-audio="assets/audio/sonia/w/44-excited.mp3" tabindex="0">excited</span> and <span class="w" data-w="44" data-audio="assets/audio/sonia/w/45-supportive.mp3" tabindex="0">supportive</span>.</div>
+<div class="zh">那天很多邻居都来了，既兴奋又支持。</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/17.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en"><span class="w" data-w="45" data-audio="assets/audio/sonia/w/46-encourage.mp3" tabindex="0">Encouraged</span> by this, I wanted it to <span class="w" data-w="46" data-audio="assets/audio/sonia/w/47-attract.mp3" tabindex="0">attract</span> more <span class="w" data-w="47" data-audio="assets/audio/sonia/w/48-attention.mp3" tabindex="0">attention</span>.</div>
+<div class="zh">受到这件事的鼓舞，我想让它吸引更多注意。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/14-be-encouraged-by.mp3" aria-label="播放短语">▶</button>
+<b>be encouraged by</b>
+<span class="pz">受到…的鼓舞</span>
+<span class="psep">·</span>
+<span class="px">Encouraged by her words, I kept trying.</span>
+<span class="pz2">（受到她的话鼓舞，我继续尝试。）</span>
+<span class="puse">用法：原句 Encouraged by this 是过去分词短语作状语，说明原因；主动说法是 This encouraged me.</span>
+</div>
+</div>
+</div>
+<div class="s row-hide">
+<button class="play" type="button" data-play="assets/audio/sonia/s/18.mp3" aria-label="播放这句">▶</button>
+<button class="snote off" type="button" aria-pressed="false" aria-label="显示或隐藏这句的译文与注解" title="显示 / 隐藏这句的译文与注解">译</button>
+<div class="en">I took pictures of the library, posted them online, and <span class="w" data-w="48" data-audio="assets/audio/sonia/w/49-mention.mp3" tabindex="0">mentioned</span> it to everyone I came across, <span class="w" data-w="49" data-audio="assets/audio/sonia/w/50-basically.mp3" tabindex="0">basically</span> hoping for more and more <span class="w" data-w="36" data-audio="assets/audio/sonia/w/37-visitor.mp3" tabindex="0">visitors</span> to come and have fun in reading.</div>
+<div class="zh">我给图书馆拍了照片、发到网上，还向我遇到的每个人提起它，说白了就是希望越来越多的访客来这儿，在阅读中找到乐趣。</div>
+<div class="pnotes">
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/15-take-pictures-of.mp3" aria-label="播放短语">▶</button>
+<b>take pictures of</b>
+<span class="pz">给…拍照</span>
+<span class="psep">·</span>
+<span class="px">I took pictures of the garden.</span>
+<span class="pz2">（我给花园拍了照片。）</span>
+<span class="puse">用法：take pictures of sth 给…拍照片；take–took–taken；也可说 take photos of</span>
+</div>
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/16-come-across.mp3" aria-label="播放短语">▶</button>
+<b>come across</b>
+<span class="pz">偶然遇到，碰见</span>
+<span class="psep">·</span>
+<span class="px">I came across an old friend yesterday.</span>
+<span class="pz2">（我昨天偶然遇到一位老朋友。）</span>
+<span class="puse">用法：come–came–come；across 是介词，后面直接接人或物；与 run into 意思相近</span>
+</div>
+<div class="pnote">
+<button class="pmini" type="button" data-play="assets/audio/sonia/p/17-have-fun.mp3" aria-label="播放短语">▶</button>
+<b>have fun</b>
+<span class="pz">玩得开心，享受乐趣</span>
+<span class="psep">·</span>
+<span class="px">They had fun playing in the park.</span>
+<span class="pz2">（他们在公园里玩得很开心。）</span>
+<span class="puse">用法：have fun 后面接 doing：have fun in reading 在阅读中找到乐趣；fun 是不可数名词</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="words">
+<h2><span class="no">四</span>重点生词<small>点 ▶ 听发音</small></h2>
+<p class="hint">音标为美式音标（IPA）；<span class="star">★</span> 为初中一年级高频、必须会拼写和使用的核心词。</p>
+<div class="tablewrap"><table>
+<thead><tr><th>#</th><th>单词</th><th>音标</th><th>词性</th><th>释义</th><th>例句 / 译文</th></tr></thead>
+<tbody>
+<tr>
+<td class="num">1</td>
+<td class="word"><b>fall</b><button class="mini" type="button" data-play="assets/audio/sonia/w/01-fall.mp3" aria-label="播放 fall">▶</button></td>
+<td class="ipa">/fɔːl/</td>
+<td class="pos">n. / v.</td>
+<td class="zh">秋天；落下<div class="tform"><b>fall</b><i>整体记忆（古英语 feallan「落下」；秋天是落叶之季）</i></div><div class="tinf"><b>变形</b> 过去式 fell；过去分词 fallen；现在分词 falling；三单 falls</div></td>
+<td class="ex"><span class="en">The leaves turn yellow in fall.</span><span class="zh">秋天树叶变黄。</span></td>
+</tr>
+<tr>
+<td class="num">2</td>
+<td class="word"><b>pull</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/02-pull.mp3" aria-label="播放 pull">▶</button></td>
+<td class="ipa">/pʊl/</td>
+<td class="pos">v.</td>
+<td class="zh">拉，拽，抽<div class="tform"><b>pull</b><i>整体记忆（古英语 pullian「拔」）</i></div><div class="tinf"><b>变形</b> 过去式 pulled；过去分词 pulled；现在分词 pulling；三单 pulls</div></td>
+<td class="ex"><span class="en">She pulled the door open.</span><span class="zh">她把门拉开了。</span></td>
+</tr>
+<tr>
+<td class="num">3</td>
+<td class="word"><b>hurry</b><button class="mini" type="button" data-play="assets/audio/sonia/w/03-hurry.mp3" aria-label="播放 hurry">▶</button></td>
+<td class="ipa">/ˈhɜːri/</td>
+<td class="pos">v. / n.</td>
+<td class="zh">赶紧，匆忙；匆忙<div class="tform"><b>hurry</b><i>整体记忆（古英语 hurian「急行」）</i></div><div class="tinf"><b>变形</b> 过去式 hurried；过去分词 hurried；现在分词 hurrying；三单 hurries（y 变 i）</div></td>
+<td class="ex"><span class="en">I hurried to catch the bus.</span><span class="zh">我赶紧去赶公交车。</span></td>
+</tr>
+<tr>
+<td class="num">4</td>
+<td class="word"><b>somewhere</b><button class="mini" type="button" data-play="assets/audio/sonia/w/04-somewhere.mp3" aria-label="播放 somewhere">▶</button></td>
+<td class="ipa">/ˈsʌmweə(r)/</td>
+<td class="pos">adv.</td>
+<td class="zh">某处，某个地方<div class="tform"><b>some</b><i>某</i><span class="tplus">+</span><b>where</b><i>哪里</i></div></td>
+<td class="ex"><span class="en">My keys must be somewhere in the room.</span><span class="zh">我的钥匙一定在房间的某个地方。</span></td>
+</tr>
+<tr>
+<td class="num">5</td>
+<td class="word"><b>daily</b><button class="mini" type="button" data-play="assets/audio/sonia/w/05-daily.mp3" aria-label="播放 daily">▶</button></td>
+<td class="ipa">/ˈdeɪli/</td>
+<td class="pos">adj. / adv.</td>
+<td class="zh">每日的，日常的；每天<div class="tform"><b>day</b><i>一天</i><span class="tplus">+</span><b>-ly</b><i>形容词后缀（表「每…的」）</i></div></td>
+<td class="ex"><span class="en">Reading is part of my daily life.</span><span class="zh">阅读是我日常生活的一部分。</span></td>
+</tr>
+<tr>
+<td class="num">6</td>
+<td class="word"><b>existence</b><button class="mini" type="button" data-play="assets/audio/sonia/w/06-existence.mp3" aria-label="播放 existence">▶</button></td>
+<td class="ipa">/ɪɡˈzɪstəns/</td>
+<td class="pos">n.</td>
+<td class="zh">存在；生活，生存状态<div class="tform"><b>exist</b><i>存在</i><span class="tplus">+</span><b>-ence</b><i>名词后缀</i></div></td>
+<td class="ex"><span class="en">They lead a quiet existence in the countryside.</span><span class="zh">他们在乡下过着平静的生活。</span></td>
+</tr>
+<tr>
+<td class="num">7</td>
+<td class="word"><b>rush</b><button class="mini" type="button" data-play="assets/audio/sonia/w/07-rush.mp3" aria-label="播放 rush">▶</button></td>
+<td class="ipa">/rʌʃ/</td>
+<td class="pos">v. / n.</td>
+<td class="zh">冲，赶紧走；匆忙<div class="tform"><b>rush</b><i>整体记忆（古法语 ruser「急冲」）</i></div><div class="tinf"><b>变形</b> 过去式 rushed；过去分词 rushed；现在分词 rushing；三单 rushes</div></td>
+<td class="ex"><span class="en">She rushed to school this morning.</span><span class="zh">她今天早上冲去了学校。</span></td>
+</tr>
+<tr>
+<td class="num">8</td>
+<td class="word"><b>toward</b><button class="mini" type="button" data-play="assets/audio/sonia/w/08-toward.mp3" aria-label="播放 toward">▶</button></td>
+<td class="ipa">/təˈwɔːd/</td>
+<td class="pos">prep.</td>
+<td class="zh">朝，向<div class="tform"><b>to</b><i>向</i><span class="tplus">+</span><b>-ward</b><i>表方向的后缀</i></div></td>
+<td class="ex"><span class="en">He walked toward the door.</span><span class="zh">他朝门口走去。</span></td>
+</tr>
+<tr>
+<td class="num">9</td>
+<td class="word"><b>park</b><button class="mini" type="button" data-play="assets/audio/sonia/w/09-park.mp3" aria-label="播放 park">▶</button></td>
+<td class="ipa">/pɑːk/</td>
+<td class="pos">v. / n.</td>
+<td class="zh">停车；公园<div class="tform"><b>park</b><i>整体记忆（古法语 parc「围起来的园子」，后引申为把车停在圈定的地方）</i></div><div class="tinf"><b>变形</b> 过去式 parked；过去分词 parked；现在分词 parking；三单 parks</div></td>
+<td class="ex"><span class="en">A car is parked in front of our house.</span><span class="zh">一辆车停在我们家前面。</span></td>
+</tr>
+<tr>
+<td class="num">10</td>
+<td class="word"><b>public</b><button class="mini" type="button" data-play="assets/audio/sonia/w/10-public.mp3" aria-label="播放 public">▶</button></td>
+<td class="ipa">/ˈpʌblɪk/</td>
+<td class="pos">adj. / n.</td>
+<td class="zh">公共的；公众<div class="tform"><b>public</b><i>整体记忆（拉丁 publicus「属于人民的」）</i></div></td>
+<td class="ex"><span class="en">The library is a public place.</span><span class="zh">图书馆是一个公共场所。</span></td>
+</tr>
+<tr>
+<td class="num">11</td>
+<td class="word"><b>bookcase</b><button class="mini" type="button" data-play="assets/audio/sonia/w/11-bookcase.mp3" aria-label="播放 bookcase">▶</button></td>
+<td class="ipa">/ˈbʊkkeɪs/</td>
+<td class="pos">n.</td>
+<td class="zh">书柜，书架<div class="tform"><b>book</b><i>书</i><span class="tplus">+</span><b>case</b><i>柜子，箱子</i></div></td>
+<td class="ex"><span class="en">There is a bookcase beside my desk.</span><span class="zh">我书桌旁有一个书柜。</span></td>
+</tr>
+<tr>
+<td class="num">12</td>
+<td class="word"><b>yard</b><button class="mini" type="button" data-play="assets/audio/sonia/w/12-yard.mp3" aria-label="播放 yard">▶</button></td>
+<td class="ipa">/jɑːd/</td>
+<td class="pos">n.</td>
+<td class="zh">院子<div class="tform"><b>yard</b><i>整体记忆（古英语 geard「围起来的地方」）</i></div></td>
+<td class="ex"><span class="en">The children are playing in the yard.</span><span class="zh">孩子们正在院子里玩。</span></td>
+</tr>
+<tr>
+<td class="num">13</td>
+<td class="word"><b>move</b><button class="mini" type="button" data-play="assets/audio/sonia/w/13-move.mp3" aria-label="播放 move">▶</button></td>
+<td class="ipa">/muːv/</td>
+<td class="pos">v. / n.</td>
+<td class="zh">移动；感动；搬家<div class="tform"><b>move</b><i>整体记忆（拉丁 movere「动」）</i></div><div class="tinf"><b>变形</b> 过去式 moved；过去分词 moved；现在分词 moving；三单 moves</div></td>
+<td class="ex"><span class="en">We moved to a new city last year.</span><span class="zh">我们去年搬到了一座新城市。</span></td>
+</tr>
+<tr>
+<td class="num">14</td>
+<td class="word"><b>spot</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/14-spot.mp3" aria-label="播放 spot">▶</button></td>
+<td class="ipa">/spɒt/</td>
+<td class="pos">v. / n.</td>
+<td class="zh">注意到，发现；斑点<div class="tform"><b>spot</b><i>整体记忆（古英语 spot「斑点」，在人群里认出那一点）</i></div><div class="tinf"><b>变形</b> 过去式 spotted；过去分词 spotted；现在分词 spotting；三单 spots（t 双写）</div></td>
+<td class="ex"><span class="en">I spotted my friend in the crowd.</span><span class="zh">我在人群里一眼看到了我的朋友。</span></td>
+</tr>
+<tr>
+<td class="num">15</td>
+<td class="word"><b>stranger</b><button class="mini" type="button" data-play="assets/audio/sonia/w/15-stranger.mp3" aria-label="播放 stranger">▶</button></td>
+<td class="ipa">/ˈstreɪndʒə(r)/</td>
+<td class="pos">n.</td>
+<td class="zh">陌生人<div class="tform"><b>strange</b><i>陌生的；奇怪的</i><span class="tplus">+</span><b>-er</b><i>表人的后缀</i></div></td>
+<td class="ex"><span class="en">Never talk to a stranger.</span><span class="zh">千万不要跟陌生人说话。</span></td>
+</tr>
+<tr>
+<td class="num">16</td>
+<td class="word"><b>lovely</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/16-lovely.mp3" aria-label="播放 lovely">▶</button></td>
+<td class="ipa">/ˈlʌvli/</td>
+<td class="pos">adj.</td>
+<td class="zh">可爱的，美好的<div class="tform"><b>love</b><i>爱</i><span class="tplus">+</span><b>-ly</b><i>形容词后缀（-ly 结尾不一定是副词）</i></div><div class="tinf"><b>变形</b> 比较级 lovelier；最高级 loveliest</div></td>
+<td class="ex"><span class="en">What a lovely garden!</span><span class="zh">多可爱的花园啊！</span></td>
+</tr>
+<tr>
+<td class="num">17</td>
+<td class="word"><b>smile</b><button class="mini" type="button" data-play="assets/audio/sonia/w/17-smile.mp3" aria-label="播放 smile">▶</button></td>
+<td class="ipa">/smaɪl/</td>
+<td class="pos">n. / v.</td>
+<td class="zh">微笑<div class="tform"><b>smile</b><i>整体记忆（早期英语「笑」，与拉丁 mirari 惊奇同源）</i></div><div class="tinf"><b>变形</b> 过去式 smiled；过去分词 smiled；现在分词 smiling；三单 smiles</div></td>
+<td class="ex"><span class="en">She gave me a warm smile.</span><span class="zh">她给了我一个温暖的微笑。</span></td>
+</tr>
+<tr>
+<td class="num">18</td>
+<td class="word"><b>spread</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/18-spread.mp3" aria-label="播放 spread">▶</button></td>
+<td class="ipa">/spred/</td>
+<td class="pos">v.</td>
+<td class="zh">展开，蔓延；传播<div class="tform"><b>spread</b><i>整体记忆（古英语 -sprǣdan「铺开」，三态同形）</i></div><div class="tinf"><b>变形</b> 过去式 spread；过去分词 spread；现在分词 spreading；三单 spreads</div></td>
+<td class="ex"><span class="en">The news spread quickly.</span><span class="zh">消息很快就传开了。</span></td>
+</tr>
+<tr>
+<td class="num">19</td>
+<td class="word"><b>reply</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/19-reply.mp3" aria-label="播放 reply">▶</button></td>
+<td class="ipa">/rɪˈplaɪ/</td>
+<td class="pos">v. / n.</td>
+<td class="zh">回答，答复<div class="tform"><b>re-</b><i>回</i><span class="tplus">+</span><b>ply</b><i>折（拉丁 plicare），折回去 → 回话</i></div><div class="tinf"><b>变形</b> 过去式 replied；过去分词 replied；现在分词 replying；三单 replies（y 变 i）</div></td>
+<td class="ex"><span class="en">He replied to my email at once.</span><span class="zh">他立刻回复了我的邮件。</span></td>
+</tr>
+<tr>
+<td class="num">20</td>
+<td class="word"><b>parent</b><button class="mini" type="button" data-play="assets/audio/sonia/w/20-parent.mp3" aria-label="播放 parent">▶</button></td>
+<td class="ipa">/ˈpeərənt/</td>
+<td class="pos">n.</td>
+<td class="zh">父亲或母亲，家长<div class="tform"><b>parent</b><i>整体记忆（拉丁 parens「生养者」）</i></div></td>
+<td class="ex"><span class="en">My parents are both teachers.</span><span class="zh">我父母都是老师。</span></td>
+</tr>
+<tr>
+<td class="num">21</td>
+<td class="word"><b>favorite</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/21-favorite.mp3" aria-label="播放 favorite">▶</button></td>
+<td class="ipa">/ˈfeɪvərɪt/</td>
+<td class="pos">adj. / n.</td>
+<td class="zh">最喜欢的；最爱的人或物<div class="tform"><b>favor</b><i>喜爱</i><span class="tplus">+</span><b>-ite</b><i>形容词后缀</i></div></td>
+<td class="ex"><span class="en">English is my favorite subject.</span><span class="zh">英语是我最喜欢的科目。</span></td>
+</tr>
+<tr>
+<td class="num">22</td>
+<td class="word"><b>writer</b><button class="mini" type="button" data-play="assets/audio/sonia/w/22-writer.mp3" aria-label="播放 writer">▶</button></td>
+<td class="ipa">/ˈraɪtə(r)/</td>
+<td class="pos">n.</td>
+<td class="zh">作家，作者<div class="tform"><b>write</b><i>写</i><span class="tplus">+</span><b>-er</b><i>表人的后缀（去掉 e）</i></div></td>
+<td class="ex"><span class="en">She wants to be a writer.</span><span class="zh">她想成为一名作家。</span></td>
+</tr>
+<tr>
+<td class="num">23</td>
+<td class="word"><b>fan</b><button class="mini" type="button" data-play="assets/audio/sonia/w/23-fan.mp3" aria-label="播放 fan">▶</button></td>
+<td class="ipa">/fæn/</td>
+<td class="pos">n.</td>
+<td class="zh">迷，粉丝；扇子<div class="tform"><b>fan</b><i>整体记忆（fanatic 狂热者的缩写）</i></div></td>
+<td class="ex"><span class="en">I am a big fan of basketball.</span><span class="zh">我是篮球的铁杆球迷。</span></td>
+</tr>
+<tr>
+<td class="num">24</td>
+<td class="word"><b>sign</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/24-sign.mp3" aria-label="播放 sign">▶</button></td>
+<td class="ipa">/saɪn/</td>
+<td class="pos">v. / n.</td>
+<td class="zh">签名；标志，符号<div class="tform"><b>sign</b><i>整体记忆（拉丁 signum「记号」）</i></div><div class="tinf"><b>变形</b> 过去式 signed；过去分词 signed；现在分词 signing；三单 signs</div></td>
+<td class="ex"><span class="en">The writer signed the book for me.</span><span class="zh">那位作家为我签了名。</span></td>
+</tr>
+<tr>
+<td class="num">25</td>
+<td class="word"><b>member</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/25-member.mp3" aria-label="播放 member">▶</button></td>
+<td class="ipa">/ˈmembə(r)/</td>
+<td class="pos">n.</td>
+<td class="zh">成员，会员<div class="tform"><b>member</b><i>整体记忆（拉丁 membrum「一部分」）</i></div></td>
+<td class="ex"><span class="en">She is a member of our reading club.</span><span class="zh">她是我们读书会的成员。</span></td>
+</tr>
+<tr>
+<td class="num">26</td>
+<td class="word"><b>club</b><button class="mini" type="button" data-play="assets/audio/sonia/w/26-club.mp3" aria-label="播放 club">▶</button></td>
+<td class="ipa">/klʌb/</td>
+<td class="pos">n.</td>
+<td class="zh">俱乐部，社团<div class="tform"><b>club</b><i>整体记忆（古北欧语 klubba「木棒」，早期指聚在一起的一伙人）</i></div></td>
+<td class="ex"><span class="en">He joined the English club this term.</span><span class="zh">他这学期加入了英语社。</span></td>
+</tr>
+<tr>
+<td class="num">27</td>
+<td class="word"><b>heavy</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/27-heavy.mp3" aria-label="播放 heavy">▶</button></td>
+<td class="ipa">/ˈhevi/</td>
+<td class="pos">adj.</td>
+<td class="zh">重的，沉的<div class="tform"><b>heav(e)</b><i>重（古英语 hefig）</i><span class="tplus">+</span><b>-y</b><i>形容词后缀</i></div><div class="tinf"><b>变形</b> 比较级 heavier；最高级 heaviest</div></td>
+<td class="ex"><span class="en">The box is too heavy for me.</span><span class="zh">这个箱子对我来说太重了。</span></td>
+</tr>
+<tr>
+<td class="num">28</td>
+<td class="word"><b>box</b><button class="mini" type="button" data-play="assets/audio/sonia/w/28-box.mp3" aria-label="播放 box">▶</button></td>
+<td class="ipa">/bɒks/</td>
+<td class="pos">n.</td>
+<td class="zh">箱子，盒子<div class="tform"><b>box</b><i>整体记忆（古英语 box「黄杨木盒」）</i></div></td>
+<td class="ex"><span class="en">There are two boxes of books under the bed.</span><span class="zh">床下有两箱书。</span></td>
+</tr>
+<tr>
+<td class="num">29</td>
+<td class="word"><b>follow</b><button class="mini" type="button" data-play="assets/audio/sonia/w/29-follow.mp3" aria-label="播放 follow">▶</button></td>
+<td class="ipa">/ˈfɒləʊ/</td>
+<td class="pos">v.</td>
+<td class="zh">跟随；接着；听懂<div class="tform"><b>follow</b><i>整体记忆（古英语 folgian「跟随」）</i></div><div class="tinf"><b>变形</b> 过去式 followed；过去分词 followed；现在分词 following；三单 follows</div></td>
+<td class="ex"><span class="en">My dog follows me everywhere.</span><span class="zh">我的狗到哪儿都跟着我。</span></td>
+</tr>
+<tr>
+<td class="num">30</td>
+<td class="word"><b>special</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/30-special.mp3" aria-label="播放 special">▶</button></td>
+<td class="ipa">/ˈspeʃl/</td>
+<td class="pos">adj.</td>
+<td class="zh">特别的，特殊的<div class="tform"><b>speci</b><i>种类，外观（拉丁 species）</i><span class="tplus">+</span><b>-al</b><i>形容词后缀：属于某一类的 → 特别的</i></div><div class="tinf"><b>变形</b> 比较级 more special；最高级 most special</div></td>
+<td class="ex"><span class="en">This is a special day for me.</span><span class="zh">今天对我来说是特别的一天。</span></td>
+</tr>
+<tr>
+<td class="num">31</td>
+<td class="word"><b>gift</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/31-gift.mp3" aria-label="播放 gift">▶</button></td>
+<td class="ipa">/ɡɪft/</td>
+<td class="pos">n.</td>
+<td class="zh">礼物；天赋<div class="tform"><b>gift</b><i>整体记忆（古北欧语 gift「赠予」，与 give 同源）</i></div></td>
+<td class="ex"><span class="en">She gave me a nice gift.</span><span class="zh">她送了我一份漂亮的礼物。</span></td>
+</tr>
+<tr>
+<td class="num">32</td>
+<td class="word"><b>surprise</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/32-surprise.mp3" aria-label="播放 surprise">▶</button></td>
+<td class="ipa">/səˈpraɪz/</td>
+<td class="pos">v. / n.</td>
+<td class="zh">使惊讶；惊喜<div class="tform"><b>sur-</b><i>在上面，突然</i><span class="tplus">+</span><b>prise</b><i>抓住（拉丁 prehendere）：突然抓住 → 惊讶</i></div><div class="tinf"><b>变形</b> 过去式 surprised；过去分词 surprised；现在分词 surprising；三单 surprises</div></td>
+<td class="ex"><span class="en">They surprised her with a birthday party.</span><span class="zh">他们用一场生日派给她惊喜。</span></td>
+</tr>
+<tr>
+<td class="num">33</td>
+<td class="word"><b>birthday</b><button class="mini" type="button" data-play="assets/audio/sonia/w/33-birthday.mp3" aria-label="播放 birthday">▶</button></td>
+<td class="ipa">/ˈbɜːθdeɪ/</td>
+<td class="pos">n.</td>
+<td class="zh">生日<div class="tform"><b>birth</b><i>出生</i><span class="tplus">+</span><b>day</b><i>日子</i></div></td>
+<td class="ex"><span class="en">My birthday is on May 1st.</span><span class="zh">我的生日在五月一日。</span></td>
+</tr>
+<tr>
+<td class="num">34</td>
+<td class="word"><b>actually</b><button class="mini" type="button" data-play="assets/audio/sonia/w/34-actually.mp3" aria-label="播放 actually">▶</button></td>
+<td class="ipa">/ˈæktʃuəli/</td>
+<td class="pos">adv.</td>
+<td class="zh">实际上，其实<div class="tform"><b>actual</b><i>实际的</i><span class="tplus">+</span><b>-ly</b><i>副词后缀</i></div></td>
+<td class="ex"><span class="en">He looks young, but he is actually forty.</span><span class="zh">他看起来年轻，其实已经四十岁了。</span></td>
+</tr>
+<tr>
+<td class="num">35</td>
+<td class="word"><b>booksharing</b><button class="mini" type="button" data-play="assets/audio/sonia/w/35-booksharing.mp3" aria-label="播放 booksharing">▶</button></td>
+<td class="ipa">/ˈbʊkʃeərɪŋ/</td>
+<td class="pos">n.</td>
+<td class="zh">图书共享<div class="tform"><b>book</b><i>书</i><span class="tplus">+</span><b>shar(e)</b><i>分享</i><span class="tplus">+</span><b>-ing</b><i>名词词尾</i></div></td>
+<td class="ex"><span class="en">The booksharing shelf is free for everyone.</span><span class="zh">这个共享书架对所有人免费开放。</span></td>
+</tr>
+<tr>
+<td class="num">36</td>
+<td class="word"><b>shelf</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/36-shelf.mp3" aria-label="播放 shelf">▶</button></td>
+<td class="ipa">/ʃelf/</td>
+<td class="pos">n.</td>
+<td class="zh">架子，搁板<div class="tform"><b>shelf</b><i>整体记忆（古英语 scylfe「平台」）</i></div></td>
+<td class="ex"><span class="en">The books are on the top shelf.</span><span class="zh">书在最上层的架子上。</span></td>
+</tr>
+<tr>
+<td class="num">37</td>
+<td class="word"><b>visitor</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/37-visitor.mp3" aria-label="播放 visitor">▶</button></td>
+<td class="ipa">/ˈvɪzɪtə(r)/</td>
+<td class="pos">n.</td>
+<td class="zh">来访者，访客<div class="tform"><b>visit</b><i>参观，访问</i><span class="tplus">+</span><b>-or</b><i>表人的后缀</i></div></td>
+<td class="ex"><span class="en">The garden is open to visitors.</span><span class="zh">这个花园对游客开放。</span></td>
+</tr>
+<tr>
+<td class="num">38</td>
+<td class="word"><b>return</b><button class="mini" type="button" data-play="assets/audio/sonia/w/38-return.mp3" aria-label="播放 return">▶</button></td>
+<td class="ipa">/rɪˈtɜːn/</td>
+<td class="pos">v. / n.</td>
+<td class="zh">归还；返回<div class="tform"><b>re-</b><i>回</i><span class="tplus">+</span><b>turn</b><i>转</i></div><div class="tinf"><b>变形</b> 过去式 returned；过去分词 returned；现在分词 returning；三单 returns</div></td>
+<td class="ex"><span class="en">Please return the book by Friday.</span><span class="zh">请在周五前归还这本书。</span></td>
+</tr>
+<tr>
+<td class="num">39</td>
+<td class="word"><b>leave</b><button class="mini" type="button" data-play="assets/audio/sonia/w/39-leave.mp3" aria-label="播放 leave">▶</button></td>
+<td class="ipa">/liːv/</td>
+<td class="pos">v.</td>
+<td class="zh">留下；离开<div class="tform"><b>leave</b><i>整体记忆（古英语 lǣfan「留下」）</i></div><div class="tinf"><b>变形</b> 过去式 left；过去分词 left；现在分词 leaving；三单 leaves</div></td>
+<td class="ex"><span class="en">He left a note on the desk.</span><span class="zh">他在桌上留了一张便条。</span></td>
+</tr>
+<tr>
+<td class="num">40</td>
+<td class="word"><b>stand</b><button class="mini" type="button" data-play="assets/audio/sonia/w/40-stand.mp3" aria-label="播放 stand">▶</button></td>
+<td class="ipa">/stænd/</td>
+<td class="pos">v.</td>
+<td class="zh">站立；位于<div class="tform"><b>stand</b><i>整体记忆（古英语 standan）</i></div><div class="tinf"><b>变形</b> 过去式 stood；过去分词 stood；现在分词 standing；三单 stands</div></td>
+<td class="ex"><span class="en">The bookcase stands beside the window.</span><span class="zh">书柜立在窗边。</span></td>
+</tr>
+<tr>
+<td class="num">41</td>
+<td class="word"><b>mailbox</b><button class="mini" type="button" data-play="assets/audio/sonia/w/41-mailbox.mp3" aria-label="播放 mailbox">▶</button></td>
+<td class="ipa">/ˈmeɪlbɒks/</td>
+<td class="pos">n.</td>
+<td class="zh">邮箱，信箱<div class="tform"><b>mail</b><i>邮件</i><span class="tplus">+</span><b>box</b><i>箱子</i></div></td>
+<td class="ex"><span class="en">There is a letter in the mailbox.</span><span class="zh">邮箱里有一封信。</span></td>
+</tr>
+<tr>
+<td class="num">42</td>
+<td class="word"><b>neighbor</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/42-neighbor.mp3" aria-label="播放 neighbor">▶</button></td>
+<td class="ipa">/ˈneɪbə(r)/</td>
+<td class="pos">n.</td>
+<td class="zh">邻居<div class="tform"><b>neigh</b><i>近（古英语 neah「近」）</i><span class="tplus">+</span><b>-bor</b><i>表人的词尾</i></div></td>
+<td class="ex"><span class="en">Our neighbors are very friendly.</span><span class="zh">我们的邻居很友好。</span></td>
+</tr>
+<tr>
+<td class="num">43</td>
+<td class="word"><b>officially</b><button class="mini" type="button" data-play="assets/audio/sonia/w/43-officially.mp3" aria-label="播放 officially">▶</button></td>
+<td class="ipa">/əˈfɪʃəli/</td>
+<td class="pos">adv.</td>
+<td class="zh">正式地；官方地<div class="tform"><b>office</b><i>职务，机关</i><span class="tplus">+</span><b>-ial</b><i>形容词后缀</i><span class="tplus">+</span><b>-ly</b><i>副词后缀</i></div></td>
+<td class="ex"><span class="en">The new library officially opened on Monday.</span><span class="zh">新图书馆周一正式开放。</span></td>
+</tr>
+<tr>
+<td class="num">44</td>
+<td class="word"><b>excited</b><button class="mini" type="button" data-play="assets/audio/sonia/w/44-excited.mp3" aria-label="播放 excited">▶</button></td>
+<td class="ipa">/ɪkˈsaɪtɪd/</td>
+<td class="pos">adj.</td>
+<td class="zh">兴奋的，激动的<div class="tform"><b>excite</b><i>使激动</i><span class="tplus">+</span><b>-ed</b><i>形容词词尾（形容人）</i></div><div class="tinf"><b>变形</b> 比较级 more excited；最高级 most excited</div></td>
+<td class="ex"><span class="en">The children were excited about the trip.</span><span class="zh">孩子们对这次旅行很兴奋。</span></td>
+</tr>
+<tr>
+<td class="num">45</td>
+<td class="word"><b>supportive</b><button class="mini" type="button" data-play="assets/audio/sonia/w/45-supportive.mp3" aria-label="播放 supportive">▶</button></td>
+<td class="ipa">/səˈpɔːtɪv/</td>
+<td class="pos">adj.</td>
+<td class="zh">支持的，给予帮助的<div class="tform"><b>sup-</b><i>在下面（sub- 在 p 前的变化）</i><span class="tplus">+</span><b>port</b><i>拿，运（同 transport 运输）</i><span class="tplus">+</span><b>-ive</b><i>形容词后缀</i></div></td>
+<td class="ex"><span class="en">My parents are very supportive of my hobby.</span><span class="zh">我父母非常支持我的爱好。</span></td>
+</tr>
+<tr>
+<td class="num">46</td>
+<td class="word"><b>encourage</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/46-encourage.mp3" aria-label="播放 encourage">▶</button></td>
+<td class="ipa">/ɪnˈkʌrɪdʒ/</td>
+<td class="pos">v.</td>
+<td class="zh">鼓励<div class="tform"><b>en-</b><i>使，使有</i><span class="tplus">+</span><b>courage</b><i>勇气</i></div><div class="tinf"><b>变形</b> 过去式 encouraged；过去分词 encouraged；现在分词 encouraging；三单 encourages</div></td>
+<td class="ex"><span class="en">My teacher encouraged me to read more.</span><span class="zh">老师鼓励我多读书。</span></td>
+</tr>
+<tr>
+<td class="num">47</td>
+<td class="word"><b>attract</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/47-attract.mp3" aria-label="播放 attract">▶</button></td>
+<td class="ipa">/əˈtrækt/</td>
+<td class="pos">v.</td>
+<td class="zh">吸引<div class="tform"><b>at-</b><i>朝向（ad- 的变体）</i><span class="tplus">+</span><b>tract</b><i>拉（同 tractor 拖拉机）</i></div><div class="tinf"><b>变形</b> 过去式 attracted；过去分词 attracted；现在分词 attracting；三单 attracts</div></td>
+<td class="ex"><span class="en">The show attracted many visitors.</span><span class="zh">这场演出吸引了很多观众。</span></td>
+</tr>
+<tr>
+<td class="num">48</td>
+<td class="word"><b>attention</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/48-attention.mp3" aria-label="播放 attention">▶</button></td>
+<td class="ipa">/əˈtenʃn/</td>
+<td class="pos">n.</td>
+<td class="zh">注意，注意力<div class="tform"><b>at-</b><i>朝向</i><span class="tplus">+</span><b>tent</b><i>伸（拉丁 tendere）</i><span class="tplus">+</span><b>-ion</b><i>名词后缀</i></div></td>
+<td class="ex"><span class="en">Please pay attention to the teacher.</span><span class="zh">请注意听老师讲。</span></td>
+</tr>
+<tr>
+<td class="num">49</td>
+<td class="word"><b>mention</b> <span class="star">★</span><button class="mini" type="button" data-play="assets/audio/sonia/w/49-mention.mp3" aria-label="播放 mention">▶</button></td>
+<td class="ipa">/ˈmenʃn/</td>
+<td class="pos">v. / n.</td>
+<td class="zh">提到，说起<div class="tform"><b>ment</b><i>想（拉丁 mens「心智」）</i><span class="tplus">+</span><b>-ion</b><i>名词/动词词尾</i></div><div class="tinf"><b>变形</b> 过去式 mentioned；过去分词 mentioned；现在分词 mentioning；三单 mentions</div></td>
+<td class="ex"><span class="en">He mentioned the plan to me.</span><span class="zh">他向我提到了这个计划。</span></td>
+</tr>
+<tr>
+<td class="num">50</td>
+<td class="word"><b>basically</b><button class="mini" type="button" data-play="assets/audio/sonia/w/50-basically.mp3" aria-label="播放 basically">▶</button></td>
+<td class="ipa">/ˈbeɪsɪkli/</td>
+<td class="pos">adv.</td>
+<td class="zh">基本上，说白了<div class="tform"><b>base</b><i>基础</i><span class="tplus">+</span><b>-ic</b><i>形容词后缀</i><span class="tplus">+</span><b>-al</b><i>形容词后缀</i><span class="tplus">+</span><b>-ly</b><i>副词后缀</i></div></td>
+<td class="ex"><span class="en">Basically, the plan is very simple.</span><span class="zh">说白了，这个计划很简单。</span></td>
+</tr>
+</tbody></table></div>
+</section>
+<section id="how">
+<h2><span class="no">五</span>建议学习顺序</h2>
+<ol class="steps">
+<li>先听全文音频 1—2 遍，不看书，抓大意（谁、做了什么、为什么）。</li>
+<li>切到“逐句对照”，点每句左边的 ▶ 一句一句跟读；橙黄色的是生词，点一下看音标和例句，再点一下关掉。</li>
+<li>句子下方的浅绿注解是重点短语：释义、例句、译文都在里面，点小 ▶ 可以单独听。</li>
+<li>默认只显示英文，最适合跟读；想看中文，就打开右上“显示译文与注解”（一键全开），或者点某句右边的“译”只放这一行。</li>
+<li>只看中文译文，尝试口头把每一段“译回”英文，再与原文比对。</li>
+<li>做题，用“依据句”核对答案出处；错题标出是细节题、猜词题还是主旨题。</li>
+<li>睡前再听一遍全文，不看文字，检验理解是否顺。</li>
+</ol>
+</section>
+<footer>
+<span>原文来源：阅读10（原卷未给答案）</span>
+<span>词汇标准：初中一年级</span>
+<span id="voiceLine">朗读：全文/逐句 Sonia（英式） · 单词 Sonia（英式） · 短语 Sonia（英式）</span>
+<span>本页可直接打印 / 存为 PDF</span>
+<span class="build" title="生成这一版网页的时间">更新于 2026-12-14 16:58</span>
+</footer>
+</div>
+<div id="card" role="tooltip"></div>
+<script>window.DOC = {"words":[{"w":"fall","ipa":"/fɔːl/","pos":"n. / v.","zh":"秋天；落下","ex":"The leaves turn yellow in fall.","exZh":"秋天树叶变黄。","form":[["fall","整体记忆（古英语 feallan「落下」；秋天是落叶之季）"]],"infl":"过去式 fell；过去分词 fallen；现在分词 falling；三单 falls","note":"美式英语里 fall = 秋天（英式用 autumn），a warm fall day 温暖的秋日；fall 作动词是「落下」，三态 fall–fell–fallen","audio":"assets/audio/sonia/w/01-fall.mp3"},{"w":"pull","ipa":"/pʊl/","pos":"v.","zh":"拉，拽，抽","ex":"She pulled the door open.","exZh":"她把门拉开了。","form":[["pull","整体记忆（古英语 pullian「拔」）"]],"infl":"过去式 pulled；过去分词 pulled；现在分词 pulling；三单 pulls","note":"与 push 相对：pull 拉，push 推；pull open the door 把门拉开；pull a book from 从…里抽出一本书","audio":"assets/audio/sonia/w/02-pull.mp3"},{"w":"hurry","ipa":"/ˈhɜːri/","pos":"v. / n.","zh":"赶紧，匆忙；匆忙","ex":"I hurried to catch the bus.","exZh":"我赶紧去赶公交车。","form":[["hurry","整体记忆（古英语 hurian「急行」）"]],"infl":"过去式 hurried；过去分词 hurried；现在分词 hurrying；三单 hurries（y 变 i）","note":"hurry to do sth 赶紧做某事；in a hurry 匆匆忙忙地；hurry up 快点；句中是 hurrying to pick up… 赶紧去接…","audio":"assets/audio/sonia/w/03-hurry.mp3"},{"w":"somewhere","ipa":"/ˈsʌmweə(r)/","pos":"adv.","zh":"某处，某个地方","ex":"My keys must be somewhere in the room.","exZh":"我的钥匙一定在房间的某个地方。","form":[["some","某"],["where","哪里"]],"infl":"","note":"多用于肯定句；否定句和疑问句一般用 anywhere；同族 someone 某人、something 某事","audio":"assets/audio/sonia/w/04-somewhere.mp3"},{"w":"daily","ipa":"/ˈdeɪli/","pos":"adj. / adv.","zh":"每日的，日常的；每天","ex":"Reading is part of my daily life.","exZh":"阅读是我日常生活的一部分。","form":[["day","一天"],["-ly","形容词后缀（表「每…的」）"]],"infl":"","note":"daily life 日常生活；daily existence 日常状态；同类 weekly 每周的、monthly 每月的（以 -ly 结尾却是形容词）","audio":"assets/audio/sonia/w/05-daily.mp3"},{"w":"existence","ipa":"/ɪɡˈzɪstəns/","pos":"n.","zh":"存在；生活，生存状态","ex":"They lead a quiet existence in the countryside.","exZh":"他们在乡下过着平静的生活。","form":[["exist","存在"],["-ence","名词后缀"]],"infl":"","note":"句中 daily existence 指「每天过的日子、生活常态」；动词 exist 存在","audio":"assets/audio/sonia/w/06-existence.mp3"},{"w":"rush","ipa":"/rʌʃ/","pos":"v. / n.","zh":"冲，赶紧走；匆忙","ex":"She rushed to school this morning.","exZh":"她今天早上冲去了学校。","form":[["rush","整体记忆（古法语 ruser「急冲」）"]],"infl":"过去式 rushed；过去分词 rushed；现在分词 rushing；三单 rushes","note":"rush toward 朝…冲过去；rush hour 上下班高峰期；in a rush 匆忙地","audio":"assets/audio/sonia/w/07-rush.mp3"},{"w":"toward","ipa":"/təˈwɔːd/","pos":"prep.","zh":"朝，向","ex":"He walked toward the door.","exZh":"他朝门口走去。","form":[["to","向"],["-ward","表方向的后缀"]],"infl":"","note":"美式写 toward，英式常写 towards，意思一样；rushed toward my car 朝我的车冲过去","audio":"assets/audio/sonia/w/08-toward.mp3"},{"w":"park","ipa":"/pɑːk/","pos":"v. / n.","zh":"停车；公园","ex":"A car is parked in front of our house.","exZh":"一辆车停在我们家前面。","form":[["park","整体记忆（古法语 parc「围起来的园子」，后引申为把车停在圈定的地方）"]],"infl":"过去式 parked；过去分词 parked；现在分词 parking；三单 parks","note":"作动词「停车」：a car parked in front of my house 一辆停在我家前面的车；parking lot 停车场","audio":"assets/audio/sonia/w/09-park.mp3"},{"w":"public","ipa":"/ˈpʌblɪk/","pos":"adj. / n.","zh":"公共的；公众","ex":"The library is a public place.","exZh":"图书馆是一个公共场所。","form":[["public","整体记忆（拉丁 publicus「属于人民的」）"]],"infl":"","note":"a public bookcase 公共书架；public place 公共场所；in public 当众","audio":"assets/audio/sonia/w/10-public.mp3"},{"w":"bookcase","ipa":"/ˈbʊkkeɪs/","pos":"n.","zh":"书柜，书架","ex":"There is a bookcase beside my desk.","exZh":"我书桌旁有一个书柜。","form":[["book","书"],["case","柜子，箱子"]],"infl":"","note":"book + case → 放书的柜子；同类 bookshop 书店、bookshelf 书架（一层层搁板）","audio":"assets/audio/sonia/w/11-bookcase.mp3"},{"w":"yard","ipa":"/jɑːd/","pos":"n.","zh":"院子","ex":"The children are playing in the yard.","exZh":"孩子们正在院子里玩。","form":[["yard","整体记忆（古英语 geard「围起来的地方」）"]],"infl":"","note":"front yard 前院；back yard 后院；garden 多指种花种菜的园子","audio":"assets/audio/sonia/w/12-yard.mp3"},{"w":"move","ipa":"/muːv/","pos":"v. / n.","zh":"移动；感动；搬家","ex":"We moved to a new city last year.","exZh":"我们去年搬到了一座新城市。","form":[["move","整体记忆（拉丁 movere「动」）"]],"infl":"过去式 moved；过去分词 moved；现在分词 moving；三单 moves","note":"句中 didn't move 是「没动」；后文 on every move 是名词「每次搬家」；move to 搬到…","audio":"assets/audio/sonia/w/13-move.mp3"},{"w":"spot","ipa":"/spɒt/","pos":"v. / n.","zh":"注意到，发现；斑点","ex":"I spotted my friend in the crowd.","exZh":"我在人群里一眼看到了我的朋友。","form":[["spot","整体记忆（古英语 spot「斑点」，在人群里认出那一点）"]],"infl":"过去式 spotted；过去分词 spotted；现在分词 spotting；三单 spots（t 双写）","note":"第 37 题就考这个词：She looked up and spotted me. = 她抬头看见了我，相当于 noticed / saw；不是 recognize（认出、认识，双方得先认识）","audio":"assets/audio/sonia/w/14-spot.mp3"},{"w":"stranger","ipa":"/ˈstreɪndʒə(r)/","pos":"n.","zh":"陌生人","ex":"Never talk to a stranger.","exZh":"千万不要跟陌生人说话。","form":[["strange","陌生的；奇怪的"],["-er","表人的后缀"]],"infl":"","note":"strange 陌生的、奇怪的 → stranger 陌生人；句中是 a stranger telling you… 一个陌生人夸你家孩子","audio":"assets/audio/sonia/w/15-stranger.mp3"},{"w":"lovely","ipa":"/ˈlʌvli/","pos":"adj.","zh":"可爱的，美好的","ex":"What a lovely garden!","exZh":"多可爱的花园啊！","form":[["love","爱"],["-ly","形容词后缀（-ly 结尾不一定是副词）"]],"infl":"比较级 lovelier；最高级 loveliest","note":"how lovely your kid is 你的孩子多可爱；同类 friendly 友好的、lonely 孤独的，都是形容词","audio":"assets/audio/sonia/w/16-lovely.mp3"},{"w":"smile","ipa":"/smaɪl/","pos":"n. / v.","zh":"微笑","ex":"She gave me a warm smile.","exZh":"她给了我一个温暖的微笑。","form":[["smile","整体记忆（早期英语「笑」，与拉丁 mirari 惊奇同源）"]],"infl":"过去式 smiled；过去分词 smiled；现在分词 smiling；三单 smiles","note":"a big smile spread across my face 一个大大的笑容在我脸上散开；smile at sb 对某人微笑","audio":"assets/audio/sonia/w/17-smile.mp3"},{"w":"spread","ipa":"/spred/","pos":"v.","zh":"展开，蔓延；传播","ex":"The news spread quickly.","exZh":"消息很快就传开了。","form":[["spread","整体记忆（古英语 -sprǣdan「铺开」，三态同形）"]],"infl":"过去式 spread；过去分词 spread；现在分词 spreading；三单 spreads","note":"三态同形 spread–spread–spread；a smile spread across my face 笑容在脸上绽开；spread across 遍布","audio":"assets/audio/sonia/w/18-spread.mp3"},{"w":"reply","ipa":"/rɪˈplaɪ/","pos":"v. / n.","zh":"回答，答复","ex":"He replied to my email at once.","exZh":"他立刻回复了我的邮件。","form":[["re-","回"],["ply","折（拉丁 plicare），折回去 → 回话"]],"infl":"过去式 replied；过去分词 replied；现在分词 replying；三单 replies（y 变 i）","note":"reply to sb / reply to a letter 回复（reply 后面不能直接跟人，要加 to）；比 answer 略正式","audio":"assets/audio/sonia/w/19-reply.mp3"},{"w":"parent","ipa":"/ˈpeərənt/","pos":"n.","zh":"父亲或母亲，家长","ex":"My parents are both teachers.","exZh":"我父母都是老师。","form":[["parent","整体记忆（拉丁 parens「生养者」）"]],"infl":"","note":"复数 parents 才指「父母双亲」；句中 my parents 我的父母","audio":"assets/audio/sonia/w/20-parent.mp3"},{"w":"favorite","ipa":"/ˈfeɪvərɪt/","pos":"adj. / n.","zh":"最喜欢的；最爱的人或物","ex":"English is my favorite subject.","exZh":"英语是我最喜欢的科目。","form":[["favor","喜爱"],["-ite","形容词后缀"]],"infl":"","note":"英式拼作 favourite；my favorite writers 我最喜欢的作家；不能用 very 修饰，可说 really my favorite","audio":"assets/audio/sonia/w/21-favorite.mp3"},{"w":"writer","ipa":"/ˈraɪtə(r)/","pos":"n.","zh":"作家，作者","ex":"She wants to be a writer.","exZh":"她想成为一名作家。","form":[["write","写"],["-er","表人的后缀（去掉 e）"]],"infl":"","note":"write–wrote–written 写；writer 作家；author 作者；句中 writers 复数","audio":"assets/audio/sonia/w/22-writer.mp3"},{"w":"fan","ipa":"/fæn/","pos":"n.","zh":"迷，粉丝；扇子","ex":"I am a big fan of basketball.","exZh":"我是篮球的铁杆球迷。","form":[["fan","整体记忆（fanatic 狂热者的缩写）"]],"infl":"","note":"a fan of …的粉丝；what a fan I was 我是多么忠实的粉丝；fan 还有「电风扇」的意思","audio":"assets/audio/sonia/w/23-fan.mp3"},{"w":"sign","ipa":"/saɪn/","pos":"v. / n.","zh":"签名；标志，符号","ex":"The writer signed the book for me.","exZh":"那位作家为我签了名。","form":[["sign","整体记忆（拉丁 signum「记号」）"]],"infl":"过去式 signed；过去分词 signed；现在分词 signing；三单 signs","note":"signed books 作者签名的书；sign one's name 签名；名词 sign 标志、招牌","audio":"assets/audio/sonia/w/24-sign.mp3"},{"w":"member","ipa":"/ˈmembə(r)/","pos":"n.","zh":"成员，会员","ex":"She is a member of our reading club.","exZh":"她是我们读书会的成员。","form":[["member","整体记忆（拉丁 membrum「一部分」）"]],"infl":"","note":"a member of …的一员；a book club 读书俱乐部；join 加入，后面不加 in","audio":"assets/audio/sonia/w/25-member.mp3"},{"w":"club","ipa":"/klʌb/","pos":"n.","zh":"俱乐部，社团","ex":"He joined the English club this term.","exZh":"他这学期加入了英语社。","form":[["club","整体记忆（古北欧语 klubba「木棒」，早期指聚在一起的一伙人）"]],"infl":"","note":"a book club 读书俱乐部；an English club 英语社；join the club 加入社团","audio":"assets/audio/sonia/w/26-club.mp3"},{"w":"heavy","ipa":"/ˈhevi/","pos":"adj.","zh":"重的，沉的","ex":"The box is too heavy for me.","exZh":"这个箱子对我来说太重了。","form":[["heav(e)","重（古英语 hefig）"],["-y","形容词后缀"]],"infl":"比较级 heavier；最高级 heaviest","note":"反义 light 轻的；heavy boxes of books 一箱箱很重的书","audio":"assets/audio/sonia/w/27-heavy.mp3"},{"w":"box","ipa":"/bɒks/","pos":"n.","zh":"箱子，盒子","ex":"There are two boxes of books under the bed.","exZh":"床下有两箱书。","form":[["box","整体记忆（古英语 box「黄杨木盒」）"]],"infl":"","note":"复数 boxes；a box of 一箱；boxes of books 一箱箱书","audio":"assets/audio/sonia/w/28-box.mp3"},{"w":"follow","ipa":"/ˈfɒləʊ/","pos":"v.","zh":"跟随；接着；听懂","ex":"My dog follows me everywhere.","exZh":"我的狗到哪儿都跟着我。","form":[["follow","整体记忆（古英语 folgian「跟随」）"]],"infl":"过去式 followed；过去分词 followed；现在分词 following；三单 follows","note":"heavy boxes of books have followed me on every move 每次搬家一箱箱书都跟着我；follow sb 跟随某人","audio":"assets/audio/sonia/w/29-follow.mp3"},{"w":"special","ipa":"/ˈspeʃl/","pos":"adj.","zh":"特别的，特殊的","ex":"This is a special day for me.","exZh":"今天对我来说是特别的一天。","form":[["speci","种类，外观（拉丁 species）"],["-al","形容词后缀：属于某一类的 → 特别的"]],"infl":"比较级 more special；最高级 most special","note":"a special gift 一份特别的礼物；副词 specially 专门地；不必说 very special（special 本身已含「特别」）","audio":"assets/audio/sonia/w/30-special.mp3"},{"w":"gift","ipa":"/ɡɪft/","pos":"n.","zh":"礼物；天赋","ex":"She gave me a nice gift.","exZh":"她送了我一份漂亮的礼物。","form":[["gift","整体记忆（古北欧语 gift「赠予」，与 give 同源）"]],"infl":"","note":"a gift for me 给我的礼物；比 present 略正式；have a gift for 有…的天赋","audio":"assets/audio/sonia/w/31-gift.mp3"},{"w":"surprise","ipa":"/səˈpraɪz/","pos":"v. / n.","zh":"使惊讶；惊喜","ex":"They surprised her with a birthday party.","exZh":"他们用一场生日派给她惊喜。","form":[["sur-","在上面，突然"],["prise","抓住（拉丁 prehendere）：突然抓住 → 惊讶"]],"infl":"过去式 surprised；过去分词 surprised；现在分词 surprising；三单 surprises","note":"surprise sb with sth 用某物给某人惊喜；原卷给 surprised me 加了引号，是「突然给了我一个惊喜」；be surprised at 对…感到惊讶","audio":"assets/audio/sonia/w/32-surprise.mp3"},{"w":"birthday","ipa":"/ˈbɜːθdeɪ/","pos":"n.","zh":"生日","ex":"My birthday is on May 1st.","exZh":"我的生日在五月一日。","form":[["birth","出生"],["day","日子"]],"infl":"","note":"for my birthday 作为我的生日礼物；on one's birthday 在某人生日那天（用 on）","audio":"assets/audio/sonia/w/33-birthday.mp3"},{"w":"actually","ipa":"/ˈæktʃuəli/","pos":"adv.","zh":"实际上，其实","ex":"He looks young, but he is actually forty.","exZh":"他看起来年轻，其实已经四十岁了。","form":[["actual","实际的"],["-ly","副词后缀"]],"infl":"","note":"用来纠正或补充说明，等于 in fact；It is actually a booksharing shelf 它其实是一个共享书架","audio":"assets/audio/sonia/w/34-actually.mp3"},{"w":"booksharing","ipa":"/ˈbʊkʃeərɪŋ/","pos":"n.","zh":"图书共享","ex":"The booksharing shelf is free for everyone.","exZh":"这个共享书架对所有人免费开放。","form":[["book","书"],["shar(e)","分享"],["-ing","名词词尾"]],"infl":"","note":"book + sharing → 图书共享；a booksharing shelf 共享书架；动词 share 分享","audio":"assets/audio/sonia/w/35-booksharing.mp3"},{"w":"shelf","ipa":"/ʃelf/","pos":"n.","zh":"架子，搁板","ex":"The books are on the top shelf.","exZh":"书在最上层的架子上。","form":[["shelf","整体记忆（古英语 scylfe「平台」）"]],"infl":"","note":"复数 shelves（f 变 ves）；on the shelf 在架子上；bookshelf 书架","audio":"assets/audio/sonia/w/36-shelf.mp3"},{"w":"visitor","ipa":"/ˈvɪzɪtə(r)/","pos":"n.","zh":"来访者，访客","ex":"The garden is open to visitors.","exZh":"这个花园对游客开放。","form":[["visit","参观，访问"],["-or","表人的后缀"]],"infl":"","note":"句中指来拿书的「读者、客人」；visit 参观；复数 visitors","audio":"assets/audio/sonia/w/37-visitor.mp3"},{"w":"return","ipa":"/rɪˈtɜːn/","pos":"v. / n.","zh":"归还；返回","ex":"Please return the book by Friday.","exZh":"请在周五前归还这本书。","form":[["re-","回"],["turn","转"]],"infl":"过去式 returned；过去分词 returned；现在分词 returning；三单 returns","note":"return sth 归还某物（return it 归还它）；return to 回到…；return 已含「回」，不说 return back","audio":"assets/audio/sonia/w/38-return.mp3"},{"w":"leave","ipa":"/liːv/","pos":"v.","zh":"留下；离开","ex":"He left a note on the desk.","exZh":"他在桌上留了一张便条。","form":[["leave","整体记忆（古英语 lǣfan「留下」）"]],"infl":"过去式 left；过去分词 left；现在分词 leaving；三单 leaves","note":"leave anything in exchange 留下任何东西作为交换；leave–left–left；leave for 出发去…","audio":"assets/audio/sonia/w/39-leave.mp3"},{"w":"stand","ipa":"/stænd/","pos":"v.","zh":"站立；位于","ex":"The bookcase stands beside the window.","exZh":"书柜立在窗边。","form":[["stand","整体记忆（古英语 standan）"]],"infl":"过去式 stood；过去分词 stood；现在分词 standing；三单 stands","note":"句中是「（书架）立在我的信箱和邻居家的信箱之间」；stand up 站起来；standing 作定语/状语","audio":"assets/audio/sonia/w/40-stand.mp3"},{"w":"mailbox","ipa":"/ˈmeɪlbɒks/","pos":"n.","zh":"邮箱，信箱","ex":"There is a letter in the mailbox.","exZh":"邮箱里有一封信。","form":[["mail","邮件"],["box","箱子"]],"infl":"","note":"复数 mailboxes；美式 mailbox 信箱，英式 postbox；my mailbox and my neighbor's 我的信箱和邻居家的","audio":"assets/audio/sonia/w/41-mailbox.mp3"},{"w":"neighbor","ipa":"/ˈneɪbə(r)/","pos":"n.","zh":"邻居","ex":"Our neighbors are very friendly.","exZh":"我们的邻居很友好。","form":[["neigh","近（古英语 neah「近」）"],["-bor","表人的词尾"]],"infl":"","note":"英式拼作 neighbour；my neighbor's = 我邻居家的（后面省略了 mailbox）；复数 neighbors 邻居们","audio":"assets/audio/sonia/w/42-neighbor.mp3"},{"w":"officially","ipa":"/əˈfɪʃəli/","pos":"adv.","zh":"正式地；官方地","ex":"The new library officially opened on Monday.","exZh":"新图书馆周一正式开放。","form":[["office","职务，机关"],["-ial","形容词后缀"],["-ly","副词后缀"]],"infl":"","note":"officially opened 正式启用（开放）；official 官方的、正式的","audio":"assets/audio/sonia/w/43-officially.mp3"},{"w":"excited","ipa":"/ɪkˈsaɪtɪd/","pos":"adj.","zh":"兴奋的，激动的","ex":"The children were excited about the trip.","exZh":"孩子们对这次旅行很兴奋。","form":[["excite","使激动"],["-ed","形容词词尾（形容人）"]],"infl":"比较级 more excited；最高级 most excited","note":"excited 形容人「兴奋的」，exciting 形容事物「令人兴奋的」；be excited about 对…感到兴奋","audio":"assets/audio/sonia/w/44-excited.mp3"},{"w":"supportive","ipa":"/səˈpɔːtɪv/","pos":"adj.","zh":"支持的，给予帮助的","ex":"My parents are very supportive of my hobby.","exZh":"我父母非常支持我的爱好。","form":[["sup-","在下面（sub- 在 p 前的变化）"],["port","拿，运（同 transport 运输）"],["-ive","形容词后缀"]],"infl":"","note":"support 支持（动词/名词）→ supportive 支持的；be supportive of 支持…","audio":"assets/audio/sonia/w/45-supportive.mp3"},{"w":"encourage","ipa":"/ɪnˈkʌrɪdʒ/","pos":"v.","zh":"鼓励","ex":"My teacher encouraged me to read more.","exZh":"老师鼓励我多读书。","form":[["en-","使，使有"],["courage","勇气"]],"infl":"过去式 encouraged；过去分词 encouraged；现在分词 encouraging；三单 encourages","note":"encourage sb to do sth 鼓励某人做某事；原句 Encouraged by this 是过去分词作状语「受到这件事的鼓舞」；名词 encouragement","audio":"assets/audio/sonia/w/46-encourage.mp3"},{"w":"attract","ipa":"/əˈtrækt/","pos":"v.","zh":"吸引","ex":"The show attracted many visitors.","exZh":"这场演出吸引了很多观众。","form":[["at-","朝向（ad- 的变体）"],["tract","拉（同 tractor 拖拉机）"]],"infl":"过去式 attracted；过去分词 attracted；现在分词 attracting；三单 attracts","note":"attract attention 吸引注意；attract sb 吸引某人；名词 attraction 吸引力、景点","audio":"assets/audio/sonia/w/47-attract.mp3"},{"w":"attention","ipa":"/əˈtenʃn/","pos":"n.","zh":"注意，注意力","ex":"Please pay attention to the teacher.","exZh":"请注意听老师讲。","form":[["at-","朝向"],["tent","伸（拉丁 tendere）"],["-ion","名词后缀"]],"infl":"","note":"不可数名词；attract / draw attention 引起注意；pay attention to 注意（to 是介词，后接名词或 doing）","audio":"assets/audio/sonia/w/48-attention.mp3"},{"w":"mention","ipa":"/ˈmenʃn/","pos":"v. / n.","zh":"提到，说起","ex":"He mentioned the plan to me.","exZh":"他向我提到了这个计划。","form":[["ment","想（拉丁 mens「心智」）"],["-ion","名词/动词词尾"]],"infl":"过去式 mentioned；过去分词 mentioned；现在分词 mentioning；三单 mentions","note":"mention sth to sb 向某人提到某事；mention doing sth 提到做过某事；Don't mention it. 不用谢","audio":"assets/audio/sonia/w/49-mention.mp3"},{"w":"basically","ipa":"/ˈbeɪsɪkli/","pos":"adv.","zh":"基本上，说白了","ex":"Basically, the plan is very simple.","exZh":"说白了，这个计划很简单。","form":[["base","基础"],["-ic","形容词后缀"],["-al","形容词后缀"],["-ly","副词后缀"]],"infl":"","note":"basically hoping for… 说白了就是希望…；basic 基本的","audio":"assets/audio/sonia/w/50-basically.mp3"}],"phrases":[{"p":"pick sb up","zh":"接某人","note":"代词要放中间：pick me up / pick him up；句中拆开写成 pick up someone 也是可以的","ex":"I'll pick you up at six.","exZh":"我六点来接你。","audio":"assets/audio/sonia/p/01-pick-sb-up.mp3"},{"p":"in front of","zh":"在…前面","note":"in front of 在外部的前面；in the front of 在内部的前部，别混","ex":"A car is parked in front of our house.","exZh":"一辆车停在我们家前面。","audio":"assets/audio/sonia/p/02-in-front-of.mp3"},{"p":"a sort of","zh":"一种，可以说是…","note":"sort 是 kind 的口语说法：a sort of public bookcase 一种公共书架","ex":"It is a sort of small library.","exZh":"它是一种小小的图书馆。","audio":"assets/audio/sonia/p/03-a-sort-of.mp3"},{"p":"scare sb off","zh":"把某人吓跑","note":"scare 使害怕，off 表离开；代词放中间：scare her off 把她吓跑","ex":"Don't make noise, or you will scare the birds off.","exZh":"别出声，不然会把鸟吓跑。","audio":"assets/audio/sonia/p/04-scare-sb-off.mp3"},{"p":"look up","zh":"抬起头；查找","note":"look up 有「抬头向上看」和「（在词典里）查找」两个意思；这里是她正在抽书，抬头看","ex":"She looked up and smiled at me.","exZh":"她抬起头，朝我笑了笑。","audio":"assets/audio/sonia/p/05-look-up.mp3"},{"p":"as many as you want","zh":"你想拿多少就（拿多少）","note":"as … as you want 你想…就…（要多少）；many 接可数名词复数","ex":"You can take as many as you want.","exZh":"你想拿多少就可以拿多少。","audio":"assets/audio/sonia/p/06-as-many-as-you-want.mp3"},{"p":"write to sb","zh":"给某人写信","note":"write to sb = write a letter to sb；write–wrote–written","ex":"I wrote to my favorite writer last year.","exZh":"去年我给我最喜欢的作家写了信。","audio":"assets/audio/sonia/p/07-write-to-sb.mp3"},{"p":"send back","zh":"寄回，回寄","note":"send–sent–sent；send sth back 把…寄回；代词放中间：send it back","ex":"They sent back a thank-you card.","exZh":"他们寄回了一张感谢卡。","audio":"assets/audio/sonia/p/08-send-back.mp3"},{"p":"at least","zh":"至少","note":"反义 at most 至多；for at least 14 years 至少 14 年","ex":"It takes at least two hours.","exZh":"这至少要两个小时。","audio":"assets/audio/sonia/p/09-at-least.mp3"},{"p":"on every move","zh":"每次搬家","note":"move 在这里作名词「搬家」；on 表示「在…的时候/场合」","ex":"The old box went with us on every move.","exZh":"那个旧箱子每次搬家都跟着我们。","audio":"assets/audio/sonia/p/10-on-every-move.mp3"},{"p":"don't have to","zh":"不必，不用","note":"don't have to 不必（可做可不做）；mustn't 千万不要（不能做），两个别混","ex":"You don't have to bring any food.","exZh":"你不必带任何食物。","audio":"assets/audio/sonia/p/11-don-t-have-to.mp3"},{"p":"in exchange","zh":"作为交换","note":"in exchange for sth 作为对…的交换；leave anything in exchange 留下东西作交换","ex":"They gave us books in exchange for old toys.","exZh":"他们给我们书，用来交换旧玩具。","audio":"assets/audio/sonia/p/12-in-exchange.mp3"},{"p":"stand between","zh":"立在…之间","note":"between 用于「两者之间」；among 用于三者以上；这里是书架立在我的信箱和邻居信箱之间","ex":"The shelf stands between the two doors.","exZh":"那个架子立在两扇门之间。","audio":"assets/audio/sonia/p/13-stand-between.mp3"},{"p":"be encouraged by","zh":"受到…的鼓舞","note":"原句 Encouraged by this 是过去分词短语作状语，说明原因；主动说法是 This encouraged me.","ex":"Encouraged by her words, I kept trying.","exZh":"受到她的话鼓舞，我继续尝试。","audio":"assets/audio/sonia/p/14-be-encouraged-by.mp3"},{"p":"take pictures of","zh":"给…拍照","note":"take pictures of sth 给…拍照片；take–took–taken；也可说 take photos of","ex":"I took pictures of the garden.","exZh":"我给花园拍了照片。","audio":"assets/audio/sonia/p/15-take-pictures-of.mp3"},{"p":"come across","zh":"偶然遇到，碰见","note":"come–came–come；across 是介词，后面直接接人或物；与 run into 意思相近","ex":"I came across an old friend yesterday.","exZh":"我昨天偶然遇到一位老朋友。","audio":"assets/audio/sonia/p/16-come-across.mp3"},{"p":"have fun","zh":"玩得开心，享受乐趣","note":"have fun 后面接 doing：have fun in reading 在阅读中找到乐趣；fun 是不可数名词","ex":"They had fun playing in the park.","exZh":"他们在公园里玩得很开心。","audio":"assets/audio/sonia/p/17-have-fun.mp3"}],"sets":[{"key":"sonia","label":"女声 Sonia（英式）","base":"assets/audio/sonia/","durFull":111,"voiceLine":"全文/逐句 Sonia（英式） · 单词 Sonia（英式） · 短语 Sonia（英式）"}],"voiceDefault":"sonia","readGap":0.05};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
