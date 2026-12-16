@@ -1,0 +1,207 @@
+{
+ "no": 11,
+ "titleEn": "Modern Cowboys in the American West",
+ "titleZh": "美国西部的现代牛仔",
+ "lead": "一篇「五选五」还原句子：说明文，讲今天美国西部的牛仔——虽然现在常靠四个轮子出行，他们仍然得是骑术高手；干的活又杂又苦，要赶牛、做标记、查围栏；工作的名声特别，但既辛苦、报酬也不高，还很危险。五段各留一个空（41–45），从 A–E 五句里各挑一句填进去。按你的要求，本页原文已经按答案补全——补进去的五句印成青色，整篇可以直接当完整课文连读、跟读；下面的题目留着做对照和自我检测（想练手就先盖住青色句子）。答案顺序是 D、C、A、B、E，原卷未给答案，本页答案为依据原文推断，仅供参考。全文 20 句、5 段；原卷没有给标题，本页标题是按内容自拟的；原卷在 reputation 后印的中文夹注（名声）已移到生词卡，句子保持纯英文。",
+ "student": "wenwen",
+ "studentZh": "文文",
+ "gradeZh": "中职三年级",
+ "unit": 0,
+ "unitLabel": "",
+ "part": 0,
+ "sectionLabel": "",
+ "chips": [
+  "原文 261 词",
+  "5 段 · 20 句",
+  "43 个生词",
+  "15 个短语",
+  "5 道题"
+ ],
+ "stats": {
+  "words": 261,
+  "paragraphs": 5,
+  "sentences": 20,
+  "vocab": 43,
+  "phrases": 15,
+  "questions": 5
+ },
+ "paragraphs": [
+  "Nowadays, there are still thousands of cowboys in the American West. People may think cowboys in the modern age are completely different from what they used to be. Yet, the difference may not be as big as people think.",
+  "Although cowboys often travel on four wheels now, they still have to be expert horsemen. They ride horses very regularly. Cowboys work on farms to look after farm cattle. The farm cattle are often free to move over large areas. In many parts of those areas, there are steep hills, rivers and streams, forests and rocks. It is not possible to use a car, not even a motorcycle. The only ways to travel the long distance in such areas are on horseback, or on foot; and you can't chase cattle on foot!",
+  "Cowboys are working men. They have lots of jobs to do; they have to mark cattle so that they can be identified; they have to move cattle from place to place; they have to check that they are healthy. They also have to examine miles and miles of fences.",
+  "There is no shortage of people who want to be cowboys. The job has a very special reputation; it is different from other jobs, but it can be hard work. Besides, it is not well paid.",
+  "Cowboys' job can also be very dangerous, so they need to carry guns. They may come across dangerous wild animals, such as wolves. There are bears too, but they do not usually attack humans. Nevertheless, it is useful to have a gun, just in case."
+ ],
+ "questions": [
+  {
+   "q": "Which sentence fits blank 41 best?",
+   "qZh": "第 41 空应填哪一句？",
+   "options": [
+    {
+     "k": "A",
+     "t": "Cowboys are working men.",
+     "tZh": "牛仔是干活的人。"
+    },
+    {
+     "k": "B",
+     "t": "Besides, it is not well paid.",
+     "tZh": "再说，这份工作报酬也不高。"
+    },
+    {
+     "k": "C",
+     "t": "It is not possible to use a car, not even a motorcycle.",
+     "tZh": "汽车根本用不了，连摩托车也不行。"
+    },
+    {
+     "k": "D",
+     "t": "Yet, the difference may not be as big as people think.",
+     "tZh": "然而，这种差别也许并不像人们想的那么大。"
+    },
+    {
+     "k": "E",
+     "t": "Nevertheless, it is useful to have a gun, just in case.",
+     "tZh": "不过，带把枪还是有用的，以防万一。"
+    }
+   ],
+   "answer": "D",
+   "evidence": "People may think cowboys in the modern age are completely different from what they used to be. / Although cowboys often travel on four wheels now, they still have to be expert horsemen.",
+   "evidenceZh": "语篇衔接题：空前说人们可能以为现代牛仔和从前「完全不同」，下一段开头却说「虽然现在常靠四个轮子出行，他们仍然必须是骑术高手」——说明差别并没有想象中那么大。D 项的 Yet（然而）正好接转折，difference 复现前文的 different，as big as people think 也呼应前句的 People may think。"
+  },
+  {
+   "q": "Which sentence fits blank 42 best?",
+   "qZh": "第 42 空应填哪一句？",
+   "options": [
+    {
+     "k": "A",
+     "t": "Cowboys are working men.",
+     "tZh": "牛仔是干活的人。"
+    },
+    {
+     "k": "B",
+     "t": "Besides, it is not well paid.",
+     "tZh": "再说，这份工作报酬也不高。"
+    },
+    {
+     "k": "C",
+     "t": "It is not possible to use a car, not even a motorcycle.",
+     "tZh": "汽车根本用不了，连摩托车也不行。"
+    },
+    {
+     "k": "D",
+     "t": "Yet, the difference may not be as big as people think.",
+     "tZh": "然而，这种差别也许并不像人们想的那么大。"
+    },
+    {
+     "k": "E",
+     "t": "Nevertheless, it is useful to have a gun, just in case.",
+     "tZh": "不过，带把枪还是有用的，以防万一。"
+    }
+   ],
+   "answer": "C",
+   "evidence": "In many parts of those areas, there are steep hills, rivers and streams, forests and rocks. / The only ways to travel the long distance in such areas are on horseback, or on foot",
+   "evidenceZh": "语篇衔接题：空前列了陡峭的山丘、河流溪水、森林和岩石——全是车走不了的地形；空后说「在这些地方走这段长路只有骑马或步行」。C 项「汽车用不了，连摩托车也不行」正好接在中间，It 指 a car（或 a motorcycle），not even a motorcycle 又与后面的 on horseback, or on foot 形成对照。"
+  },
+  {
+   "q": "Which sentence fits blank 43 best?",
+   "qZh": "第 43 空应填哪一句？",
+   "options": [
+    {
+     "k": "A",
+     "t": "Cowboys are working men.",
+     "tZh": "牛仔是干活的人。"
+    },
+    {
+     "k": "B",
+     "t": "Besides, it is not well paid.",
+     "tZh": "再说，这份工作报酬也不高。"
+    },
+    {
+     "k": "C",
+     "t": "It is not possible to use a car, not even a motorcycle.",
+     "tZh": "汽车根本用不了，连摩托车也不行。"
+    },
+    {
+     "k": "D",
+     "t": "Yet, the difference may not be as big as people think.",
+     "tZh": "然而，这种差别也许并不像人们想的那么大。"
+    },
+    {
+     "k": "E",
+     "t": "Nevertheless, it is useful to have a gun, just in case.",
+     "tZh": "不过，带把枪还是有用的，以防万一。"
+    }
+   ],
+   "answer": "A",
+   "evidence": "They have lots of jobs to do; they have to mark cattle so that they can be identified; they have to move cattle from place to place; they have to check that they are healthy. / They also have to examine miles and miles of fences.",
+   "evidenceZh": "语篇衔接题：空在段首，要当这一段的主题句——后面整段都在罗列牛仔要干的活（做标记、赶牛、检查健康、查围栏），所以选 A「牛仔是干活的人」。B 讲报酬、C 讲车走不了、D 讲差别不大、E 讲带枪，都不是这一段的话题；A 里的 Cowboys 也正好让下一句的 They 有指代对象。"
+  },
+  {
+   "q": "Which sentence fits blank 44 best?",
+   "qZh": "第 44 空应填哪一句？",
+   "options": [
+    {
+     "k": "A",
+     "t": "Cowboys are working men.",
+     "tZh": "牛仔是干活的人。"
+    },
+    {
+     "k": "B",
+     "t": "Besides, it is not well paid.",
+     "tZh": "再说，这份工作报酬也不高。"
+    },
+    {
+     "k": "C",
+     "t": "It is not possible to use a car, not even a motorcycle.",
+     "tZh": "汽车根本用不了，连摩托车也不行。"
+    },
+    {
+     "k": "D",
+     "t": "Yet, the difference may not be as big as people think.",
+     "tZh": "然而，这种差别也许并不像人们想的那么大。"
+    },
+    {
+     "k": "E",
+     "t": "Nevertheless, it is useful to have a gun, just in case.",
+     "tZh": "不过，带把枪还是有用的，以防万一。"
+    }
+   ],
+   "answer": "B",
+   "evidence": "The job has a very special reputation; it is different from other jobs, but it can be hard work.",
+   "evidenceZh": "语篇衔接题：空前的转折说这份工作「可能很辛苦」（hard work），B 项 Besides（再说）接着补一条缺点「报酬也不高」，与 hard work 并列，it 指 the job；下一段开头又用 can also be very dangerous 再补一条，说法正好接得上。A、C、D 讲的是别的内容，E 的 a gun 是第 45 空的。"
+  },
+  {
+   "q": "Which sentence fits blank 45 best?",
+   "qZh": "第 45 空应填哪一句？",
+   "options": [
+    {
+     "k": "A",
+     "t": "Cowboys are working men.",
+     "tZh": "牛仔是干活的人。"
+    },
+    {
+     "k": "B",
+     "t": "Besides, it is not well paid.",
+     "tZh": "再说，这份工作报酬也不高。"
+    },
+    {
+     "k": "C",
+     "t": "It is not possible to use a car, not even a motorcycle.",
+     "tZh": "汽车根本用不了，连摩托车也不行。"
+    },
+    {
+     "k": "D",
+     "t": "Yet, the difference may not be as big as people think.",
+     "tZh": "然而，这种差别也许并不像人们想的那么大。"
+    },
+    {
+     "k": "E",
+     "t": "Nevertheless, it is useful to have a gun, just in case.",
+     "tZh": "不过，带把枪还是有用的，以防万一。"
+    }
+   ],
+   "answer": "E",
+   "evidence": "Cowboys' job can also be very dangerous, so they need to carry guns. / There are bears too, but they do not usually attack humans.",
+   "evidenceZh": "语篇衔接题：整段都在讲牛仔为什么要带枪。空前一句说「也有熊，但熊通常不攻击人」，语气一转，E 项 Nevertheless（不过）说「带把枪还是有用的，以防万一」，just in case 呼应上句的「通常不攻击（万一呢）」；E 里的 a gun 也复现了前文的 carry guns。"
+  }
+ ]
+}
