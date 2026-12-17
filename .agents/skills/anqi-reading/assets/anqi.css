@@ -269,7 +269,7 @@
   .anqi-page .txbar { align-items: flex-start; }
   .anqi-page .txbar .printbtn { margin-left: 0; }
   .anqi-page .txbar .txhint { flex-basis: 100%; font-size: 13px; }
-  .anqi-page .txtitle h3 { font-size: 25px; }
+  .anqi-page .txtitle h3 { font-size: 25px; line-height: 2.4; }
   .anqi-page .txtitle.tx-flowp { padding-top: 42px; }
   .anqi-page .turn { padding-left: 8px; margin-bottom: 22px; border-left-width: 2px; }
   .anqi-page .tx-row { padding: 7px 4px 6px 38px; }

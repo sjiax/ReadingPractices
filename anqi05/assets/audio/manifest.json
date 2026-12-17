@@ -1,0 +1,636 @@
+{
+ "title.mp3": {
+  "hash": "ff5a517bb76105d6cc599ee87c5307244c14444f",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "How to Make a Better Conversation"
+ },
+ "s/01.mp3": {
+  "hash": "ef6f9020d6ca8ec1a5f45ebd26d05378739d8137",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "Do you get nervous when you talk to someone?"
+ },
+ "s/02.mp3": {
+  "hash": "fef5609dbee508d5e6ae9a65403db1f2f663a39d",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "Do you find it hard to have a conversation with a stranger?"
+ },
+ "s/03.mp3": {
+  "hash": "312b5df82fa8c456f19191344b7ad11032929671",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "If you have such worries, it is time for you to learn some more conversation skills."
+ },
+ "s/04.mp3": {
+  "hash": "714f9e791a95696c67838cca0280de32d56a2655",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "Here are some tips for making better conversations."
+ },
+ "s/05.mp3": {
+  "hash": "448b242cb88e34097bc11cb92795a1b488b56894",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "1. Listen carefully and show interest in others."
+ },
+ "s/06.mp3": {
+  "hash": "b7ad6abaaeac2361bed7e1c580aab1ca84fdfd92",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "One of the most important things is to listen to the person you speak to."
+ },
+ "s/07.mp3": {
+  "hash": "5b7611746bae9dabf7451870f9c95fd5523c9d4c",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "If you are a good listener, you will find some good points to ask questions about."
+ },
+ "s/08.mp3": {
+  "hash": "3bc88bd90567eec35434d196f369f759c24edb7e",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "For example, if someone tells you their hobby and you can ask questions about it, they will surely be happy to continue the conversation."
+ },
+ "s/09.mp3": {
+  "hash": "ca59d98aae35636b9d1fd491fe0cffd6152a09e3",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "2. Choose the right topic."
+ },
+ "s/10.mp3": {
+  "hash": "e9ade8f04fafcb5f1e8fe87bbe5a58864a75eed3",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "Some of the best topics might be the weather, sports, music, films, food, or travel."
+ },
+ "s/11.mp3": {
+  "hash": "a8272d2e2e3fc8bde2eb04343064cda6d95b2811",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "However, it is impolite to ask someone’s age, weight, or other personal information."
+ },
+ "s/12.mp3": {
+  "hash": "aabd663b5d46e943311abe26e25e76b951a89fcf",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "Also, if you don’t agree with others, don’t argue with them."
+ },
+ "s/13.mp3": {
+  "hash": "5880645e09df6cb88a5fdcd7e660cb0bc0ee6d8f",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "Just move on to another topic."
+ },
+ "s/14.mp3": {
+  "hash": "5457ecd905d48e3d2db8f5091b60436b8dafa241",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "3. Be honest and sincere."
+ },
+ "s/15.mp3": {
+  "hash": "4812772b0d88cbe9c81d21688e4497d7135c311f",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "If you have no idea of a subject, just say I don’t know much about it."
+ },
+ "s/16.mp3": {
+  "hash": "0c709781c2c2197bfdee5e8789424e98423e5d84",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "If you want to make the other person happy, mention his or her strong points."
+ },
+ "s/17.mp3": {
+  "hash": "27072bbcebecee75508955f8ade419fe45805ea6",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "But don’t just pretend to be nice, because people can find out you are not telling the truth."
+ },
+ "s/18.mp3": {
+  "hash": "d042c4b093f24f954128e2c9683823aefac41abf",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "4. Pay attention to your body language."
+ },
+ "s/19.mp3": {
+  "hash": "9b4d6ccf6d1587986840d2ba70189e4a95aee1a3",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "Sometimes it is just as important as your words."
+ },
+ "s/20.mp3": {
+  "hash": "5007f77e19a017d607d7d80b6197d9e9599f4767",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "Don’t be nervous."
+ },
+ "s/21.mp3": {
+  "hash": "3bb8aaec21f3b34e2742c5b2ae8e17d306071acb",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "Stand up straight, smile, and be yourself, you have a lot to offer."
+ },
+ "s/22.mp3": {
+  "hash": "0938cc3c909e7034f9aff73fd131b534a41ca33b",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "If you really work at it, you will find having conversations much easier."
+ },
+ "w/01-nervous.mp3": {
+  "hash": "9b55a1a5d38de6f0375de3a214da783b8386b6b5",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "nervous"
+ },
+ "w/02-find.mp3": {
+  "hash": "d2bcaec5c82ae94bf7c225dcd38f9c54ce0cbd7c",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "find"
+ },
+ "w/03-hard.mp3": {
+  "hash": "207eace78e6aadbc3718673c54b3772c850d4540",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "hard"
+ },
+ "w/04-conversation.mp3": {
+  "hash": "5e428409430fca6b6a133384f736d14906993885",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "conversation"
+ },
+ "w/05-stranger.mp3": {
+  "hash": "eb4d27fc3b281a08b896d0921e4ef839349d5ea8",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "stranger"
+ },
+ "w/06-worry.mp3": {
+  "hash": "871b19a81eb69c1286c76d6f5d02c5d50306d678",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "worry"
+ },
+ "w/07-skill.mp3": {
+  "hash": "bcf9bb6258e3ac787939014177ff963b4161b99a",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "skill"
+ },
+ "w/08-tip.mp3": {
+  "hash": "67a02e80044d36af73995ce9847bb00ffd69155c",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "tip"
+ },
+ "w/09-listen.mp3": {
+  "hash": "50382c412b55d9fadfa9f99c86c04b1c05bed0a7",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "listen"
+ },
+ "w/10-carefully.mp3": {
+  "hash": "47a9ff76124c7e13118374ea03315b2659fe991a",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "carefully"
+ },
+ "w/11-show.mp3": {
+  "hash": "c1019a64259dbae0c288c379e362c2e7a80fa94f",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "show"
+ },
+ "w/12-interest.mp3": {
+  "hash": "f1b56fe343cdd8c8d15c95db06b4f9271c07eda3",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "interest"
+ },
+ "w/13-important.mp3": {
+  "hash": "e3cf1bbcc96162302711b7fd0529e53c5d6d93fd",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "important"
+ },
+ "w/14-person.mp3": {
+  "hash": "28e5db75bc2d62f7080bda1546e1664bcd7f5ce1",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "person"
+ },
+ "w/15-speak.mp3": {
+  "hash": "2a7b09c7d6b3c1a6fde77e0ff650c6d8c2fd321d",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "speak"
+ },
+ "w/16-listener.mp3": {
+  "hash": "fb41955f5c65c2dccedfa0f88e5ad4c2e1655159",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "listener"
+ },
+ "w/17-point.mp3": {
+  "hash": "f692f3b2b81c5b176e58164579913072c72227d6",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "point"
+ },
+ "w/18-ask.mp3": {
+  "hash": "b361fa2bf337fc405e8ad2088c93aa2a9791b3ca",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "ask"
+ },
+ "w/19-question.mp3": {
+  "hash": "d4b21b2da1fae10a928ebf0ee1c013d3719c47fa",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "question"
+ },
+ "w/20-example.mp3": {
+  "hash": "afbdefd9d16c4fded02c3b9f9e5e5406c8d083f8",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "example"
+ },
+ "w/21-tell.mp3": {
+  "hash": "abedc4fece61600377c3ed342d9b5450b55e0ae3",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "tell"
+ },
+ "w/22-hobby.mp3": {
+  "hash": "6fecad9a66a31d83ce83cad7938ea7112cf4f2af",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "hobby"
+ },
+ "w/23-surely.mp3": {
+  "hash": "0ffb29031d18b877464c7d49d489f51bbd54c376",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "surely"
+ },
+ "w/24-continue.mp3": {
+  "hash": "778ae99f34c16a5d234583500ec0b648b9265fe1",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "continue"
+ },
+ "w/25-choose.mp3": {
+  "hash": "e7b04d357158658a3e1fcce8c2e0bbeae3a3ed97",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "choose"
+ },
+ "w/26-right.mp3": {
+  "hash": "6f32fcc2514838a99c8c05a18592ae5da50cee18",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "right"
+ },
+ "w/27-topic.mp3": {
+  "hash": "b62d3aa3d1749bdc7e4bf0fc3710938deddb9198",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "topic"
+ },
+ "w/28-travel.mp3": {
+  "hash": "8560af55bd6ee7c1a35bfe38124a4686b158fac2",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "travel"
+ },
+ "w/29-however.mp3": {
+  "hash": "1c5e2b53e1b53cbcbc63b7517eba5d1e624ca507",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "however"
+ },
+ "w/30-impolite.mp3": {
+  "hash": "a3acc73e09982ca5501988bd09788f767ee716e2",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "impolite"
+ },
+ "w/31-age.mp3": {
+  "hash": "04d2126096981c4bd082d517d0b62dc46e022389",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "age"
+ },
+ "w/32-weight.mp3": {
+  "hash": "e1231d5d278ba7f7525570f424be8c3e815b50c8",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "weight"
+ },
+ "w/33-personal.mp3": {
+  "hash": "b2a62ef106544d1efc8a845d43ed81ee33bed19f",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "personal"
+ },
+ "w/34-information.mp3": {
+  "hash": "b46a60c9837a6f0ddf66038b64450ef679f56082",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "information"
+ },
+ "w/35-agree.mp3": {
+  "hash": "1ea79d1ca7ecceb748403f576ea52fbc183f696a",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "agree"
+ },
+ "w/36-argue.mp3": {
+  "hash": "9f909e7b035cc599919f7988d147f1e0ea220923",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "argue"
+ },
+ "w/37-move.mp3": {
+  "hash": "5b778a73fc89ded7b9f9d0e733bc129280971128",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "move"
+ },
+ "w/38-honest.mp3": {
+  "hash": "003b452facfcaff6dd5944035d210c6abfab6d54",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "honest"
+ },
+ "w/39-sincere.mp3": {
+  "hash": "ea76a6537266e89c98406d1285e3ca78f7155cd6",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "sincere"
+ },
+ "w/40-mention.mp3": {
+  "hash": "ca3dc60cff61d57e275d7278760017d7bcd29a79",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "mention"
+ },
+ "w/41-strong.mp3": {
+  "hash": "191fb4240ee42659aea98f171265f7b0cdcd5f63",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "strong"
+ },
+ "w/42-pretend.mp3": {
+  "hash": "6dbdf6ff11bc5f4bcdc5b2475ec5c540a645f960",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "pretend"
+ },
+ "w/43-truth.mp3": {
+  "hash": "24efa42b084aec8544c8a8fa871b67f8d9784d02",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "truth"
+ },
+ "w/44-attention.mp3": {
+  "hash": "6721a5fd9c6c44b11473254345c553a54be8d9e8",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "attention"
+ },
+ "w/45-body.mp3": {
+  "hash": "3173d2fd82aa5fca42bf919a67a45dcc0e84031e",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "body"
+ },
+ "w/46-language.mp3": {
+  "hash": "b20e8e18d2e83de2b9eff65c9809e312d90bfa48",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "language"
+ },
+ "w/47-smile.mp3": {
+  "hash": "9578e25b9b5021465417a2817e439e9bfe365695",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "smile"
+ },
+ "w/48-offer.mp3": {
+  "hash": "88e73295112d3e5651817e4b70a3d6204f0e01e3",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "offer"
+ },
+ "w/49-work.mp3": {
+  "hash": "4c2e0ff61349c4f9c2dd7b19ecd918480e6b4830",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "work"
+ },
+ "w/50-easier.mp3": {
+  "hash": "7db89a316caec145c00138a1d7298ea4928bf601",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "easier"
+ },
+ "p/01-get-nervous.mp3": {
+  "hash": "bea95d903bb153ae5bffecc00ce8e553d3e88364",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "get nervous"
+ },
+ "p/02-find-it-hard-to-do-sth.mp3": {
+  "hash": "9cbc5ad6289d37735bae3c3147c2d524c93b4311",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "find it hard to do something"
+ },
+ "p/03-have-a-conversation-with-sb.mp3": {
+  "hash": "8093c7963e6b74665c849a827e1fb4e819af220d",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "have a conversation with somebody"
+ },
+ "p/04-it-is-time-for-sb-to-do-sth.mp3": {
+  "hash": "abd953cb8021134fc1e17ea800688c94a4c3f559",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "it is time for somebody to do something"
+ },
+ "p/05-some-tips-for-doing-sth.mp3": {
+  "hash": "baebaa122ac068867706884d5ab7a5969bc50f53",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "some tips for doing something"
+ },
+ "p/06-show-interest-in.mp3": {
+  "hash": "95382d81f9c3bcd670c5de5373019ef5a2799f15",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "show interest in"
+ },
+ "p/07-listen-to.mp3": {
+  "hash": "14a53cd9a9b9081e4e50d913daea00ddb8c9b4e7",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "listen to"
+ },
+ "p/08-a-good-listener.mp3": {
+  "hash": "f5777fb1477d8953a6a6d6270d0394c0f2670632",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "a good listener"
+ },
+ "p/09-ask-questions-about.mp3": {
+  "hash": "e58087e083788e8cb06eb1ac9b7c2c3409e7a892",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "ask questions about"
+ },
+ "p/10-for-example.mp3": {
+  "hash": "96db2421b5679dfea5eabc6bd4e54629a7531f08",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "for example"
+ },
+ "p/11-continue-the-conversation.mp3": {
+  "hash": "93c8207f7ec5e8024ea6da7849fa5ff61e42dded",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "continue the conversation"
+ },
+ "p/12-the-right-topic.mp3": {
+  "hash": "83913adb451c5f742e5836353a2ec9903e0e1b23",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "the right topic"
+ },
+ "p/13-it-is-impolite-to-do-sth.mp3": {
+  "hash": "50f1a3d54c9a6b4e1bc6cee034062991ee1f53ad",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "it is impolite to do something"
+ },
+ "p/14-personal-information.mp3": {
+  "hash": "6bdfac45070a85248852fd025ced2566e1a5a756",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "personal information"
+ },
+ "p/15-agree-with.mp3": {
+  "hash": "588f8ee3ddcd6fff237a428f8ae8e086ac15600e",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "agree with"
+ },
+ "p/16-argue-with.mp3": {
+  "hash": "4ab9f71156dca70358a405f8e122cadf456bc0fd",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "argue with"
+ },
+ "p/17-move-on-to.mp3": {
+  "hash": "dc185f719b856e5a868a3a934d154cb91637a395",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "move on to"
+ },
+ "p/18-make-sb-happy.mp3": {
+  "hash": "6da5892de7d0556690c2f3c9da85812299063f6f",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "make somebody happy"
+ },
+ "p/19-strong-points.mp3": {
+  "hash": "5c2ee122e2bed24e0a9001e9db6844adad0ea0c1",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "strong points"
+ },
+ "p/20-pretend-to-be.mp3": {
+  "hash": "5e47e5cde3bda8e0f56576dc37a0930d95a3d570",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "pretend to be"
+ },
+ "p/21-find-out.mp3": {
+  "hash": "0031dfc7ad472579511378bf27b1bf0a3df48f84",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "find out"
+ },
+ "p/22-tell-the-truth.mp3": {
+  "hash": "58bae1b12cd42dcb85d5e76b4fa4ed804459cdeb",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "tell the truth"
+ },
+ "p/23-pay-attention-to.mp3": {
+  "hash": "2817961a978364ab3a7c422ded53f46fe19b52cd",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "pay attention to"
+ },
+ "p/24-body-language.mp3": {
+  "hash": "c9b3a07abb652a303d072d2d45d1df93097b847f",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "body language"
+ },
+ "p/25-just-as-important-as.mp3": {
+  "hash": "4633504f0efee538a9c7605bab31f6717fb16214",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "just as important as"
+ },
+ "p/26-a-lot-to-offer.mp3": {
+  "hash": "70f92ec93976d5dcc3c3024a56e62d5f378557e9",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "a lot to offer"
+ },
+ "p/27-really-work-at.mp3": {
+  "hash": "541f8379401e551cd6de087c1be443d0e36cc411",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "really work at"
+ },
+ "p/28-much-easier.mp3": {
+  "hash": "cd3861941d983b740d90117e94c72a744cb43989",
+  "voice": "en-US-EmmaMultilingualNeural",
+  "rate": "-18%",
+  "text": "much easier"
+ },
+ "full.mp3": {
+  "sig": "d6c7666d76c7f7318e17e9ad2f0f591784a98790",
+  "parts": [
+   "title.mp3",
+   "s/01.mp3",
+   "s/02.mp3",
+   "s/03.mp3",
+   "s/04.mp3",
+   "s/05.mp3",
+   "s/06.mp3",
+   "s/07.mp3",
+   "s/08.mp3",
+   "s/09.mp3",
+   "s/10.mp3",
+   "s/11.mp3",
+   "s/12.mp3",
+   "s/13.mp3",
+   "s/14.mp3",
+   "s/15.mp3",
+   "s/16.mp3",
+   "s/17.mp3",
+   "s/18.mp3",
+   "s/19.mp3",
+   "s/20.mp3",
+   "s/21.mp3",
+   "s/22.mp3"
+  ]
+ }
+}
