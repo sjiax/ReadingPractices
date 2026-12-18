@@ -36,6 +36,55 @@ function findFullAudio(dir) {
   return '';
 }
 
+// 读 MP3 时长（按帧头逐帧累加；音频是 msedge-tts 输出的 MPEG2 Layer III CBR）
+function mp3Duration(buf) {
+  const BR2 = [0, 8, 16, 24, 32, 40, 48, 56, 64, 80, 96, 112, 128, 144, 160, 0];
+  const SR2 = [22050, 24000, 16000];
+  let i = 0;
+  if (buf.length > 10 && buf[0] === 0x49 && buf[1] === 0x44 && buf[2] === 0x33) {
+    const sz = ((buf[6] & 127) << 21) | ((buf[7] & 127) << 14) | ((buf[8] & 127) << 7) | (buf[9] & 127);
+    i = 10 + sz;
+  }
+  let samples = 0, sr = 0;
+  while (i + 4 <= buf.length) {
+    if (!(buf[i] === 0xFF && (buf[i + 1] & 0xE0) === 0xE0)) { i++; continue; }
+    const h = (buf[i] << 24) | (buf[i + 1] << 16) | (buf[i + 2] << 8) | buf[i + 3];
+    const ver = (h >> 19) & 3, layer = (h >> 17) & 3;
+    const brIdx = (h >> 12) & 15, srIdx = (h >> 10) & 3, pad = (h >> 9) & 1;
+    if (layer !== 1 || brIdx === 0 || brIdx === 15 || srIdx === 3) { i++; continue; }
+    const mpeg1 = ver === 3;
+    const bitrate = (mpeg1 ? [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320, 0][brIdx] : BR2[brIdx]) * 1000;
+    const rate = mpeg1 ? [44100, 48000, 32000][srIdx] : SR2[srIdx] * (ver === 2 ? 1 : 0.5);
+    const spf = mpeg1 ? 1152 : 576;
+    const flen = Math.floor((spf / 8) * bitrate / rate) + pad;
+    if (flen < 24) { i++; continue; }
+    samples += spf; sr = rate; i += flen;
+  }
+  return sr ? samples / sr : 0;
+}
+
+// 把 practice.json 里与 clips 一一对应的字幕文本，按各小段 mp3 时长换算成 single.mp3 时间轴
+function buildTimedSubs(meta) {
+  if (!Array.isArray(meta.subs) || !Array.isArray(meta.clips) || meta.subs.length !== meta.clips.length) return null;
+  let t = 0;
+  const out = [];
+  for (let i = 0; i < meta.clips.length; i++) {
+    const rel = decodeURIComponent(String(meta.clips[i]).replace(/^\.\//, '').split('?')[0]);
+    const file = path.join(root, rel);
+    if (!fs.existsSync(file)) return null;
+    const d = mp3Duration(fs.readFileSync(file));
+    if (!(d > 0)) return null;
+    out.push({
+      s: Math.round(t * 100) / 100,
+      e: Math.round((t + d) * 100) / 100,
+      k: meta.subs[i].k,
+      t: meta.subs[i].t
+    });
+    t += d;
+  }
+  return out;
+}
+
 // 构建时间戳（固定按北京时间），写在页脚，方便判断线上是不是最新一版
 function stamp() {
   const t = new Date(Date.now() + 8 * 3600 * 1000);
@@ -69,6 +118,7 @@ function loadPractice(dir) {
   // 音频文件名固定时，重录后用 ?v=… 破缓存（页面 practice.json 里写 audioVersion）
   const ver = meta.audioVersion ? '?v=' + encodeURIComponent(meta.audioVersion) : '';
   meta.audio = findFullAudio(dir) + ver;
+  meta.timedSubs = buildTimedSubs(meta);
   return meta;
 }
 
@@ -77,6 +127,10 @@ const items = fs.readdirSync(root, { withFileTypes: true })
   .map((e) => loadPractice(path.join(root, e.name)))
   .filter(Boolean)
   .sort((a, b) => a.dir.localeCompare(b.dir, 'en'));
+
+const subsMap = {};
+items.forEach((it) => { if (it.timedSubs && it.timedSubs.length) subsMap[it.dir] = it.timedSubs; });
+const subsJson = JSON.stringify(subsMap).replace(/</g, '\\u003c');
 
 const totalWords = items.reduce((n, it) => n + (it.stats && it.stats.words ? it.stats.words : 0), 0);
 const totalQuestions = items.reduce((n, it) => n + (it.stats && it.stats.questions ? it.stats.questions : 0), 0);
@@ -290,7 +344,7 @@ const page = `<!doctype html>
   /* 底部循环播放条（橙色系，内容居中） */
   .pl {
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 80;
-    display: flex; align-items: center; justify-content: center; gap: 10px;
+    display: flex; flex-direction: column; align-items: stretch; justify-content: center; gap: 8px;
     max-width: 940px; margin: 0 auto; padding: 10px 14px;
     background: #fff8f4; border: 1px solid #f0c9b8; border-bottom: 0;
     border-radius: 14px 14px 0 0; box-shadow: 0 -8px 28px rgba(190, 70, 30, .16);
@@ -308,7 +362,20 @@ const page = `<!doctype html>
   .pl-info { flex: 0 1 auto; min-width: 0; max-width: 60%; display: flex; flex-direction: column; line-height: 1.3; text-align: center; }
   .pl-info b { font-size: 15px; color: #5a2410; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .pl-info span { font-size: 12.5px; color: #a2604a; }
+  /* 播放条上方的字幕条（古诗文循环播放时显示当前原句 / 词条 / 译文） */
+  .pl-row { display: flex; align-items: center; justify-content: center; gap: 10px; }
+  .pl-sub { display: flex; align-items: flex-start; justify-content: center; gap: 8px; padding: 7px 4px 8px; border-bottom: 1px dashed #f0c9b8; }
+  .pl-sub[hidden] { display: none; }
+  .pl-sub-k { flex: none; font-family: var(--f-ui); font-size: 11.5px; font-weight: 700; color: #fff; background: var(--navy); border-radius: 999px; padding: 2px 8px; line-height: 1.6; margin-top: 1px; }
+  .pl-sub-k[hidden] { display: none; }
+  .pl-sub-k[data-k="c"] { background: #8a5600; }
+  .pl-sub-k[data-k="z"] { background: #1c6047; }
+  .pl-sub-t { font-family: var(--f-zh); font-size: 17px; line-height: 1.55; color: #3a1a0c; text-align: center; }
+  .pl-btn[hidden] { display: none; }
+  .pl-cc { font-family: var(--f-ui); font-size: 12px; font-weight: 700; }
+  .pl-cc[aria-pressed="true"] { background: #e2522c; border-color: #e2522c; color: #fff; }
   body.pl-open { padding-bottom: 96px; }
+  body.pl-sub-open { padding-bottom: 212px; }
   footer {
     margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
     font-family: var(--f-ui); font-size: 13.5px; color: #5c6875; display: flex; flex-wrap: wrap; gap: 6px 16px;
@@ -322,10 +389,14 @@ const page = `<!doctype html>
     .card { grid-template-columns: 44px 1fr; gap: 12px; padding: 15px 56px 15px 15px; }
     .acts { grid-column: 2; }
     .pick { right: 12px; width: 34px; height: 34px; font-size: 14px; }
-    .pl { gap: 8px; padding: 8px 10px; border-radius: 12px 12px 0 0; }
+    .pl { gap: 7px; padding: 8px 10px; border-radius: 12px 12px 0 0; }
+    .pl-row { gap: 8px; }
     .pl-btn { width: 36px; height: 36px; }
     .pl-main { width: 42px; height: 42px; }
+    .pl-sub { gap: 6px; padding: 6px 2px 7px; }
+    .pl-sub-t { font-size: 15.5px; }
     body.pl-open { padding-bottom: 88px; }
+    body.pl-sub-open { padding-bottom: 214px; }
     h1 { font-size: 31px; }
   }
   /* 宽屏：与篇目页一致，整页放大 1.75 倍（等于把“缩放 175%”固化） */
@@ -359,13 +430,21 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
   </footer>
 </div>
 <div class="pl" id="pl" hidden>
-  <button class="pl-btn" id="plPrev" type="button" aria-label="上一首">⏮</button>
-  <button class="pl-btn pl-main" id="plToggle" type="button" aria-label="播放 / 暂停"><span id="plIcon">▶</span></button>
-  <button class="pl-btn" id="plNext" type="button" aria-label="下一首">⏭</button>
-  <div class="pl-info"><b id="plTitle">—</b><span id="plMeta"></span></div>
-  <button class="pl-btn" id="plClear" type="button" aria-label="清空播放列表">✕</button>
+  <div class="pl-sub" id="plSub" hidden>
+    <span class="pl-sub-k" id="plSubKind"></span>
+    <span class="pl-sub-t" id="plSubText"></span>
+  </div>
+  <div class="pl-row">
+    <button class="pl-btn" id="plPrev" type="button" aria-label="上一首">⏮</button>
+    <button class="pl-btn pl-main" id="plToggle" type="button" aria-label="播放 / 暂停"><span id="plIcon">▶</span></button>
+    <button class="pl-btn" id="plNext" type="button" aria-label="下一首">⏭</button>
+    <div class="pl-info"><b id="plTitle">—</b><span id="plMeta"></span></div>
+    <button class="pl-btn pl-cc" id="plCc" type="button" aria-pressed="true" title="显示 / 隐藏字幕" aria-label="字幕">字幕</button>
+    <button class="pl-btn" id="plClear" type="button" aria-label="清空播放列表">✕</button>
+  </div>
 </div>
 <audio id="plAudio" preload="none"></audio>
+<script>window.RP_SUBS = ${subsJson};</script>
 <script>
 (function () {
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
@@ -514,6 +593,16 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
   var plTitleEl = document.getElementById('plTitle');
   var plMetaEl = document.getElementById('plMeta');
   var plIconEl = document.getElementById('plIcon');
+  var plSub = document.getElementById('plSub');
+  var plSubKind = document.getElementById('plSubKind');
+  var plSubText = document.getElementById('plSubText');
+  var plCc = document.getElementById('plCc');
+  var SUB_LABEL = { title: '标题', s: '原文', c: '词条', z: '译文' };
+  var CC_KEY = 'rp.playlist.cc.v1';
+  var ccOn = true;
+  try { ccOn = localStorage.getItem(CC_KEY) !== '0'; } catch (e) { ccOn = true; }
+  var plCueIdx = -1;
+  var subRaf = 0;
   var pickBtns = Array.prototype.slice.call(document.querySelectorAll('.pick'));
 
   Array.prototype.forEach.call(document.querySelectorAll('.card'), function (c) {
@@ -525,7 +614,8 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
     if (!clips.length && c.getAttribute('data-audio')) clips = [c.getAttribute('data-audio')];
     var single = c.getAttribute('data-single') || '';
     if (single) clips = [single];   // 有整篇 mp3 就整篇播（古诗文）
-    plMap[dir] = { clips: clips, title: zh ? zh.textContent : dir };
+    var subs = (window.RP_SUBS && window.RP_SUBS[dir]) || null;
+    plMap[dir] = { clips: clips, title: zh ? zh.textContent : dir, subs: subs };
   });
 
   function plSave() {
@@ -539,6 +629,44 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
       plIdx = Math.max(0, Math.min(Number(o.idx) || 0, Math.max(0, plItems.length - 1)));
     } catch (e) { /* ignore */ }
   }
+  function plCues() {
+    if (!plItems.length) return null;
+    var it = plMap[plItems[plIdx]];
+    if (!it || !it.subs || !it.subs.length) return null;
+    return it.subs;
+  }
+  function plFindCue(cues, t) {
+    if (!cues.length || t < cues[0].s) return -1;
+    var lo = 0, hi = cues.length - 1, ans = 0;
+    while (lo <= hi) {
+      var mid = (lo + hi) >> 1;
+      if (cues[mid].s <= t) { ans = mid; lo = mid + 1; } else hi = mid - 1;
+    }
+    return t < cues[ans].e ? ans : -1;
+  }
+  function plUpdateSub(force) {
+    var cues = plCues();
+    var started = !!plAudio.getAttribute('src');
+    var show = !!(ccOn && cues && cues.length && started);
+    plSub.hidden = !show;
+    document.body.classList.toggle('pl-sub-open', show);
+    if (!show) { plCueIdx = -1; return; }
+    var idx = plFindCue(cues, plAudio.currentTime || 0);
+    if (!force && idx === plCueIdx) return;
+    plCueIdx = idx;
+    if (idx < 0) { plSubKind.hidden = true; plSubText.textContent = ''; return; }
+    var cue = cues[idx];
+    plSubKind.hidden = false;
+    plSubKind.textContent = SUB_LABEL[cue.k] || '';
+    plSubKind.setAttribute('data-k', cue.k || '');
+    plSubText.textContent = cue.t || '';
+  }
+  function plSubTick() {
+    subRaf = 0;
+    if (plAudio.paused) return;
+    plUpdateSub(false);
+    subRaf = requestAnimationFrame(plSubTick);
+  }
   function plRender() {
     pickBtns.forEach(function (b) {
       var i = plItems.indexOf(b.getAttribute('data-dir'));
@@ -548,12 +676,21 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
     var has = plItems.length > 0;
     plBar.hidden = !has;
     document.body.classList.toggle('pl-open', has);
-    if (!has) return;
+    if (!has) {
+      plSub.hidden = true;
+      plCc.hidden = true;
+      document.body.classList.remove('pl-sub-open');
+      return;
+    }
     var cur = plMap[plItems[plIdx]] || {};
     plTitleEl.textContent = cur.title || '';
     var total = cur.clips ? cur.clips.length : 0;
     plMetaEl.textContent = (plIdx + 1) + ' / ' + plItems.length + ' 篇 · ' + (Math.min(plClip + 1, total)) + '/' + total + ' 段';
     plIconEl.textContent = plAudio.paused ? '▶' : '❚❚';
+    var cues = plCues();
+    plCc.hidden = !(cues && cues.length);
+    plCc.setAttribute('aria-pressed', ccOn ? 'true' : 'false');
+    plUpdateSub(true);
   }
   function plPlay(i) {
     if (!plItems.length) return;
@@ -566,6 +703,7 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
     var it = plMap[plItems[plIdx]];
     if (!it || !it.clips.length) return;
     if (plClip >= it.clips.length) { plPlay(plIdx + 1); return; }
+    plCueIdx = -1;
     plAudio.src = it.clips[plClip];
     plAudio.play().catch(function () { /* 用户手势之外可能被拦，忽略 */ });
     plSave();
@@ -601,10 +739,17 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
     plItems = [];
     plIdx = 0;
     plClip = 0;
+    plCueIdx = -1;
     plAudio.pause();
     plAudio.removeAttribute('src');
     plSave();
     plRender();
+  });
+  plCc.addEventListener('click', function () {
+    ccOn = !ccOn;
+    try { localStorage.setItem(CC_KEY, ccOn ? '1' : '0'); } catch (e) { /* ignore */ }
+    plCc.setAttribute('aria-pressed', ccOn ? 'true' : 'false');
+    plUpdateSub(true);
   });
   plAudio.addEventListener('ended', function () {
     var it = plMap[plItems[plIdx]];
@@ -612,8 +757,15 @@ ${items.length ? tabsMarkup : '<p class="empty">还没有篇目：把生成的 w
     if (!it || plClip >= it.clips.length) { plPlay(plIdx + 1); return; }
     plPlayClip();
   });
-  plAudio.addEventListener('play', plRender);
-  plAudio.addEventListener('pause', plRender);
+  plAudio.addEventListener('play', function () {
+    plRender();
+    if (!subRaf) subRaf = requestAnimationFrame(plSubTick);
+  });
+  plAudio.addEventListener('pause', function () {
+    if (subRaf) { cancelAnimationFrame(subRaf); subRaf = 0; }
+    plRender();
+  });
+  plAudio.addEventListener('seeked', function () { plUpdateSub(true); });
   plLoad();
   plRender();
 })();

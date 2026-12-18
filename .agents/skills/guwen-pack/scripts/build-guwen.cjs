@@ -201,11 +201,18 @@ fs.writeFileSync(path.join(webDir, 'index.html'), H.join('\n'), 'utf8');
 // clips：目录页“循环播放”的完整顺序——标题 → 每句（原句 → 该句词条… → 译文）
 const dirName = path.basename(path.resolve(webDir));
 const clipDir = './' + encodeURIComponent(dirName) + '/';
+// subs：与 clips 一一对应的字幕文本（目录页循环播放时随音频时间轴显示）
 const clips = [clipDir + A + 'title.mp3' + VER];
+const subs = [{ k: 'title', t: `${d.title}　［${d.dynasty}］${d.author}` }];
 d.lines.forEach((l, li) => {
   clips.push(clipDir + sAudio(li));
-  notesOf(li).forEach((x, k) => clips.push(clipDir + cAudio(li, k)));
+  subs.push({ k: 's', t: l.text });
+  notesOf(li).forEach((x, k) => {
+    clips.push(clipDir + cAudio(li, k));
+    subs.push({ k: 'c', t: x.n.say || x.n.read || x.n.w });
+  });
   clips.push(clipDir + zAudio(li));
+  subs.push({ k: 'z', t: l.zh });
 });
 
 const meta = {
@@ -226,7 +233,8 @@ const meta = {
   stats: { words: totalChars, paragraphs: d.paragraphs.length, sentences: d.lines.length, vocab: d.notes.length, phrases: 0, questions: 0 },
   single: clipDir + A + 'single.mp3' + VER,
   audioVersion: d.audioVersion || '',
-  clips
+  clips,
+  subs
 };
 fs.mkdirSync(path.join(webDir, 'assets'), { recursive: true });
 fs.writeFileSync(path.join(webDir, 'assets', 'practice.json'), JSON.stringify(meta, null, 1), 'utf8');
