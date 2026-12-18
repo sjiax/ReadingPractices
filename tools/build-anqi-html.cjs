@@ -210,7 +210,7 @@ const totalSent = d.lines.length;
 const wordCount = norm(d.lines.map((l) => l.en).join(' ')).split(' ').filter(Boolean).length;
 const speakerCount = new Set(d.lines.map((l) => l.speaker || '')).size;
 const voiceLabel = (k) => (d.voices[k] && d.voices[k].label) || k;
-const rateLabel = (d.rate && d.rate.sent) || '-18%';
+const rateLabel = (d.rate && d.rate.sent) || '-6%';
 
 const H = [];
 H.push('<!doctype html>');

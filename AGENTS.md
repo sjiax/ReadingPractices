@@ -107,7 +107,7 @@ node check-links.cjs        ".."
 Set-Location "D:\_文文安琪\文文\Practices\tools"
 $data = ".\data\anqiNN.cjs"
 $web  = "..\anqiNN"
-node build-anqi-audio.cjs $data $web        # 默认 -18%，对话自动男女双声
+node build-anqi-audio.cjs $data $web        # 默认 -6%，对话自动男女双声
 node build-anqi-html.cjs  $data $web        # 单板块 + 逐句译文
 node check-anqi.cjs       $data $web
 node build-catalog.cjs    ".."
@@ -117,7 +117,7 @@ node check-links.cjs      ".."
 收尾必须：`check-anqi` 报 `缺失/异常 0` + 链接 `缺失 0` + 首页安琪组出现新卡片 + 篇目顶部能返回 + 390px 无横向滚动 + 打印预览只有原文注释。
 
 - 安琪 03 起的完整流程、数据字段、自检清单见 `.agents/skills/anqi-reading/SKILL.md`；不要再用 `build-html.cjs` 生成安琪新篇。
-- 数据里要写 `student` / `studentZh` / `gradeZh` / `no`；安琪新篇还要写 `mode`（`monologue` / `dialogue`）、`voices`、`rate: { sent, word, phrase }`（默认全部 `-18%`）和 `lines`（一句一行，含 `zh`）。
+- 数据里要写 `student` / `studentZh` / `gradeZh` / `no`；安琪新篇还要写 `mode`（`monologue` / `dialogue`）、`voices`、`rate: { sent, word, phrase }`（固定全部 `-6%`）和 `lines`（一句一行，含 `zh`）。
 - 目录名前缀必须和数据里的 `student` 一致。
 
 音频约定（2026-11 定稿）：**旧版五板块只有女声 Ava 一套**，音频放 `assets/audio/ava/`；页面播放条保留「音色」菜单，但只有「女声 Ava」一个选项。**只有整组齐（full.mp3 + 全部 s/w/p）的套才会被登记/显示**，半套会被 `build-html` 跳过并打印警告。男声 `andrew/` 目录已删除，不再保留。
@@ -126,7 +126,7 @@ node check-links.cjs      ".."
 - 语速默认：句子 `-6%`，单词与短语 `-8%`；短语整条连读、不逐词断开。**单篇要更慢时在数据里写 `rate: { sent, word, phrase }`**（如 `wenwen06` / `wenwen07` 按用户要求全部用 `-26%`），命令行参数优先于数据、数据优先于默认。
 - **2026-12 的状态**：旧版英语篇目默认只登记 `ava` 一套；头部「音色」菜单保留，但只有「女声 Ava」一个选项。所有旧男声音频已删除并用 Ava 重录。
 - **旧版也可按用户要求加第二套人声（2026-12-04 起，`wenwen08` 首例）**：数据里 `audios` 写多条（如 `{ key: 'sonia', label: '女声 Sonia（英式）', sent/word/phrase: 'Sonia（英式）' }`），音频各自放 `assets/audio/<key>/{title,full}.mp3 + s/w/p`，默认仍是 `ava`（`defaultVoice` 不写就是 ava）。生成时 `build-audio-assets.cjs` 的第 8 个参数就是套目录名（`sonia`），`build-tts.cjs` 的目录参数给 `<web>/assets/audio/sonia`；`build-html` 只登记整套齐全的套，`app.js` 在有多套时才启用「音色」切换（存 `localStorage.rp.voice`），句子 `data-say`、生词/短语卡、播放条时长、页脚说明都会跟着换。新增的第二套一律换目录（`sonia/` 这种新路径），不要覆盖 `ava/` 的同名文件，省得踩缓存。
-- **安琪 03 起（默认 -18%）**：句子、单词、短语默认全部 `-18%`；**按用户指定可单篇覆盖**（如 anqi03 在 2026-12 按要求改为 `-6%`）。音频平铺在 `assets/audio/{title,full}.mp3 + s/w/p`。独白篇默认全用 Ava；**情景对话默认 Ava（女声 Host）+ Andrew（男声 Dr Lu）**，同一篇内按 `lines[].voice` 分配，`full.mp3` 是标题 + 各句 mp3 的顺序拼接。**音色也可按用户指定单篇覆盖**：改数据里的 `voices.female/male`，单词/短语跟随 `female`（anqi03 在 2026-12 改为 Sonia / Ryan 英式）。不要因为旧约定“只有 Ava”而把对话读成单声。
+- **安琪 03 起（语速固定 -6%）**：句子、单词、短语全部 `-6%`（2026-12 起全站默认与数据统一固化，anqi03/04/05 均已一致）。音频平铺在 `assets/audio/{title,full}.mp3 + s/w/p`。独白篇默认全用 Ava；**情景对话默认 Ava（女声 Host）+ Andrew（男声 Dr Lu）**，同一篇内按 `lines[].voice` 分配，`full.mp3` 是标题 + 各句 mp3 的顺序拼接。**音色也可按用户指定单篇覆盖**：改数据里的 `voices.female/male`，单词/短语跟随 `female`（anqi03 在 2026-12 改为 Sonia / Ryan 英式）。不要因为旧约定“只有 Ava”而把对话读成单声。
 - **重录音频后必须破缓存**：在数据里加/改 `audioVersion`（如 `audioVersion: '6pct'`），`build-anqi-html`、`build-html`（旧版）和 `build-catalog` 会自动给音频 URL 加 `?v=…`；只换 mp3 文件而 URL 不变时，Cloudflare 可能继续返回旧音频。
 - **古诗文篇（2026-12-13 起）两套音色**：**原文**（`title.mp3`、`full.mp3`、`s/NN.mp3`、`single.mp3` 里的原句段）用**男声 云健** `zh-CN-YunjianNeural`；**词条解析 `c/` 和译文 `z/`** 用**女声 晓晓** `zh-CN-XiaoxiaoNeural`，均正常语速 `0%`。数据里 `audios[0]` 写原文音色，新增的 `audios[0].explain` 写讲解音色；音频分别落在 `assets/audio/yunjian/`（title/full/single/s）和 `assets/audio/xiaoxiao/`（z/c）。`single.mp3` 不再“一次合成”，而是把小段按 `title →（s → c… → z）` **顺序拼接**（同格式 MP3 帧相接），所以整篇讲解里男声原文、女声讲解交替。重录后改数据里的 `audioVersion`（现在是 `xiaoxiao1`），`build-guwen` 会给所有音频 URL 加 `?v=…` 破缓存。
 - **孤立单词可能被多语种音色按外语读**（2026-12-04 用户指出 `occasion` 听成像法语）：`Ava Multilingual` 只看一个词的拼写会误判语种。数据里给该词写 `voice: 'en-US-AvaNeural'`（还是 Ava 本人，但英文专用、不会切成法语），`build-audio-assets.cjs` 会用它单独合成这个词（也可用 `say` 覆盖朗读文本）；重录后记得加/改 `audioVersion` 破缓存。整句/整段有上下文，不用处理。

@@ -1,4 +1,4 @@
-// 安琪专用 · 逐句 / 逐词 / 逐短语音频（支持对话男女双声，-18%）
+// 安琪专用 · 逐句 / 逐词 / 逐短语音频（支持对话男女双声，默认 -6%）
 // 用法: node build-anqi-audio.cjs <data.cjs> <webDir> [--force]
 // 输出: <webDir>/assets/audio/{title,full}.mp3 + s/ + w/ + p/ + manifest.json
 const path = require('path');
@@ -22,7 +22,7 @@ const P = path.join(A, 'p');
 [S, W, P].forEach((p) => fs.mkdirSync(p, { recursive: true }));
 
 const FMT = OUTPUT_FORMAT.AUDIO_24KHZ_48KBITRATE_MONO_MP3;
-const RATE_SENT = (d.rate && d.rate.sent) || '-18%';
+const RATE_SENT = (d.rate && d.rate.sent) || '-6%';
 const RATE_WORD = (d.rate && d.rate.word) || RATE_SENT;
 const RATE_PHRASE = (d.rate && d.rate.phrase) || RATE_SENT;
 const VOICE_F = (d.voices && d.voices.female && d.voices.female.tts) || 'en-US-AvaMultilingualNeural';

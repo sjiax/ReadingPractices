@@ -1,5 +1,5 @@
 // 安琪 · 第 05 篇（人教版八年级上册 Unit 8 Section B 1b · How to Make a Better Conversation）
-// 安琪专用版式：只保留“原文注释”；一句一行，句下译文；全文 -18%；按用户要求用女声 Emma Multilingual。
+// 安琪专用版式：只保留“原文注释”；一句一行，句下译文；全文 -6%；按用户要求用女声 Emma Multilingual。
 module.exports = {
   no: 5,
   titleEn: 'How to Make a Better Conversation',
@@ -14,7 +14,8 @@ module.exports = {
   part: 1,
   sectionLabel: 'Section B 1b',
   mode: 'monologue',
-  rate: { sent: '-18%', word: '-18%', phrase: '-18%' },
+  rate: { sent: '-6%', word: '-6%', phrase: '-6%' },
+  audioVersion: '6pct',
   voices: {
     female: { key: 'emma', label: '女声 Emma（美式）', tts: 'en-US-EmmaMultilingualNeural' },
     male: { key: 'andrew', label: '男声 Andrew', tts: 'en-US-AndrewMultilingualNeural' }
@@ -23,7 +24,7 @@ module.exports = {
   readGap: 0.12,
 
   leadZh:
-    '一篇说明文，给出让交谈更顺畅的 4 条建议：认真倾听并对别人表现出兴趣；选对话题，别问年龄体重等隐私、别和人争辩；诚实真诚，别假装友善；注意肢体语言——站直、微笑、做你自己，最后鼓励大家只要肯下功夫，交谈就会容易得多。全文 6 段 22 句，一句英文配一句中文；生词 50 个、短语 28 条尽量多收，适合逐句跟读和积累表达。朗读按你的要求使用女声 Emma（美式），语速 -18%。',
+    '一篇说明文，给出让交谈更顺畅的 4 条建议：认真倾听并对别人表现出兴趣；选对话题，别问年龄体重等隐私、别和人争辩；诚实真诚，别假装友善；注意肢体语言——站直、微笑、做你自己，最后鼓励大家只要肯下功夫，交谈就会容易得多。全文 6 段 22 句，一句英文配一句中文；生词 50 个、短语 28 条尽量多收，适合逐句跟读和积累表达。朗读按你的要求使用女声 Emma（美式），语速 -6%。',
 
   lines: [
     { p: 1, speaker: '旁白', voice: 'female', en: 'Do you get nervous when you talk to someone?', zh: '你和别人说话时会感到紧张吗？' },

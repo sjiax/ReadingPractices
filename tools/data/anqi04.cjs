@@ -1,5 +1,5 @@
 // 安琪 · 第 04 篇（人教版八年级上册 Unit 7 Section B 3a · My Dreams for the Future）
-// 安琪专用版式：只保留“原文注释”；一句一行，句下译文；-18%；女声明读。
+// 安琪专用版式：只保留“原文注释”；一句一行，句下译文；-6%；女声明读。
 module.exports = {
   no: 4,
   titleEn: 'My Dreams for the Future',
@@ -14,7 +14,8 @@ module.exports = {
   part: 3,
   sectionLabel: 'Section B 3a',
   mode: 'monologue',
-  rate: { sent: '-18%', word: '-18%', phrase: '-18%' },
+  rate: { sent: '-6%', word: '-6%', phrase: '-6%' },
+  audioVersion: '6pct',
   voices: {
     female: { key: 'ava', label: '女声 Ava', tts: 'en-US-AvaMultilingualNeural' },
     male: { key: 'andrew', label: '男声 Andrew', tts: 'en-US-AndrewMultilingualNeural' }
