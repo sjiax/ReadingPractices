@@ -1,0 +1,181 @@
+{
+ "no": 15,
+ "titleEn": "Getting to Know My Students",
+ "titleZh": "老师怎样了解学生",
+ "lead": "一篇第一人称说明文：作者在一所公立高中教了十多年七年级，从不觉得厌倦。每学年开学头几周，她最重要的工作就是了解班里那些「小陌生人」——发现他们的个人愿望、了解他们以前的学习和生活经历；她把这个过程叫 \"research\"（下功夫了解）学生，办法包括发家长问卷、让学生写自我介绍信（她自己先写一封做示范），而且从不把第一印象当成最终印象，一整年都在用各种办法继续了解学生。全文 4 段、15 句，41–45 题考细节、推理和主旨。原卷没有给标题，本页标题是按内容自拟的（第 45 题最佳标题的答案就是 Getting to Know My Students）；原卷在 questionnaire 后印的中文夹注（问卷）已移到生词卡，句子保持纯英文；原卷未给答案，本页答案为依据原文推断，仅供参考（答案：A、D、C、B、B）。",
+ "student": "wenwen",
+ "studentZh": "文文",
+ "gradeZh": "中职三年级",
+ "unit": 0,
+ "unitLabel": "",
+ "part": 0,
+ "sectionLabel": "",
+ "chips": [
+  "原文 253 词",
+  "4 段 · 15 句",
+  "43 个生词",
+  "17 个短语",
+  "5 道题"
+ ],
+ "stats": {
+  "words": 253,
+  "paragraphs": 4,
+  "sentences": 15,
+  "vocab": 43,
+  "phrases": 17,
+  "questions": 5
+ },
+ "paragraphs": [
+  "I have been working at a public high school for over ten years. Though I always teach students of the seventh grade, I never feel tired of that. Over the first few weeks of every school year, my most important job is getting to know well about those little strangers in my class—discovering their personal wishes and learning about their former study and life experiences. For me this getting-to-know-you process is a very important part of my teaching, and I have developed many ways to \"research\" my students, including parent questionnaires and students' letters of self-introduction.",
+  "I like to give out parent questionnaires. These questionnaires are useful for me to learn about my students' lives at home. From these questionnaires, I learn much about my students as well as their parents.",
+  "Another way to \"research\" my students is to read their letters of self-introduction. I always ask each student to write me a letter as the first piece of homework. They need to tell me all about themselves. I share with them my letter of self-introduction as an example. And I make sure my students know that I really want to learn about them so that I can help them in the best way.",
+  "These getting-to-know-you activities, which last a whole year, are just the beginning of a long process for me to know about my students. I never take the first impressions as the final ones. Instead, I keep \"researching\" my students during the rest of the year in all possible ways."
+ ],
+ "questions": [
+  {
+   "q": "We can learn from Paragraph 1 that the author ________.",
+   "qZh": "从第一段我们可以了解到，作者 ________。",
+   "options": [
+    {
+     "k": "A",
+     "t": "loves to learn about his students",
+     "tZh": "喜欢了解他的学生"
+    },
+    {
+     "k": "B",
+     "t": "works at a primary school",
+     "tZh": "在一所小学工作"
+    },
+    {
+     "k": "C",
+     "t": "feels tired of teaching students",
+     "tZh": "对学生感到厌倦"
+    },
+    {
+     "k": "D",
+     "t": "chooses to teach seventh-graders",
+     "tZh": "选择教七年级"
+    }
+   ],
+   "answer": "A",
+   "evidence": "Over the first few weeks of every school year, my most important job is getting to know well about those little strangers in my class—discovering their personal wishes and learning about their former study and life experiences. / For me this getting-to-know-you process is a very important part of my teaching, and I have developed many ways to \"research\" my students, including parent questionnaires and students' letters of self-introduction.",
+   "evidenceZh": "细节题：第一段说作者最重要的工作就是 getting to know well about those little strangers，还把这个过程称为 very important part of my teaching，并想了很多办法去了解学生，可见她喜欢了解学生，选 A。B 错在原文是 public high school（公立高中）不是 primary school（小学）；C 与 I never feel tired of that 相反；D 错在原文是 always teach（一直教），不是 chooses（选择教）。"
+  },
+  {
+   "q": "The author thinks that the parent questionnaire helps to ________.",
+   "qZh": "作者认为家长问卷有助于 ________。",
+   "options": [
+    {
+     "k": "A",
+     "t": "get students' home addresses",
+     "tZh": "获得学生的家庭住址"
+    },
+    {
+     "k": "B",
+     "t": "give students' parents a test",
+     "tZh": "考一考学生的家长"
+    },
+    {
+     "k": "C",
+     "t": "understand students' learning styles",
+     "tZh": "了解学生的学习风格"
+    },
+    {
+     "k": "D",
+     "t": "learn about the students' family life",
+     "tZh": "了解学生的家庭生活"
+    }
+   ],
+   "answer": "D",
+   "evidence": "These questionnaires are useful for me to learn about my students' lives at home.",
+   "evidenceZh": "细节题：原文说 These questionnaires are useful for me to learn about my students' lives at home「这些问卷能帮我了解学生在家里的生活」，lives at home 就是 family life（家庭生活），选 D。A、B、C 原文都没有提到。"
+  },
+  {
+   "q": "Which of the following is true about the student's letter of self-introduction?",
+   "qZh": "关于学生的自我介绍信，下列哪一项是正确的？",
+   "options": [
+    {
+     "k": "A",
+     "t": "It should be completed in class.",
+     "tZh": "它应该在课堂上完成。"
+    },
+    {
+     "k": "B",
+     "t": "It tells mainly about the student's parents.",
+     "tZh": "它主要讲学生的父母。"
+    },
+    {
+     "k": "C",
+     "t": "It's the student's first piece of homework.",
+     "tZh": "它是学生的第一份家庭作业。"
+    },
+    {
+     "k": "D",
+     "t": "It helps the student learn about the teacher.",
+     "tZh": "它帮助学生了解老师。"
+    }
+   ],
+   "answer": "C",
+   "evidence": "I always ask each student to write me a letter as the first piece of homework.",
+   "evidenceZh": "细节题：原文说 I always ask each student to write me a letter as the first piece of homework「我总是请每个学生给我写一封信，作为第一份家庭作业」，选 C。原文没有说要在课堂上完成，A 不对；信里是学生讲自己（tell me all about themselves），不是主要讲父母，B 不对；是老师把自己的信给学生看，帮助学生了解的是老师的要求，不是学生通过信了解老师，D 曲解原文。"
+  },
+  {
+   "q": "According to the last paragraph, the getting-to-know-you activities ________.",
+   "qZh": "根据最后一段，这些了解学生的活动 ________。",
+   "options": [
+    {
+     "k": "A",
+     "t": "stop after the first few weeks",
+     "tZh": "前几周之后就停止"
+    },
+    {
+     "k": "B",
+     "t": "last for twelve months",
+     "tZh": "持续十二个月"
+    },
+    {
+     "k": "C",
+     "t": "leave students with good impressions",
+     "tZh": "给学生留下好印象"
+    },
+    {
+     "k": "D",
+     "t": "help students do research",
+     "tZh": "帮助学生做研究"
+    }
+   ],
+   "answer": "B",
+   "evidence": "These getting-to-know-you activities, which last a whole year, are just the beginning of a long process for me to know about my students.",
+   "evidenceZh": "细节题：最后一段说 These getting-to-know-you activities, which last a whole year…「这些了解学生的活动要持续整整一年」，a whole year 就是 twelve months，选 B。A 与 first few weeks 是「开始」不对；C 原文说的是老师不把第一印象当最终印象，不是活动给学生留好印象；D 是老师了解学生，不是帮学生做研究。"
+  },
+  {
+   "q": "What is the best title for the passage?",
+   "qZh": "这篇文章的最佳标题是什么？",
+   "options": [
+    {
+     "k": "A",
+     "t": "Working at a Public School",
+     "tZh": "在一所公立学校工作"
+    },
+    {
+     "k": "B",
+     "t": "Getting to Know My Students",
+     "tZh": "了解我的学生"
+    },
+    {
+     "k": "C",
+     "t": "How to Design Parent Questionnaires",
+     "tZh": "如何设计家长问卷"
+    },
+    {
+     "k": "D",
+     "t": "How to Write a Self-introduction Letter",
+     "tZh": "如何写自我介绍信"
+    }
+   ],
+   "answer": "B",
+   "evidence": "For me this getting-to-know-you process is a very important part of my teaching, and I have developed many ways to \"research\" my students, including parent questionnaires and students' letters of self-introduction.",
+   "evidenceZh": "主旨题：全文围绕老师如何了解学生展开——开学初了解学生、用家长问卷、读自我介绍信、一整年持续了解，中心就是 Getting to Know My Students（了解我的学生），选 B。A 只提到工作地点；C、D 都只是文中提到的某一个具体办法，不能概括全文。"
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "no": 13,
+ "titleEn": "Food Choices and Feelings",
+ "titleZh": "食物选择与心情",
+ "lead": "一篇说明文：作者从「吃饭通常是集体活动」说起，讲不同群体会形成自己的食物偏好，这种偏好会从父母传给孩子；接着指出食物选择跟饥饿关系不大，而与情绪、身份认同有关——有人点最贵的菜来显示自己买得起，有人在担心、孤独、没有安全感时吃得过多，也有人因为难过、怕胖而吃得过少。全文 2 段、20 句，46–50 题考细节理解、主旨和推理。原卷没有给标题，本页标题是按内容自拟的；原卷在 preferences 后印的中文夹注（偏好）已移到生词卡，句子保持纯英文；原卷未给答案，本页答案为依据原文推断，仅供参考（答案：C、C、D、A、B）。",
+ "student": "wenwen",
+ "studentZh": "文文",
+ "gradeZh": "中职三年级",
+ "unit": 0,
+ "unitLabel": "",
+ "part": 0,
+ "sectionLabel": "",
+ "chips": [
+  "原文 229 词",
+  "2 段 · 20 句",
+  "43 个生词",
+  "17 个短语",
+  "5 道题"
+ ],
+ "stats": {
+  "words": 229,
+  "paragraphs": 2,
+  "sentences": 20,
+  "vocab": 43,
+  "phrases": 17,
+  "questions": 5
+ },
+ "paragraphs": [
+  "Eating is usually a group activity. Different groups develop their own food preferences. We can even tell which group of people a person belongs to from his food choice. And these food choices are passed on from parents to their children. When the children grow up, they feel most comfortable with the food they have in their own homes.",
+  "Food choices have little to do with hunger. You may eat what your friends eat. You may use food to identify yourself as a member of a group. Some people order the most expensive dishes on a menu, just to show that they can afford them. Expensive food, like an expensive car, can help to make some people feel important. Low-cost menu choices may be just as good dishes. Your feelings and your appetite work together. You may overeat when others may eat very little. You may overeat when you are worried or lonely. People sometimes eat when they feel unsafe or think that no one likes them, or they may eat to calm themselves. Feeling may also cause under-eating. People who feel sad may eat very little. They regard themselves as heavier than they really are or they think being thin is beautiful. Many people worry so much about being too heavy that they don't eat enough. They may become weak or even sick from not having enough food."
+ ],
+ "questions": [
+  {
+   "q": "We can know from Paragraph 1 that ________.",
+   "qZh": "从第一段我们可以知道 ________。",
+   "options": [
+    {
+     "k": "A",
+     "t": "people play games while eating",
+     "tZh": "人们一边吃饭一边玩游戏"
+    },
+    {
+     "k": "B",
+     "t": "eating is a kind of game played in a group",
+     "tZh": "吃饭是一种在群体中玩的游戏"
+    },
+    {
+     "k": "C",
+     "t": "members of a certain group like similar foods",
+     "tZh": "某个群体的成员喜欢相似的食物"
+    },
+    {
+     "k": "D",
+     "t": "members of a certain group always eat together",
+     "tZh": "某个群体的成员总是一起吃饭"
+    }
+   ],
+   "answer": "C",
+   "evidence": "Different groups develop their own food preferences.",
+   "evidenceZh": "细节题：第一段说 Different groups develop their own food preferences「不同群体会形成自己的食物偏好」，也就是同一群体的成员口味相近，选 C。第一句只说 eating is usually a group activity（吃饭通常是集体活动），不是「玩游戏」，A、B 都是把 group 误解成游戏；D 的 always eat together 原文没有说，属于过度推断。"
+  },
+  {
+   "q": "Some people order the most expensive dishes on a menu because ________.",
+   "qZh": "有些人在菜单上点最贵的菜，是因为 ________。",
+   "options": [
+    {
+     "k": "A",
+     "t": "there are no cheap ones",
+     "tZh": "没有便宜的菜"
+    },
+    {
+     "k": "B",
+     "t": "expensive dishes are popular",
+     "tZh": "贵的菜很受欢迎"
+    },
+    {
+     "k": "C",
+     "t": "they want to show they are rich",
+     "tZh": "他们想显示自己有钱"
+    },
+    {
+     "k": "D",
+     "t": "they want to treat their friends better",
+     "tZh": "他们想更好地招待朋友"
+    }
+   ],
+   "answer": "C",
+   "evidence": "Some people order the most expensive dishes on a menu, just to show that they can afford them.",
+   "evidenceZh": "细节题：原文说他们这样做 just to show that they can afford them「只是为了显示自己买得起」，afford 就是「买得起、有钱」，选 C。A、B、D 原文都没有提到。"
+  },
+  {
+   "q": "People may eat little when they feel ________.",
+   "qZh": "当人们感到 ________ 时，可能会吃得很少。",
+   "options": [
+    {
+     "k": "A",
+     "t": "unsafe",
+     "tZh": "不安全"
+    },
+    {
+     "k": "B",
+     "t": "lonely",
+     "tZh": "孤独"
+    },
+    {
+     "k": "C",
+     "t": "nervous",
+     "tZh": "紧张"
+    },
+    {
+     "k": "D",
+     "t": "unhappy",
+     "tZh": "不开心"
+    }
+   ],
+   "answer": "D",
+   "evidence": "People who feel sad may eat very little.",
+   "evidenceZh": "细节题：原文说 People who feel sad may eat very little「感到难过的人可能吃得很少」，sad = unhappy，所以选 D。A unsafe 和 B lonely 在原文里是「吃得多」的情况（feel unsafe / worried or lonely 时会 overeat），C nervous 原文没提。"
+  },
+  {
+   "q": "What can we learn from the passage?",
+   "qZh": "从这篇文章中我们可以了解到什么？",
+   "options": [
+    {
+     "k": "A",
+     "t": "Different people have different food choices.",
+     "tZh": "不同的人有不同的食物选择。"
+    },
+    {
+     "k": "B",
+     "t": "Most people have similar food choices.",
+     "tZh": "大多数人有相似的食物选择。"
+    },
+    {
+     "k": "C",
+     "t": "People like those who overeat.",
+     "tZh": "人们喜欢那些吃得过多的人。"
+    },
+    {
+     "k": "D",
+     "t": "We should eat less to be thin.",
+     "tZh": "我们应该少吃以保持苗条。"
+    }
+   ],
+   "answer": "A",
+   "evidence": "Different groups develop their own food preferences. / You may eat what your friends eat.",
+   "evidenceZh": "主旨题：全文讲不同群体、不同人有各自的 food preferences 和 food choices，第一段还举例说食物选择会从父母传给孩子，所以 A 对。B 与原文相反；C、D 原文没有说，D 更是把「有人觉得瘦美」当成作者建议，属于过度推断。"
+  },
+  {
+   "q": "In which section of a newspaper may this passage appear?",
+   "qZh": "这篇文章可能出现在报纸的哪个版块？",
+   "options": [
+    {
+     "k": "A",
+     "t": "Technology",
+     "tZh": "科技"
+    },
+    {
+     "k": "B",
+     "t": "Life",
+     "tZh": "生活"
+    },
+    {
+     "k": "C",
+     "t": "Entertainment",
+     "tZh": "娱乐"
+    },
+    {
+     "k": "D",
+     "t": "Science",
+     "tZh": "科学"
+    }
+   ],
+   "answer": "B",
+   "evidence": "Food choices have little to do with hunger. / Your feelings and your appetite work together.",
+   "evidenceZh": "推理题：文章讲的是人们日常的饮食选择、情绪与胃口的关系，属于生活话题，最可能出现在报纸的 Life（生活）版块，选 B。虽然提到食物和情绪，但不是讲科技、娱乐或严格的科学研究，A、C、D 都不合适。"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "no": 16,
+ "titleEn": "Galileo Galilei and His Telescope",
+ "titleZh": "伽利略与望远镜",
+ "lead": "一篇人物说明文（原卷标号为 B）：伽利略 1564 年出生在意大利比萨，上学时觉得学校无聊，唯一真正喜欢的科目是数学，但父亲希望他当医生。离开学校后，为了挣钱，他尝试各种发明，做出了能测量土地的装置；后来听说荷兰发明家造出了 spyglass（小望远镜），他决定自己也做一个，不到 24 小时就做出了望远镜，能放大十倍，他用它指向天空，发现月亮并不光滑，而是布满小山和大洞。随着技术进步，他和许多人不断改进望远镜，今天望远镜仍是看遥远天体的好工具。全文 4 段、23 句，46–50 题考细节、推理和主旨。原卷没有给标题，本页标题是按内容自拟的；原卷在 mathematician、spyglass、telescope 后印的中文夹注（数学家/小望远镜/望远镜）已移到生词卡，句子保持纯英文；原卷第三段 \"he invented telescope\" 缺冠词，本页按笔误补为 \"he invented the telescope\"；原卷未给答案，本页答案为依据原文推断，仅供参考（答案：A、A、D、C、B）。",
+ "student": "wenwen",
+ "studentZh": "文文",
+ "gradeZh": "中职三年级",
+ "unit": 0,
+ "unitLabel": "",
+ "part": 0,
+ "sectionLabel": "",
+ "chips": [
+  "原文 220 词",
+  "4 段 · 23 句",
+  "43 个生词",
+  "16 个短语",
+  "5 道题"
+ ],
+ "stats": {
+  "words": 220,
+  "paragraphs": 4,
+  "sentences": 23,
+  "vocab": 43,
+  "phrases": 16,
+  "questions": 5
+ },
+ "paragraphs": [
+  "Galileo Galilei was born in 1564. He was born in the town of Pisa, in what is now Italy. When he was 20 years old, he was studying in Pisa. Galileo was bored with school. The only subject he really liked was math. Because he was doing well in math, the court mathematician offered to teach him privately. He said Galileo could become an excellent mathematician. However, Galileo's father wanted him to be a doctor.",
+  "Because he needed to earn money after leaving school, Galileo began experimenting with different things. He tried to come up with an invention he could sell for money. He had some success with one invention. It was a device that could be used to measure land.",
+  "He learned that a Dutch inventor had invented something called spyglass. Galileo decided to work out one of his own. Within 24 hours, he invented the telescope. It could make things appear ten times larger. One night, he pointed his telescope toward the sky. He made his first of many space observations. Everyone thought the moon was smooth. Galileo saw that it wasn't. The moon was covered in hills and large holes.",
+  "As technology improved, Galileo and many others made improvements on the telescope. Today, the telescope is a wonderful device that lets us see objects far, far away."
+ ],
+ "questions": [
+  {
+   "q": "According to Paragraph 1, Galileo was ________.",
+   "qZh": "根据第一段，伽利略 ________。",
+   "options": [
+    {
+     "k": "A",
+     "t": "interested in math",
+     "tZh": "对数学感兴趣"
+    },
+    {
+     "k": "B",
+     "t": "interested in medicine",
+     "tZh": "对医学感兴趣"
+    },
+    {
+     "k": "C",
+     "t": "born in an inventor's family",
+     "tZh": "出生在发明家家庭"
+    },
+    {
+     "k": "D",
+     "t": "born in a mathematician's family",
+     "tZh": "出生在数学家家庭"
+    }
+   ],
+   "answer": "A",
+   "evidence": "The only subject he really liked was math.",
+   "evidenceZh": "细节题：第一段说 The only subject he really liked was math「他唯一真正喜欢的科目是数学」，说明他对数学感兴趣，选 A。他父亲希望他当医生，不是他自己对医学感兴趣，B 不对；原文没有说他的家庭是发明家或数学家家庭，C、D 无依据。"
+  },
+  {
+   "q": "What did the father expect Galileo to be?",
+   "qZh": "父亲期望伽利略成为什么样的人？",
+   "options": [
+    {
+     "k": "A",
+     "t": "A doctor.",
+     "tZh": "一名医生。"
+    },
+    {
+     "k": "B",
+     "t": "A teacher.",
+     "tZh": "一名老师。"
+    },
+    {
+     "k": "C",
+     "t": "An inventor.",
+     "tZh": "一名发明家。"
+    },
+    {
+     "k": "D",
+     "t": "A mathematician.",
+     "tZh": "一名数学家。"
+    }
+   ],
+   "answer": "A",
+   "evidence": "However, Galileo's father wanted him to be a doctor.",
+   "evidenceZh": "细节题：原文说 However, Galileo's father wanted him to be a doctor「然而，伽利略的父亲希望他当医生」，选 A。B、C、D 都不是父亲期望的，是数学家主动要教他数学。"
+  },
+  {
+   "q": "Galileo invented a device to ________.",
+   "qZh": "伽利略发明了一种装置，用来 ________。",
+   "options": [
+    {
+     "k": "A",
+     "t": "test others' inventions",
+     "tZh": "测试别人的发明"
+    },
+    {
+     "k": "B",
+     "t": "make his father happy",
+     "tZh": "让他父亲高兴"
+    },
+    {
+     "k": "C",
+     "t": "do experiments",
+     "tZh": "做实验"
+    },
+    {
+     "k": "D",
+     "t": "measure land",
+     "tZh": "测量土地"
+    }
+   ],
+   "answer": "D",
+   "evidence": "It was a device that could be used to measure land.",
+   "evidenceZh": "细节题：第二段说他的一项发明 It was a device that could be used to measure land「那是一种可以用来测量土地的装置」，选 D。A、B、C 原文都没有提到。"
+  },
+  {
+   "q": "What made Galileo want to invent his own telescope?",
+   "qZh": "是什么让伽利略想要自己发明望远镜？",
+   "options": [
+    {
+     "k": "A",
+     "t": "His father's expectation.",
+     "tZh": "他父亲的期望。"
+    },
+    {
+     "k": "B",
+     "t": "His desire to be famous.",
+     "tZh": "他想出名的愿望。"
+    },
+    {
+     "k": "C",
+     "t": "The invention of spyglass.",
+     "tZh": "小望远镜的发明。"
+    },
+    {
+     "k": "D",
+     "t": "The encouragement from his teacher.",
+     "tZh": "他老师的鼓励。"
+    }
+   ],
+   "answer": "C",
+   "evidence": "He learned that a Dutch inventor had invented something called spyglass. / Galileo decided to work out one of his own.",
+   "evidenceZh": "细节题：原文说 He learned that a Dutch inventor had invented something called spyglass. Galileo decided to work out one of his own「他得知一位荷兰发明家发明了叫 spyglass 的小望远镜，于是决定自己也设计出一个」，选 C。A 是父亲希望他当医生，与望远镜无关；B、D 原文都没有提到。"
+  },
+  {
+   "q": "What can we learn about Galileo's telescope according to the passage?",
+   "qZh": "根据文章，关于伽利略的望远镜我们可以了解到什么？",
+   "options": [
+    {
+     "k": "A",
+     "t": "It helped people to work out many other devices.",
+     "tZh": "它帮助人们设计出许多其他装置。"
+    },
+    {
+     "k": "B",
+     "t": "It changed Galileo's understanding of the moon.",
+     "tZh": "它改变了伽利略对月亮的认识。"
+    },
+    {
+     "k": "C",
+     "t": "It was invented with the help of others.",
+     "tZh": "它是在别人帮助下发明的。"
+    },
+    {
+     "k": "D",
+     "t": "It was improved by his math teacher.",
+     "tZh": "它是由他的数学老师改进的。"
+    }
+   ],
+   "answer": "B",
+   "evidence": "Everyone thought the moon was smooth. / Galileo saw that it wasn't. / The moon was covered in hills and large holes.",
+   "evidenceZh": "推理题：原文说大家原以为月亮是光滑的，但伽利略用望远镜看到并非如此，月亮表面布满小山和大洞——望远镜改变了他（以及人们）对月亮的认识，选 B。A 原文没有说望远镜帮助发明其他装置；C 原文说他自己不到 24 小时就发明了，没有提别人帮忙；D 原文说他和许多人后来改进了望远镜，没有说是他的数学老师改进的。"
+  }
+ ]
+}
