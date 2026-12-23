@@ -1,0 +1,690 @@
+{
+ "title.mp3": {
+  "hash": "68b4a26de217fd98426f3494876940e4407f11e6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "Holiday Experiences"
+ },
+ "s/01.mp3": {
+  "hash": "109ad1adba43c134a8a781c46f1e32e5d5adb133",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "text": "My best holiday experience was two years ago."
+ },
+ "s/02.mp3": {
+  "hash": "2a767404e7ec689d6b5c59f5e5c79ebbd02d73bc",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "text": "My family lives in Wuhan, the biggest city in Central China."
+ },
+ "s/03.mp3": {
+  "hash": "9d67c6ca1a1aa3f7e7771d100338faa92740528d",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "text": "That summer, I decided to do something cool: cycling from Wuhan to Beijing with some friends from college."
+ },
+ "s/04.mp3": {
+  "hash": "b7444481027b2367b7c4b9283952abc9b232d8ca",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "text": "My parents were surprised at my idea, but soon they gave me all their support."
+ },
+ "s/05.mp3": {
+  "hash": "d076beda4a9464b970fa63906adc4bbd5832cc82",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "text": "With their help, I made a cycling plan."
+ },
+ "s/06.mp3": {
+  "hash": "3486be5b0b3ecbf78a3b1000e8cd76f8e03db492",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "text": "I also learnt a lot from other people’s cycling experiences."
+ },
+ "s/07.mp3": {
+  "hash": "fb5bfcf2c33a31f989d820049b674c2bbc205a49",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "text": "I packed everything I needed and started the trip."
+ },
+ "s/08.mp3": {
+  "hash": "c6f0d968d55280391ce8e4d7e930caed740384b9",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "text": "The cycling took us almost a month to complete."
+ },
+ "s/09.mp3": {
+  "hash": "705d9071f7dd5d894c0d640fa423738a1737dd89",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "text": "It was tiring but worthwhile."
+ },
+ "s/10.mp3": {
+  "hash": "34375b76fc1761c36ac4412af038716b3006683f",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "text": "I saw beautiful mountains, forests, and rivers."
+ },
+ "s/11.mp3": {
+  "hash": "0f4ba9b377e73e25509da226c21cac2ff6b414f1",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "text": "I met a lot of nice people, and some of them gave me a lot of help along the way."
+ },
+ "s/12.mp3": {
+  "hash": "2fade949e63741c4434c98725541b353340ec70f",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "text": "But there were also difficulties, and sometimes I just wanted to give up."
+ },
+ "s/13.mp3": {
+  "hash": "79f93a1cf0911db037dc0d19089e6478263eef3c",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-6%",
+  "text": "However, when I finally arrived at the Tian’anmen Square, I was so proud of myself."
+ },
+ "s/14.mp3": {
+  "hash": "4e18ab2b61801c4cd29f9c5ead9f1b7f3b414826",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "My best holiday experience was when I learnt to scuba dive."
+ },
+ "s/15.mp3": {
+  "hash": "d1742289806e1791f9bc52de590251306f6d619b",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "My family and I went to a town beside the ocean."
+ },
+ "s/16.mp3": {
+  "hash": "40df0b6b1fdba67652cc2d0983c74f640564b528",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "At first, I took some classes to learn how to scuba dive safely."
+ },
+ "s/17.mp3": {
+  "hash": "993a0672ca97b2c5a988541d2695ce01506547bd",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "I practised in a swimming pool for a few days."
+ },
+ "s/18.mp3": {
+  "hash": "b54e072b2ac1bd29649e0d7c32ce75a49813b0bd",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "Then, I lived on a boat for a week in order to do scuba diving in the ocean."
+ },
+ "s/19.mp3": {
+  "hash": "568fc52931bd9d1823b38d2b2093641b9de1680a",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "Every day, I went scuba diving with a guide."
+ },
+ "s/20.mp3": {
+  "hash": "68d70a01e260b936fe53a8f33de586a9cf804736",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "I saw so many colourful fish, amazing sea animals, and fantastic coral everywhere."
+ },
+ "s/21.mp3": {
+  "hash": "384a5605d629b0f907e41d1bee81c9334dc6ef70",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "While I was diving, another diver pointed, and I realized there was a baby shark near me."
+ },
+ "s/22.mp3": {
+  "hash": "69114af780ce0a58a34b69f9b49a60bed772310d",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "It was a stunning experience, and I will never forget it!"
+ },
+ "w/01-holiday.mp3": {
+  "hash": "5219a81a0a81a9c8da004397d8ac2f2601b30375",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "holiday"
+ },
+ "w/02-experience.mp3": {
+  "hash": "85ec04072f8fcf0f703f2cc42f9e273dfcb92b57",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "experience"
+ },
+ "w/03-ago.mp3": {
+  "hash": "2b07befe7cde1a159f26a126d271dd79cd104ef0",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "ago"
+ },
+ "w/04-big.mp3": {
+  "hash": "5e974cae508a9b7989e6ba0c047aa2b3c12c7ec2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "big"
+ },
+ "w/05-decide.mp3": {
+  "hash": "257b483497bb10369a048c7bb1386287d609253e",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "decide"
+ },
+ "w/06-cool.mp3": {
+  "hash": "033cb6a904896275f4ce4a213dd772354f381ede",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "cool"
+ },
+ "w/07-cycling.mp3": {
+  "hash": "2b3f697b513fb5c7f31af323f48cb1be731021ce",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "cycling"
+ },
+ "w/08-college.mp3": {
+  "hash": "e9f902c518797601ea8d2404120d5df3599eac23",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "college"
+ },
+ "w/09-parent.mp3": {
+  "hash": "5d0b33f7c328a6dc2d36e050c9a05b2aeeacec12",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "parent"
+ },
+ "w/10-surprised.mp3": {
+  "hash": "fd5682ad9bbd60e8f1117430658b42d7fa247e95",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "surprised"
+ },
+ "w/11-idea.mp3": {
+  "hash": "b3c63f56f609e9fdc9747efac7541a2f4e1712f4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "idea"
+ },
+ "w/12-soon.mp3": {
+  "hash": "41b7ddb54daf873084a929db18a2d493b920a108",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "soon"
+ },
+ "w/13-support.mp3": {
+  "hash": "c509409d30733d38d4f44c729206c6bde81e6bd4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "support"
+ },
+ "w/14-plan.mp3": {
+  "hash": "5724c0da85cb3b3818df08f965d21179fc7b4274",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "plan"
+ },
+ "w/15-learn.mp3": {
+  "hash": "81f61da737687448be8c097419ef5914237a74a7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "learn"
+ },
+ "w/16-pack.mp3": {
+  "hash": "85395eb55a55b7cd6e7d5ec65ef95271ac6a382c",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "pack"
+ },
+ "w/17-everything.mp3": {
+  "hash": "88a2d42d268e0366d5937c802a43ccf2d1cfbea8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "everything"
+ },
+ "w/18-trip.mp3": {
+  "hash": "e712b7b0898febd903a8862086cd1d70625624fd",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "trip"
+ },
+ "w/19-almost.mp3": {
+  "hash": "3cfae865e1e13b7b9fee93672aba32312e8f8ee9",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "almost"
+ },
+ "w/20-complete.mp3": {
+  "hash": "97241fead77d6b8fd2dacac3625bf54ca766e9ae",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "complete"
+ },
+ "w/21-tiring.mp3": {
+  "hash": "d4be649ee7b09a12b6816e0587cb45737a726aa9",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "tiring"
+ },
+ "w/22-worthwhile.mp3": {
+  "hash": "40875cffd7a04be3ac1f7cbf1c18d90b11499252",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "worthwhile"
+ },
+ "w/23-beautiful.mp3": {
+  "hash": "e795f1f27934ba7ac0765b71f9101a409609d5f7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "beautiful"
+ },
+ "w/24-mountain.mp3": {
+  "hash": "e63f5123dd2a0c4de1994257c4578124994d0ac0",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "mountain"
+ },
+ "w/25-forest.mp3": {
+  "hash": "d48e515fbad7e320835acf6f2c38471082e8d970",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "forest"
+ },
+ "w/26-river.mp3": {
+  "hash": "1555d206c750a7a361d1e1a4fe81441e5bed4e88",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "river"
+ },
+ "w/27-meet.mp3": {
+  "hash": "ae4f14c06e7baa3913f42497d25702431e1720e8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "meet"
+ },
+ "w/28-difficulty.mp3": {
+  "hash": "b18c097b3fcad1186bf7b2f52c334e559099c95a",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "difficulty"
+ },
+ "w/29-sometimes.mp3": {
+  "hash": "b9a4b2538624192944a3693df255190b551f9cd7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "sometimes"
+ },
+ "w/30-however.mp3": {
+  "hash": "f1b0a96035679668f17f9a8a928b5ce2a3e94151",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "however"
+ },
+ "w/31-finally.mp3": {
+  "hash": "f4fe93fd056a71cd47542de5fe29ecdaf13618ff",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "finally"
+ },
+ "w/32-arrive.mp3": {
+  "hash": "27a240f4027f7f4414ccebb90aa005ef4e5b233d",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "arrive"
+ },
+ "w/33-square.mp3": {
+  "hash": "f75fbb739c176cb5ba15d5257df34c6bc619aeb4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "square"
+ },
+ "w/34-proud.mp3": {
+  "hash": "e371983dcc86247ddbfe279b00d57f2429a4f041",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "proud"
+ },
+ "w/35-myself.mp3": {
+  "hash": "f96b5cb0b876e942932d21f8a1a03e25d7109771",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "myself"
+ },
+ "w/36-scuba.mp3": {
+  "hash": "f398c263b9686467b20ad30e09bf6151ba03b8c5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "scuba"
+ },
+ "w/37-dive.mp3": {
+  "hash": "5e2b77fb0e750b3bc95031297454dc5fbca48708",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "dive"
+ },
+ "w/38-town.mp3": {
+  "hash": "c3a60fc4624d4727a4e3317b37d6afad0d9bf5d8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "town"
+ },
+ "w/39-beside.mp3": {
+  "hash": "1a152603eb7ef21d366d96974da5b66b33e1eef2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "beside"
+ },
+ "w/40-ocean.mp3": {
+  "hash": "4e74766e71086cf40c18671880ea350634bdae76",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "ocean"
+ },
+ "w/41-safely.mp3": {
+  "hash": "71bead9978295d4ffdb109aea291a36357320db2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "safely"
+ },
+ "w/42-class.mp3": {
+  "hash": "05b8a85688c49ed7300852302362df06febf4671",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "class"
+ },
+ "w/43-practise.mp3": {
+  "hash": "d572565ffacaeb7e583c70946a6dfe46e292f47e",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "practise"
+ },
+ "w/44-pool.mp3": {
+  "hash": "b0816c0f2cdf5d31e24c58cc38bf4974c3009952",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "pool"
+ },
+ "w/45-few.mp3": {
+  "hash": "993092d5586c8691f1f50cf354c4ae4312920629",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "few"
+ },
+ "w/46-boat.mp3": {
+  "hash": "4975b9dc3ae7190fa27ad7e764a12a540dfef3cd",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "boat"
+ },
+ "w/47-guide.mp3": {
+  "hash": "49c0a253f3ce7b0ca13d6253f90df3bb6250218f",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "guide"
+ },
+ "w/48-colourful.mp3": {
+  "hash": "af22c22b17ff45db1a8942541ed4d2bc0016c391",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "colourful"
+ },
+ "w/49-amazing.mp3": {
+  "hash": "c0c1e1e7d67b3b6b429915162de7bf344e82841c",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "amazing"
+ },
+ "w/50-sea.mp3": {
+  "hash": "4f29034d1b26e523d6fa9ff9a8704ad7f71574fb",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "sea"
+ },
+ "w/51-fantastic.mp3": {
+  "hash": "0eefa204ce507bbef094bfb51500208445ce7dca",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "fantastic"
+ },
+ "w/52-coral.mp3": {
+  "hash": "d5105d995c7b8a3c6646f78ff8f83af5714db41c",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "coral"
+ },
+ "w/53-everywhere.mp3": {
+  "hash": "4bcc9656d7704a656f87f88e90040e8097a9713c",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "everywhere"
+ },
+ "w/54-while.mp3": {
+  "hash": "c3900a5e1a2428a67f89867b7c14cadac87d5964",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "while"
+ },
+ "w/55-another.mp3": {
+  "hash": "f748b20ea111aed4ad7317a5a022b63d38808040",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "another"
+ },
+ "w/56-diver.mp3": {
+  "hash": "eabd6f2a617b7b2caf742ae4a617bb7d77c3c980",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "diver"
+ },
+ "w/57-point.mp3": {
+  "hash": "f18dfd402bac8a6d907b441c2b77453691de2c0d",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "point"
+ },
+ "w/58-realize.mp3": {
+  "hash": "48b2a20cf631b67a3bd4361ddfa08c9452035fc9",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "realize"
+ },
+ "w/59-shark.mp3": {
+  "hash": "3279037e64aad58ba6039be75f1f178f9c7357d1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "shark"
+ },
+ "w/60-stunning.mp3": {
+  "hash": "f4d137c65e4fc30933e45c6feff38b23cc3e8fe0",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "stunning"
+ },
+ "w/61-forget.mp3": {
+  "hash": "e34abba7e3b351f5b3568634782738221b7fd227",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "forget"
+ },
+ "p/01-something-cool.mp3": {
+  "hash": "9ac7e4a909006e4a6c34c6712212c645a40415d1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "something cool"
+ },
+ "p/02-be-surprised-at.mp3": {
+  "hash": "31ddd45834f1c92255efd61aad24bb5bb523b501",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "be surprised at"
+ },
+ "p/03-give-sb-all-one-s-support.mp3": {
+  "hash": "4c31486f9e15f9c70c614da03066d6c78e607892",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "give somebody all one’s support"
+ },
+ "p/04-with-one-s-help.mp3": {
+  "hash": "7001bc6f6de6a0279b5ca0815b5ecfff232acc17",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "with one’s help"
+ },
+ "p/05-make-a-plan.mp3": {
+  "hash": "f72d51231b47bc24c86bca5093728b2ab4632888",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "make a plan"
+ },
+ "p/06-learn-a-lot-from.mp3": {
+  "hash": "5315062a5adf2fd6f57905457cbdf0bc04433c65",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "learn a lot from"
+ },
+ "p/07-start-the-trip.mp3": {
+  "hash": "c989c455f9a1145fee0d4fe52aac50952359131f",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "start the trip"
+ },
+ "p/08-it-takes-sb-some-time-to-do-sth.mp3": {
+  "hash": "d7b8f8fbe73ab088c6665086da1ff43e7e5c6c09",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "it takes somebody some time to do something"
+ },
+ "p/09-tiring-but-worthwhile.mp3": {
+  "hash": "cfb22e56da0e8dc1a436a3e41470fa54d4f2a328",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "tiring but worthwhile"
+ },
+ "p/10-a-lot-of.mp3": {
+  "hash": "cbd7f9d10263ab180b333c38e72a521636fdf144",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "a lot of"
+ },
+ "p/11-along-the-way.mp3": {
+  "hash": "5a48b05a1b110be63f0d0f3cb17c1a11504f7061",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "along the way"
+ },
+ "p/12-give-up.mp3": {
+  "hash": "99bfb4ba327c3563c7c1101efec288b8c5734914",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "give up"
+ },
+ "p/13-be-proud-of.mp3": {
+  "hash": "292d553cf446c84cb2b3eb076a42b44eb16eafd3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "be proud of"
+ },
+ "p/14-tian-anmen-square.mp3": {
+  "hash": "cd5535355cc8d36c62487613ce84a4fe288747aa",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "Tian’anmen Square"
+ },
+ "p/15-learn-to-do-sth.mp3": {
+  "hash": "3e6cb4afabe6737d834683da80f450129de4211b",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "learn to do something"
+ },
+ "p/16-beside-the-ocean.mp3": {
+  "hash": "47eebfe6cb8a19025a085fbdc0c0be2c6381f0b1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "beside the ocean"
+ },
+ "p/17-at-first.mp3": {
+  "hash": "c7c64fb5f714cc166cba946d35474a85f4e79071",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "at first"
+ },
+ "p/18-learn-how-to-do-sth.mp3": {
+  "hash": "79c8d3390d8877d57c160c3d333d494f1454a122",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "learn how to do something"
+ },
+ "p/19-swimming-pool.mp3": {
+  "hash": "34a675a02f173c637311a568ec162ef7c2e954bc",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "swimming pool"
+ },
+ "p/20-a-few.mp3": {
+  "hash": "b5a17272c87d98b550f252f7ee844c3ca5714f88",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "a few"
+ },
+ "p/21-in-order-to.mp3": {
+  "hash": "2cf98fa1c57a9586c7b45d99a4eae8e7a1dd3641",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "in order to"
+ },
+ "p/22-every-day.mp3": {
+  "hash": "32b01e2a0d5cbec541b3b7f6135bf34477178d5a",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "every day"
+ },
+ "p/23-so-many.mp3": {
+  "hash": "735daa86df8d467d0fa68d18b0389bb191269b7d",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "so many"
+ },
+ "p/24-there-be.mp3": {
+  "hash": "67359aea7185acecd7f0504ed5f00ef9df000d16",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "there be"
+ },
+ "p/25-near-sb.mp3": {
+  "hash": "f47db11e295a8f4ff01d5393f416ea490064d64e",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "near somebody"
+ },
+ "p/26-never-forget.mp3": {
+  "hash": "aa79a0d4ab44870159062a92da409c8cf407c1ee",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-6%",
+  "text": "never forget"
+ },
+ "full.mp3": {
+  "sig": "5256c8e9c68c8c9e3641025f2d71f4e8d0525612",
+  "parts": [
+   "title.mp3",
+   "s/01.mp3",
+   "s/02.mp3",
+   "s/03.mp3",
+   "s/04.mp3",
+   "s/05.mp3",
+   "s/06.mp3",
+   "s/07.mp3",
+   "s/08.mp3",
+   "s/09.mp3",
+   "s/10.mp3",
+   "s/11.mp3",
+   "s/12.mp3",
+   "s/13.mp3",
+   "s/14.mp3",
+   "s/15.mp3",
+   "s/16.mp3",
+   "s/17.mp3",
+   "s/18.mp3",
+   "s/19.mp3",
+   "s/20.mp3",
+   "s/21.mp3",
+   "s/22.mp3"
+  ]
+ }
+}
